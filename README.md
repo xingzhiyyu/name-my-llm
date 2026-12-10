@@ -1,4 +1,4 @@
-## Current Score:0.584
+# Current Score:0.584
 
 # Text model attribution baseline
 
