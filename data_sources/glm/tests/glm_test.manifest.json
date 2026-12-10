@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "prompts_file": "/Users/xingzhiyu/Documents/name-llm/prompts_test.txt",
+  "prompt_count": 1,
+  "source_prompt_count": 1,
+  "models": [
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "created_at": "2026-12-08T15:15:11+00:00",
+  "updated_at": "2026-12-08T15:15:11+00:00",
+  "prompts": [
+    "Continuation: Nevertheless, we still believe that..."
+  ]
+}

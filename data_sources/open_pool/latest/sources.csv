@@ -1,0 +1,78 @@
+source_dataset,source_license,passages,models
+abdullah1afify/ntl-generations,Attribution 4.0 International (CC BY 4.0),14314,15
+abhinavsaipodugu/ntl-proxy-gpt-gemini-passages,Attribution 4.0 International (CC BY 4.0),3914,8
+adisak/kimi-k3-reasoning-passages,Attribution 4.0 International (CC BY 4.0),2248,1
+adurey/ntl-proxy-gen-20261031,Attribution 4.0 International (CC BY 4.0),4742,11
+aitahmednasser/ntl-kaggle-ai-gen,CC0-1.0,593,12
+alessandrolair/ntl-kaggle-benchmarks-generated-passages,Attribution 4.0 International (CC BY 4.0),3701,12
+alperen5252525/ntl-public-passage-pool-v1,CC-BY-SA-4.0,594,8
+alperen5252525/ntl-vertex-gemini-proxy-gpt-generations,Attribution 4.0 International (CC BY 4.0),3573,9
+aniruduh9/ntl-hard-supplement,Attribution 4.0 International (CC BY 4.0),495,8
+ankiteshtiwari/ntl-blocks-v1,CC0-1.0,1027,2
+arxitekton/ntl-claude-gen-v1,Attribution 4.0 International (CC BY 4.0),12463,16
+arxitekton/ntl-claude-gen-v2,Attribution 4.0 International (CC BY 4.0),3313,14
+asiralabi/ntl-src,CC-BY-SA-4.0,715,12
+aswathvanan/ntl-proxy-passages,CC-BY-SA-4.0,4254,12
+beroli/ntl-benchmark-c1-generated-panels,CC0-1.0,328,12
+beroli/ntl-benchmark-c2-generated-panels,CC0-1.0,432,12
+bingli283/ntl-gen-pilot-v1,Attribution 4.0 International (CC BY 4.0),1477,7
+c0nn1e/ntl-gemini-37-38-flash-matched-pairs,CC-BY-SA-4.0,6836,2
+carlosoponce/ntl-own-proxy-passages,Attribution 4.0 International (CC BY 4.0),973,3
+chosunghwan/ntl-gemini-new-prompts,Attribution 4.0 International (CC BY 4.0),1440,3
+coiland1/ntl-newauth-cg,CC0-1.0,3294,4
+danielandresmiranda/ntl-openrouter-glm-kimi,Attribution 4.0 International (CC BY 4.0),1482,3
+darragh1walsh/ntl-kaggle-ai-gen-run-1,CC0-1.0,7589,12
+davidpiln/ntl-vertex-gemini-gen,Attribution 4.0 International (CC BY 4.0),4187,2
+dedruck/ntl-proxy-gen,Attribution 4.0 International (CC BY 4.0),2560,11
+dhananjayk2609/ntl-panel-gap-passages-kaggle-benchmarks,Attribution 4.0 International (CC BY 4.0),1942,12
+dominicjamil/ntl-pools,CC0-1.0,10,7
+dophuchung/ntl-proxy-generations,Attribution 4.0 International (CC BY 4.0),963,7
+drjcfmd/ntl-generated-v2,CC-BY-SA-4.0,20400,17
+earthmaker/ntl-own-prompt-generations,Attribution 4.0 International (CC BY 4.0),698,17
+elliotthankinson/ntl-exact-gens-v3,Attribution 4.0 International (CC BY 4.0),13359,10
+elliotthankinson/ntl-tells-v4,Attribution 4.0 International (CC BY 4.0),4393,11
+haileycheng/name-that-llm-same-prompt-passages,Attribution 4.0 International (CC BY 4.0),899,12
+hansamaqht/name-that-llm-glm-extra,CC0-1.0,434,2
+harshitkmr/ntl-google-gen-v1,Attribution 4.0 International (CC BY 4.0),17798,3
+illiadolenko/ntl-generated-corpus-v1,CC0-1.0,882,12
+jadkutbi/ntl-own-proxy-generations,Attribution 4.0 International (CC BY 4.0),874,8
+kaanefekeles/ntl-claude-api-generations,CC0-1.0,20638,5
+kaplinskiy/ntl-gpt-proxy-passages,Attribution 4.0 International (CC BY 4.0),887,5
+kenandemirci/ntl-glm-gemini-generations,Attribution 4.0 International (CC BY 4.0),2279,5
+keshavatearth/ntl-gpt-new-prompts-v1,Attribution 4.0 International (CC BY 4.0),496,5
+kiffaz210/ntl-glm53-nebius-gens,Attribution 4.0 International (CC BY 4.0),7323,2
+kilupy/ntl-18-model-corpus,CC BY 4.0 (stated in the dataset README; Kaggle licence field unset),3359,12
+kilupy/ntl-claude-family-passages,CC BY 4.0 (stated in the dataset README; Kaggle licence field unset),14148,5
+lucasboesen/ntl-free-proxy-generations,Attribution 4.0 International (CC BY 4.0),3674,8
+lxdlxdlxd/ntl-synth-generations-v1,Attribution 4.0 International (CC BY 4.0),4348,13
+mathleteutd/ntl-12-model-proxy-passages,Attribution 4.0 International (CC BY 4.0),2063,12
+michaelsemenoff/ntl-own-extra-v1,Attribution 4.0 International (CC BY 4.0),2532,16
+michaelsemenoff/ntl-pool-v3,Attribution 4.0 International (CC BY 4.0),2800,12
+mrralphie/ntl-pool-b2m,CC-BY-SA-4.0,30,3
+nimithashreea/ntl-proxy-candidate-generations-20261110,Attribution 4.0 International (CC BY 4.0),218,12
+nuridudak/ntl-130k-clean-passages,CC-BY-SA-4.0,714,16
+pardheev/ntl-proxy-extra-passages,Attribution 4.0 International (CC BY 4.0),2819,9
+parkjinsu1/ntl-kb-proxy-panels,CC-BY-SA-4.0,2908,12
+philipvallen/ntl-pools,Attribution 4.0 International (CC BY 4.0),1628,10
+prvsiyan/name-that-llm-claude-paragraphs,Attribution 4.0 International (CC BY 4.0),14514,5
+prvsiyan/ntl-own-prompt-generations-v1,CC-BY-SA-4.0,703,12
+prvsiyan/prvsiyans-extended-name-that-llm-dataset,Attribution 4.0 International (CC BY 4.0),4583,18
+rainycloudss/ntl-free-proxy-fresh-prompts,Attribution 4.0 International (CC BY 4.0),513,12
+seyitkaangunes/ntl-extra-api-passages,Attribution 4.0 International (CC BY 4.0),2314,5
+simonrba/ntl-pool-extra,CC-BY-SA-4.0,737,8
+swaroopmeher/ntl-public-data-sub1020,CC-BY-SA-4.0,7,7
+tadeuhayashida/ntl-claude-fable-5-generations,Attribution 4.0 International (CC BY 4.0),1609,1
+tadeuhayashida/ntl-gen003-claude-panel,CC-BY-SA-4.0,5927,4
+tamerlanomralinov/ntl-matched-bench-gen-r1,CC0-1.0,50,2
+toanplam/ntl-fresh-generation-pilot-nov08,CC0-1.0,103,12
+trnhip/ntl-api-gen,Attribution 4.0 International (CC BY 4.0),16818,9
+trnhip/ntl-proxy-gen,Attribution 4.0 International (CC BY 4.0),1456,11
+vbandaru/ntl-extra-passages-w05,Attribution 4.0 International (CC BY 4.0),4359,13
+vidhikishorwaghela/ntl-own-proxy-generations,Attribution 4.0 International (CC BY 4.0),2018,12
+willrice/name-that-llm-openrouter-harvest,Attribution 4.0 International (CC BY 4.0),12083,12
+ystsuji/ntl-stage1-pool-union-meta,CC BY-SA 4.0,50103,9
+yutoab/ntl-free-proxy-thin-labels,Attribution 4.0 International (CC BY 4.0),2119,5
+zbigniewkirchner/ntl-extra-gpt-passages,Attribution 4.0 International (CC BY 4.0),1949,7
+zeminglii/ntl-own-exact-route-generations,Attribution 4.0 International (CC BY 4.0),2000,17
+zitaoxu2002/ntl-proxy-passages-pre-ruling,Attribution 4.0 International (CC BY 4.0),1026,12
+ziyuzhou1207/ntl-zz-proxy-generations,Attribution 4.0 International (CC BY 4.0),972,8

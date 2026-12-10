@@ -1,0 +1,614 @@
+{
+  "version": 1,
+  "prompts_file": "/Users/xingzhiyu/Documents/name-llm/data_sources/prompts/washed/ntl_prompts_washed150.csv",
+  "prompt_count": 150,
+  "source_prompt_count": 150,
+  "models": [
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "created_at": "2026-12-09T12:47:45+00:00",
+  "updated_at": "2026-12-09T12:47:45+00:00",
+  "prompts": [
+    {
+      "prompt_id": "125",
+      "prompt": "Is personal identity primarily bodily, psychological, or narrative? Keep it to roughly 60 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "133",
+      "prompt": "Is it rational to believe something without sufficient evidence? Aim for about 200 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "134",
+      "prompt": "Discuss whether privacy matters when a person has nothing to hide. (About 100 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "135",
+      "prompt": "Can an artificial system deserve moral consideration? Defend a position. The reply should run to about 60 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "136",
+      "prompt": "Explain why time can pass at different rates for different observers. (About 140 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "140",
+      "prompt": "Explain entropy without using the phrase 'disorder.'. Answer in about 80 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "142",
+      "prompt": "How does a microwave oven heat food? Answer in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "151",
+      "prompt": "Explain how a refrigerator moves heat from a cold place to a hot place — around 120 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "152",
+      "prompt": "Explain why division by zero is undefined, not merely difficult. Keep it to roughly 160 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "155",
+      "prompt": "Why is the square root of two irrational? — around 60 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "157",
+      "prompt": "Explain conditional probability using a medical testing example — around 180 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "159",
+      "prompt": "Why does the central limit theorem matter in practice? Format: a single paragraph of about 250 words, no headings or lists."
+    },
+    {
+      "prompt_id": "161",
+      "prompt": "Is zero an even number? Give a precise mathematical justification. (About 120 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "162",
+      "prompt": "What is the difference between correlation and causation? Use a numerical example. Format: a single paragraph of about 160 words, no headings or lists."
+    },
+    {
+      "prompt_id": "165",
+      "prompt": "Discuss whether mathematics is created or discovered. Answer in about 60 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "167",
+      "prompt": "What is the difference between an axiom, a theorem, and a conjecture? Length: roughly 180 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "168",
+      "prompt": "Why do viruses evolve, and why does this complicate vaccine design? — around 220 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "169",
+      "prompt": "Explain the difference between genotype and phenotype. Aim for about 250 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "170",
+      "prompt": "How does natural selection act without foresight or intention? Format: a single paragraph of about 80 words, no headings or lists."
+    },
+    {
+      "prompt_id": "177",
+      "prompt": "Why do closely related species sometimes look very different? Keep it to roughly 180 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "183",
+      "prompt": "Why do ecosystems often become less diverse after invasive species arrive? Keep it to roughly 200 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "191",
+      "prompt": "Explain why floating-point arithmetic can produce unexpected results. The reply should run to about 120 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "192",
+      "prompt": "What is the difference between a compiler and an interpreter? (About 160 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "197",
+      "prompt": "Why is randomization useful in algorithms? You have about 180 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "198",
+      "prompt": "Explain how git branching differs from copying a directory of files. You have about 220 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "200",
+      "prompt": "Write a short story about a lighthouse keeper who receives a letter from the sea. You have about 80 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "214",
+      "prompt": "Tell a story about a robot who becomes interested in human superstitions. The reply should run to about 100 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "215",
+      "prompt": "Write a bittersweet ending to a story about two rival inventors. Write about 60 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "221",
+      "prompt": "Describe a day in the life of a Roman soldier stationed on Hadrian's Wall — around 160 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "223",
+      "prompt": "Explain how the Silk Road spread ideas and diseases, not just goods. Keep it to roughly 120 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "224",
+      "prompt": "Argue that the invention of refrigeration reshaped cities more than the car did. The reply should run to about 160 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "226",
+      "prompt": "Explain why the Ottoman Empire lasted so long despite repeated predictions of its collapse. You have about 200 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "233",
+      "prompt": "Explain why groups sometimes make worse decisions than any individual member would. Keep it to roughly 150 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "235",
+      "prompt": "Explain the difference between loneliness and solitude. Aim for about 60 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "236",
+      "prompt": "Argue that boredom is a useful emotion — around 140 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "240",
+      "prompt": "Explain why central banks raise interest rates to fight inflation. (About 100 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "241",
+      "prompt": "Describe how a rumor can trigger a run on a bank. The reply should run to about 90 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "267",
+      "prompt": "Explain why some idioms make no literal sense but everyone understands them. The reply should run to about 80 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "271",
+      "prompt": "Explain how to apologize sincerely after missing a friend's important event. Answer in about 100 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "273",
+      "prompt": "Explain how to make a decent cup of pour-over coffee to a complete beginner. Keep it to roughly 120 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "274",
+      "prompt": "Write a short, friendly message reminding a coworker that they owe me a report — around 50 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "275",
+      "prompt": "Give advice to a first-time manager who must give negative feedback. The reply should run to about 180 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "279",
+      "prompt": "My teenage child spends six hours a day on their phone. How should I talk to them about it? Format: a single paragraph of about 200 words, no headings or lists."
+    },
+    {
+      "prompt_id": "284",
+      "prompt": "Explain what technical debt is to a non-technical manager. Format: a single paragraph of about 120 words, no headings or lists."
+    },
+    {
+      "prompt_id": "287",
+      "prompt": "A farmer has 17 sheep and all but 9 run away. How many are left? Explain the trick in the question. The reply should run to about 60 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "294",
+      "prompt": "Is it fair to judge historical figures by modern moral standards? — around 160 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "299",
+      "prompt": "Should students be allowed to use AI tools for homework? You have about 150 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "302",
+      "prompt": "Summarize the main ideas of stoicism and how people use them today. You have about 150 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "310",
+      "prompt": "Write a postcard from a time traveler visiting the year 1850. Length: roughly 80 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "313",
+      "prompt": "Write a short scene in which a beekeeper tells the bees that someone has died. Aim for about 180 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "318",
+      "prompt": "Write a short, eerie story about a phone that receives messages from tomorrow. Write about 130 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "322",
+      "prompt": "Explain how a rainbow forms and why it is always a circle. The reply should run to about 110 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "326",
+      "prompt": "Describe the surface of Venus as if you were a lander with only minutes to report — around 150 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "329",
+      "prompt": "Explain what a magnetic field actually is, without pretending to know more than physics does. (About 180 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "330",
+      "prompt": "Why does a curveball curve? Write about 60 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "336",
+      "prompt": "Explain why some animals hibernate while others migrate. Aim for about 120 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "337",
+      "prompt": "How do plants know which way is up? Aim for about 70 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "341",
+      "prompt": "Why do humans have fingerprints? Length: roughly 60 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "345",
+      "prompt": "Explain why the human eye has a blind spot and why we do not notice it. Keep it to roughly 90 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "346",
+      "prompt": "Argue that insects deserve more conservation attention than large mammals. Write about 170 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "349",
+      "prompt": "Explain what happens in the body during a panic attack. Write about 130 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "354",
+      "prompt": "Explain why the smell of rain is so recognizable — around 80 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "356",
+      "prompt": "Explain how a pregnancy test works. The reply should run to about 90 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "357",
+      "prompt": "Explain why plastics take so long to break down. Write about 120 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "363",
+      "prompt": "Explain what an exponential function is using the story of rice on a chessboard. The reply should run to about 120 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "370",
+      "prompt": "Explain why a sample of a thousand people can represent a country of millions. Write about 130 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "371",
+      "prompt": "Explain what an algorithm is using a cooking recipe as an example. (About 70 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "374",
+      "prompt": "Explain how game theory explains why two rational people might not cooperate — around 200 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "375",
+      "prompt": "Explain how spam filters decide which emails to block. Keep it to roughly 150 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "380",
+      "prompt": "Explain why open-source software can be more secure than closed software, and when it is not. Answer in about 180 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "383",
+      "prompt": "Write a Python function that checks whether a string is a palindrome, ignoring spaces and punctuation, and explain it. Write about 130 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "384",
+      "prompt": "Explain the difference between SQL and NoSQL databases for someone choosing one for a new app. Aim for about 190 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "385",
+      "prompt": "Explain what happens when you type a URL into a browser and press Enter — around 220 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "387",
+      "prompt": "Explain why large language models sometimes make things up. Keep it to roughly 150 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "388",
+      "prompt": "Explain what a race condition is with an everyday example. You have about 110 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "392",
+      "prompt": "Explain what Docker containers are and why developers use them — around 130 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "393",
+      "prompt": "Explain why the Black Death changed the balance of power between workers and landowners. Answer in about 170 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "394",
+      "prompt": "Describe the building of the pyramids from the perspective of a worker. Length: roughly 160 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "396",
+      "prompt": "Why did the Library of Alexandria become such a powerful symbol? You have about 120 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "397",
+      "prompt": "Explain how the potato changed European history. Format: a single paragraph of about 130 words, no headings or lists."
+    },
+    {
+      "prompt_id": "399",
+      "prompt": "Explain why the Industrial Revolution began in Britain rather than elsewhere. Write about 200 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "400",
+      "prompt": "What was daily life like for a scribe in ancient Mesopotamia? Write about 110 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "408",
+      "prompt": "Is it possible to be truly selfless, or is every act ultimately self-interested? Length: roughly 150 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "414",
+      "prompt": "Explain what Kant meant by treating people as ends, not merely as means. The reply should run to about 130 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "417",
+      "prompt": "Is it ever right to break the law? The reply should run to about 140 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "418",
+      "prompt": "Explain the experience machine thought experiment and what it reveals about happiness. Length: roughly 150 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "419",
+      "prompt": "Does art need an audience to be art? Length: roughly 80 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "432",
+      "prompt": "Explain why people often trust confident speakers more than accurate ones. You have about 140 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "435",
+      "prompt": "Explain what a recession is and how economists decide one has started. Format: a single paragraph of about 150 words, no headings or lists."
+    },
+    {
+      "prompt_id": "448",
+      "prompt": "Explain how hurricanes get their energy from warm oceans. You have about 120 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "449",
+      "prompt": "Describe a desert at night after the heat of the day has gone. Aim for about 110 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "451",
+      "prompt": "Explain why some places are getting more rain while others face drought as the climate warms. The reply should run to about 170 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "452",
+      "prompt": "Describe the northern lights for someone who has never seen them. You have about 130 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "455",
+      "prompt": "Argue that cities should plant more trees as public health infrastructure. Aim for about 160 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "457",
+      "prompt": "Explain why poetry often breaks the rules of grammar. Answer in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "460",
+      "prompt": "Describe what makes a great opening line in a novel. Keep it to roughly 100 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "472",
+      "prompt": "Write a short thank-you note to a teacher who made a difference — around 60 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "474",
+      "prompt": "How can I tell a friend that they hurt my feelings without starting a fight? (About 140 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "475",
+      "prompt": "Explain how to build an emergency fund on a modest income. You have about 150 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "480",
+      "prompt": "How should I respond to a coworker who keeps taking credit for my work? You have about 160 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "481",
+      "prompt": "Give tips for a long-distance relationship. The reply should run to about 130 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "486",
+      "prompt": "Explain how to declutter a small apartment without feeling overwhelmed. The reply should run to about 140 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "488",
+      "prompt": "How can I stop comparing myself to others on social media? Answer in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "493",
+      "prompt": "Is it ethical to use animals in medical research? Format: a single paragraph of about 170 words, no headings or lists."
+    },
+    {
+      "prompt_id": "494",
+      "prompt": "Should self-driving cars be programmed to protect passengers or pedestrians first? Keep it to roughly 150 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "495",
+      "prompt": "Is it better to be a generalist or a specialist in today's job market? (About 160 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "499",
+      "prompt": "Write a letter from a retired astronaut to their younger self. You have about 160 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "506",
+      "prompt": "Write a scene in which a child shows a robot how to play hide and seek. Aim for about 160 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "508",
+      "prompt": "Describe the inside of a clockmaker's shop at midnight. Write about 100 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "510",
+      "prompt": "Describe the last day of summer camp from the perspective of a camp counselor. (About 150 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "512",
+      "prompt": "Write a love letter from a lighthouse to a ship. Format: a single paragraph of about 80 words, no headings or lists."
+    },
+    {
+      "prompt_id": "513",
+      "prompt": "Describe a night market in a city built on the back of a giant turtle. The reply should run to about 140 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "514",
+      "prompt": "Write a short scene in which a ghost tries to get a job. Format: a single paragraph of about 160 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p001",
+      "prompt": "Explain why the sky is blue at midday and red at sunset, using an everyday analogy. Length: roughly 120 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p003",
+      "prompt": "Explain how a pendulum keeps time, for a general audience. Keep it to roughly 90 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "p008",
+      "prompt": "Explain how noise-cancelling headphones produce silence by adding sound. Length: roughly 100 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p013",
+      "prompt": "Explain the difference between weight and mass to a curious ten-year-old. (About 60 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "p014",
+      "prompt": "Argue that the second law of thermodynamics is the most underrated idea in physics. Length: roughly 170 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p019",
+      "prompt": "Explain why leaves change color in autumn. Length: roughly 70 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p028",
+      "prompt": "Explain why humans need sleep, and be honest about what is still unknown. The reply should run to about 150 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "p030",
+      "prompt": "Explain how glass is made from sand, in plain language. Length: roughly 110 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p031",
+      "prompt": "Explain what makes a soap molecule good at lifting grease. Format: a single paragraph of about 100 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p034",
+      "prompt": "Explain how a thunderstorm builds its own wind. Format: a single paragraph of about 120 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p036",
+      "prompt": "Explain the difference between weather and climate, using an everyday analogy. The reply should run to about 100 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "p038",
+      "prompt": "Explain how tree rings record wet and dry years. Answer in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p040",
+      "prompt": "Explain why there are infinitely many prime numbers, for a general audience. Format: a single paragraph of about 140 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p045",
+      "prompt": "Explain the idea of a proof by contradiction, using an everyday analogy. Aim for about 130 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "p052",
+      "prompt": "Explain how a search engine decides which page is most relevant. You have about 140 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "p059",
+      "prompt": "Argue that a promise matters even when breaking it would be convenient. Aim for about 160 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "p062",
+      "prompt": "Argue that boredom is a signal worth listening to. Keep it to roughly 150 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "p066",
+      "prompt": "Explain what makes an explanation satisfying rather than merely correct — around 130 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "p067",
+      "prompt": "Describe the moment someone changes their mind about something important. (About 120 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "p068",
+      "prompt": "Describe the day the first pages came off a printing press in a small European workshop. The reply should run to about 150 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "p070",
+      "prompt": "Describe a Roman street at dusk. (About 140 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "p072",
+      "prompt": "Narrate the building of a medieval cathedral across three generations of builders. You have about 230 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "p074",
+      "prompt": "Describe how a letter traveled from London to a distant colony in 1800 — around 140 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "p077",
+      "prompt": "Describe what happens in the mind during a moment of embarrassment. Answer in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p079",
+      "prompt": "Argue that multitasking is mostly a comforting illusion. Format: a single paragraph of about 150 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p080",
+      "prompt": "Explain how the brain fills in the gaps in what you see. Answer in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p091",
+      "prompt": "Describe a winter market just before it closes. Length: roughly 130 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p094",
+      "prompt": "Write from the point of view of a house that has stood empty for years — around 160 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "p098",
+      "prompt": "Write a short scene in which a child asks a question an adult cannot answer. Format: a single paragraph of about 160 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p099",
+      "prompt": "Narrate a storm arriving at a fishing village. You have about 210 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "p102",
+      "prompt": "Is it ethical for companies to use employee monitoring software for remote workers? Weigh the pros and cons. Length: roughly 170 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p106",
+      "prompt": "Compare REST and GraphQL for a mid-sized e-commerce backend. When should a team choose one over the other? (About 200 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "p107",
+      "prompt": "Break down the main causes of the 2008 financial crisis in a clear, structured way. Length: roughly 180 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p108",
+      "prompt": "Explain the difference between correlation and causation, and provide three non-obvious real-world examples. Format: a single paragraph of about 220 words, no headings or lists."
+    },
+    {
+      "prompt_id": "p111",
+      "prompt": "Write a sarcastic product review for a smart toaster that requires a monthly subscription to brown bread evenly. Length: roughly 150 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p115",
+      "prompt": "Debug this conceptual issue: why does a SQL query with a LEFT JOIN sometimes turn into an INNER JOIN when you add a condition to the WHERE clause? Length: roughly 160 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "p119",
+      "prompt": "Plan a 3-day budget itinerary for a solo traveler visiting Lisbon for the first time. Write about 220 words in a single paragraph, without headings or lists."
+    }
+  ]
+}

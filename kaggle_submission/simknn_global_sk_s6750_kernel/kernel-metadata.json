@@ -1,0 +1,24 @@
+{
+  "id": "xingzhiyu111/name-that-llm-s6750-simknn-global-sk",
+  "title": "Name That LLM S6750 SimKNN Global SK",
+  "code_file": "infer.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "xingzhiyu111/name-that-llm-open-pool-120k-weights",
+    "xingzhiyu111/name-that-llm-deberta-pool120k-weights",
+    "xingzhiyu111/name-that-llm-carrot-mean-s6750",
+    "xingzhiyu111/name-that-llm-offline-bitsandbytes"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen-3/transformers/8b/1"
+  ]
+}

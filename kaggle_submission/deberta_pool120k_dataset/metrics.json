@@ -1,0 +1,18 @@
+{
+  "epoch_frac": 0.25,
+  "accuracy": 0.5092592592592593,
+  "macro_f1": 0.5029393753302118,
+  "correct": 275,
+  "validation_loss": 1.3099218606948853,
+  "train_window_loss": 1.1018805622325816,
+  "train_window_acc": 0.562813575996065,
+  "skipped_fp16_steps": 2,
+  "lrs": [
+    1.25e-06,
+    1.25e-06,
+    5e-06,
+    5e-06
+  ],
+  "peak_vram_mb": 3670.6,
+  "elapsed_min": 14.25
+}

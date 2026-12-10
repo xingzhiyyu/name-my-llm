@@ -1,0 +1,15 @@
+{
+  "id": "xingzhiyu111/name-that-llm-deberta-pool-120k",
+  "title": "Name That LLM DeBERTa Pool 120k",
+  "code_file": "infer.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": ["xingzhiyu111/name-that-llm-deberta-pool120k-weights"],
+  "competition_sources": ["name-that-llm"],
+  "kernel_sources": [],
+  "model_sources": []
+}

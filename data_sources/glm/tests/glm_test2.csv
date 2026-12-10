@@ -1,0 +1,13 @@
+prompt_id,model,response
+1,glm-5.3-flash,"It looks like your message may have been cut off — I only received the sentence fragment ""Nevertheless, we still believe that...""
+
+Feel free to finish your thought, or if you'd like me to complete the sentence for you, let me know the topic or context you have in mind."
+1,glm-5.3,"It looks like you've given me the start of a thought — did your message get cut off, or would you like help finishing it?
+
+If you're drafting something (an essay, a rebuttal, a report), a bit of context would help me tailor it well: what's the ""nevertheless"" pushing back against, and what's the belief you want to express? For example, depending on context, completions might look like:
+
+- ""...the benefits of this approach outweigh the remaining risks.""
+- ""...the evidence, though incomplete, points consistently in one direction.""
+- ""...our original argument remains sound.""
+
+Let me know what you're going for, and I can help you land the phrasing."

@@ -1,0 +1,6 @@
+{
+  "title": "Name That LLM DeBERTa Pool 120k Weights",
+  "id": "xingzhiyu111/name-that-llm-deberta-pool120k-weights",
+  "licenses": [{"name": "CC-BY-SA-4.0"}],
+  "description": "DeBERTa-v3-base checkpoint trained on Carrot Production Name That LLM Open Pool v18 (CC BY-SA 4.0) and the official Name That LLM training split. Best validation checkpoint from the extra epoch (50.93%). Contains model weights and tokenizer files only, with no training passages."
+}

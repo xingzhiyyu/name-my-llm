@@ -1,0 +1,401 @@
+prompt_id,target_length,prompt
+520,100,"Why does the ocean have tides, and why are there two high tides most days? Answer in one self-contained paragraph of roughly 80-120 words."
+521,100,Why does the Moon go through phases? Answer in one self-contained paragraph of roughly 80-120 words.
+522,100,Why do geysers erupt periodically instead of flowing steadily? Answer in one self-contained paragraph of roughly 80-120 words.
+523,100,"Why do shadows have soft edges, and why are they sharper near the object? Answer in one self-contained paragraph of roughly 80-120 words."
+524,100,Why do some substances glow under ultraviolet light? Answer in one self-contained paragraph of roughly 80-120 words.
+525,100,How does a breathalyzer estimate blood alcohol from a breath sample? Answer in one self-contained paragraph of roughly 80-120 words.
+526,100,Why are bird eggs different colors and patterns? Answer in one self-contained paragraph of roughly 80-120 words.
+527,100,Why does the human body need sunlight to make vitamin D? Answer in one self-contained paragraph of roughly 80-120 words.
+528,100,How do some frogs survive being frozen solid? Answer in one self-contained paragraph of roughly 80-120 words.
+529,100,Why does helium make your voice sound higher? Answer in one self-contained paragraph of roughly 80-120 words.
+530,100,Why does falling water look white when the water itself is clear? Answer in one self-contained paragraph of roughly 80-120 words.
+531,100,"Why does sweating cool the body, and why does it work poorly in humid air? Answer in one self-contained paragraph of roughly 80-120 words."
+532,100,How does a cat manage to land on its feet? Answer in one self-contained paragraph of roughly 80-120 words.
+533,100,Why are some stars red and others blue? Answer in one self-contained paragraph of roughly 80-120 words.
+534,100,Why do some planets have rings? Answer in one self-contained paragraph of roughly 80-120 words.
+535,100,"Why does a comet grow a tail, and why does the tail always point away from the Sun? Answer in one self-contained paragraph of roughly 80-120 words."
+536,100,How does a mechanical thermostat switch a heater on and off? Answer in one self-contained paragraph of roughly 80-120 words.
+537,100,Why does a laser beam stay so narrow compared with a flashlight's? Answer in one self-contained paragraph of roughly 80-120 words.
+538,100,"What causes hiccups, and why are they so hard to stop? Answer in one self-contained paragraph of roughly 80-120 words."
+539,100,Why do whales breach out of the water? Answer in one self-contained paragraph of roughly 80-120 words.
+540,100,Why is spider silk so much stronger than steel of the same weight? Answer in one self-contained paragraph of roughly 80-120 words.
+541,100,Why do some seeds only germinate after a fire? Answer in one self-contained paragraph of roughly 80-120 words.
+542,100,Why does one side of a mountain range get heavy rain while the other stays dry? Answer in one self-contained paragraph of roughly 80-120 words.
+543,100,Why do deep lakes turn over in spring and autumn? Answer in one self-contained paragraph of roughly 80-120 words.
+544,100,Why do paper cuts hurt so much more than a larger scrape? Answer in one self-contained paragraph of roughly 80-120 words.
+545,100,Why does restarting a computer fix so many different problems? Answer in one self-contained paragraph of roughly 80-120 words.
+546,100,How does garbage collection free memory that a program no longer needs? Answer in one self-contained paragraph of roughly 80-120 words.
+547,100,"What does a hypervisor do, and how is a virtual machine different from a container? Answer in one self-contained paragraph of roughly 80-120 words."
+548,100,How does a write-ahead log keep a database from losing data after a crash? Answer in one self-contained paragraph of roughly 80-120 words.
+549,100,Why is a GPU better than a CPU for some workloads and worse for others? Answer in one self-contained paragraph of roughly 80-120 words.
+550,100,Why can a badly written regular expression take minutes to match a short string? Answer in one self-contained paragraph of roughly 80-120 words.
+551,100,How does an operating system run dozens of programs at once on a few cores? Answer in one self-contained paragraph of roughly 80-120 words.
+552,100,"What is a content delivery network, and why does it make websites faster? Answer in one self-contained paragraph of roughly 80-120 words."
+553,100,Why do software updates so often break things that used to work? Answer in one self-contained paragraph of roughly 80-120 words.
+554,100,"What is a buffer overflow, and why is it a security problem? Answer in one self-contained paragraph of roughly 80-120 words."
+555,100,Why should a password be salted before it is hashed? Answer in one self-contained paragraph of roughly 80-120 words.
+556,100,What does the halting problem prove about what computers can and cannot do? Answer in one self-contained paragraph of roughly 80-120 words.
+557,100,How does network address translation let many devices on one home network share a single public IP address? Answer in one self-contained paragraph of roughly 80-120 words.
+558,100,Why do two Bluetooth devices need to pair before they can talk? Answer in one self-contained paragraph of roughly 80-120 words.
+559,100,How does a database let many readers and one writer work at the same time? Answer in one self-contained paragraph of roughly 80-120 words.
+560,100,What are the trade-offs between one large codebase and many small services? Answer in one self-contained paragraph of roughly 80-120 words.
+561,100,How does a file system keep track of where a file's data actually sits on disk? Answer in one self-contained paragraph of roughly 80-120 words.
+562,100,How does a language model's tokenizer split text into pieces? Answer in one self-contained paragraph of roughly 80-120 words.
+563,100,How does a checksum detect that data was corrupted in transit? Answer in one self-contained paragraph of roughly 80-120 words.
+564,100,Why does a laptop slow down when it gets hot? Answer in one self-contained paragraph of roughly 80-120 words.
+565,100,How does a touchscreen know where your finger is? Answer in one self-contained paragraph of roughly 80-120 words.
+566,100,Why does Wi-Fi get slow when many networks are nearby? Answer in one self-contained paragraph of roughly 80-120 words.
+567,100,How does a browser keep one malicious page from affecting the rest of your computer? Answer in one self-contained paragraph of roughly 80-120 words.
+568,100,How does an editor let you undo thousands of steps without copying the whole file? Answer in one self-contained paragraph of roughly 80-120 words.
+569,100,Why is it hard for a computer to produce truly random numbers? Answer in one self-contained paragraph of roughly 80-120 words.
+570,100,Does a person deserve credit for an outcome that depended on luck? Answer in one self-contained paragraph of roughly 80-120 words.
+571,100,Does democracy depend on citizens being well informed? Answer in one self-contained paragraph of roughly 80-120 words.
+572,100,"Is moral progress a real thing, or just changing taste? Answer in one self-contained paragraph of roughly 80-120 words."
+573,100,What do we owe to people who will be born after we are gone? Answer in one self-contained paragraph of roughly 80-120 words.
+574,100,"Can suffering have meaning, or is that only a comforting story we tell? Answer in one self-contained paragraph of roughly 80-120 words."
+575,100,How much can a person really know about themselves? Answer in one self-contained paragraph of roughly 80-120 words.
+576,100,"Is charity a duty, or is it always optional and merely praiseworthy? Answer in one self-contained paragraph of roughly 80-120 words."
+577,100,Is there ever a good reason to choose not to know something? Answer in one self-contained paragraph of roughly 80-120 words.
+578,100,Does the language you speak shape what you are able to think? Answer in one self-contained paragraph of roughly 80-120 words.
+579,100,Can a war ever be fought justly? Answer in one self-contained paragraph of roughly 80-120 words.
+580,100,What is the difference between a reason and a cause? Answer in one self-contained paragraph of roughly 80-120 words.
+581,100,Do we have a duty to forgive someone who never apologizes? Answer in one self-contained paragraph of roughly 80-120 words.
+582,100,Should a culture be preserved even if its own members want to abandon it? Answer in one self-contained paragraph of roughly 80-120 words.
+583,100,Is it wrong to enjoy your own happiness while others are suffering? Answer in one self-contained paragraph of roughly 80-120 words.
+584,100,Do we have any obligations to people who are already dead? Answer in one self-contained paragraph of roughly 80-120 words.
+585,100,"Is equality of opportunity enough, or does justice require more? Answer in one self-contained paragraph of roughly 80-120 words."
+586,100,When is it justified to make a decision for someone else's own good? Answer in one self-contained paragraph of roughly 80-120 words.
+587,100,What is the value of studying subjects that have no practical use? Answer in one self-contained paragraph of roughly 80-120 words.
+588,100,Can a person have a duty to themselves? Answer in one self-contained paragraph of roughly 80-120 words.
+589,100,"Is anonymity a good thing for society, or does it mainly enable harm? Answer in one self-contained paragraph of roughly 80-120 words."
+590,100,What is the difference between shame and guilt? Answer in one self-contained paragraph of roughly 80-120 words.
+591,100,Does the fact that a harm happens far away make it less wrong? Answer in one self-contained paragraph of roughly 80-120 words.
+592,100,"Should we always aim for the best outcome, or is good enough often right? Answer in one self-contained paragraph of roughly 80-120 words."
+593,100,"What is intellectual humility, and why is it so hard to practice? Answer in one self-contained paragraph of roughly 80-120 words."
+594,100,Is a tradition worth keeping simply because it has been followed for a long time? Answer in one self-contained paragraph of roughly 80-120 words.
+595,100,Write a short scene in which a night-shift nurse keeps buying advice from a vending machine. Answer in one self-contained paragraph of roughly 80-120 words.
+596,100,Write a short scene in which an auction house puts an unremarkable object on the block and a bidding war breaks out. Answer in one self-contained paragraph of roughly 80-120 words.
+597,100,Write a short scene set in a town where the weather is delivered by truck each morning. Answer in one self-contained paragraph of roughly 80-120 words.
+598,100,Write a short scene about a locksmith who can open any door but refuses one particular request. Answer in one self-contained paragraph of roughly 80-120 words.
+599,100,Write a short scene from the point of view of a guard alone in a seed vault during a long winter. Answer in one self-contained paragraph of roughly 80-120 words.
+600,100,Write a short scene about someone who inherits a house with one room that is always warm. Answer in one self-contained paragraph of roughly 80-120 words.
+601,100,Write a short scene about a street musician whose instrument plays a different tune every time it is picked up. Answer in one self-contained paragraph of roughly 80-120 words.
+602,100,Write a short scene about an elevator operator in a building where each floor belongs to a different year. Answer in one self-contained paragraph of roughly 80-120 words.
+603,100,Write a short scene about a customs officer working at a border that appears on no map. Answer in one self-contained paragraph of roughly 80-120 words.
+604,100,"Write a short scene set on the night a theatre is demolished, seen through the eyes of a stagehand. Answer in one self-contained paragraph of roughly 80-120 words."
+605,100,Write a short scene about a deep-sea diver who finds a door on the seabed. Answer in one self-contained paragraph of roughly 80-120 words.
+606,100,Write a short scene about a tollbooth that only appears on a bridge in fog. Answer in one self-contained paragraph of roughly 80-120 words.
+607,100,Write a short scene about a teacher on the final day of a school that is closing for good. Answer in one self-contained paragraph of roughly 80-120 words.
+608,100,Write a short scene about a postal worker carrying a letter addressed to a place that burned down years ago. Answer in one self-contained paragraph of roughly 80-120 words.
+609,100,Write a short scene about a painter who only paints places that no longer exist. Answer in one self-contained paragraph of roughly 80-120 words.
+610,100,Write a short scene about a shepherd who counts sheep that keep arriving through the fog. Answer in one self-contained paragraph of roughly 80-120 words.
+611,100,Write a short scene about a snowplow driver alone on an empty highway at four in the morning. Answer in one self-contained paragraph of roughly 80-120 words.
+612,100,Write a short scene about a woman who finds a train ticket in a secondhand coat. Answer in one self-contained paragraph of roughly 80-120 words.
+613,100,Write a short scene about an archivist who uncovers a recording of a voice that should not exist. Answer in one self-contained paragraph of roughly 80-120 words.
+614,100,Write a short scene about a child building a raft to reach an island no map shows. Answer in one self-contained paragraph of roughly 80-120 words.
+615,100,Write a short scene about someone returning a library book forty years late. Answer in one self-contained paragraph of roughly 80-120 words.
+616,100,Write a short scene about a seamstress mending a stranger's wedding dress. Answer in one self-contained paragraph of roughly 80-120 words.
+617,100,Write a short scene about a photo developer who sees the same stranger in every roll of film. Answer in one self-contained paragraph of roughly 80-120 words.
+618,100,Write a short scene about a village that agrees to stop speaking for one full day. Answer in one self-contained paragraph of roughly 80-120 words.
+619,100,Write a short scene about a taxi driver who picks up the same passenger every night. Answer in one self-contained paragraph of roughly 80-120 words.
+620,100,"Why does a candle flame go out when you blow on it, yet flicker when you breathe gently? Answer in one self-contained paragraph of roughly 80-120 words."
+621,100,Why does the human body get goosebumps? Answer in one self-contained paragraph of roughly 80-120 words.
+622,100,"How does a jellyfish sting, and why does the sting keep hurting after the animal is gone? Answer in one self-contained paragraph of roughly 80-120 words."
+623,100,Why does water boil at a lower temperature at high altitude? Answer in one self-contained paragraph of roughly 80-120 words.
+624,100,"How do tornadoes form, and why do they appear so rarely? Answer in one self-contained paragraph of roughly 80-120 words."
+625,100,How does a chameleon change color? Answer in one self-contained paragraph of roughly 80-120 words.
+626,100,Why do rivers meander instead of flowing in a straight line? Answer in one self-contained paragraph of roughly 80-120 words.
+627,100,"How does a fossil form, and why are they so rare? Answer in one self-contained paragraph of roughly 80-120 words."
+628,100,Why does a boy's voice crack during puberty? Answer in one self-contained paragraph of roughly 80-120 words.
+629,100,Why do some birds fly in a V formation? Answer in one self-contained paragraph of roughly 80-120 words.
+630,100,Why does the stomach not digest itself? Answer in one self-contained paragraph of roughly 80-120 words.
+631,100,Why do clouds float when water is heavier than air? Answer in one self-contained paragraph of roughly 80-120 words.
+632,100,Why does thunder rumble instead of making one sharp crack? Answer in one self-contained paragraph of roughly 80-120 words.
+633,100,Why does a diamond sparkle more than glass? Answer in one self-contained paragraph of roughly 80-120 words.
+634,100,Why does a metal spoon feel colder than a wooden one at the same temperature? Answer in one self-contained paragraph of roughly 80-120 words.
+635,100,Why do some plants trap and digest insects? Answer in one self-contained paragraph of roughly 80-120 words.
+636,100,How does the human eye distinguish so many colors from only three kinds of cone cells? Answer in one self-contained paragraph of roughly 80-120 words.
+637,100,How does a needle on a vinyl record produce sound? Answer in one self-contained paragraph of roughly 80-120 words.
+638,100,"Why do muscles cramp, and why do cramps often come at night? Answer in one self-contained paragraph of roughly 80-120 words."
+639,100,Why do people get altitude sickness? Answer in one self-contained paragraph of roughly 80-120 words.
+640,100,Why do the constellations visible at night change over the year? Answer in one self-contained paragraph of roughly 80-120 words.
+641,100,Why do sunspots look dark when they are actually hotter than their surroundings? Answer in one self-contained paragraph of roughly 80-120 words.
+642,100,Why do some lizards drop their tails? Answer in one self-contained paragraph of roughly 80-120 words.
+643,100,Why does a woodpecker not injure its brain when it hammers on wood? Answer in one self-contained paragraph of roughly 80-120 words.
+644,100,Why do snakes shed their skin? Answer in one self-contained paragraph of roughly 80-120 words.
+645,100,Why do penguins huddle together? Answer in one self-contained paragraph of roughly 80-120 words.
+646,100,Why is the upper atmosphere colder than the layer just above the ground? Answer in one self-contained paragraph of roughly 80-120 words.
+647,100,Why does the body shiver when it is cold? Answer in one self-contained paragraph of roughly 80-120 words.
+648,100,"What makes a person yawn, and why does seeing someone else yawn spread it? Answer in one self-contained paragraph of roughly 80-120 words."
+649,100,Why does skin turn red and sore after too much sun? Answer in one self-contained paragraph of roughly 80-120 words.
+650,100,How does a fish's swim bladder keep it from sinking? Answer in one self-contained paragraph of roughly 80-120 words.
+651,100,"Why do humans produce tears, and why are there different kinds? Answer in one self-contained paragraph of roughly 80-120 words."
+652,100,How does a submarine control its buoyancy? Answer in one self-contained paragraph of roughly 80-120 words.
+653,100,Why do different planets have such different day lengths? Answer in one self-contained paragraph of roughly 80-120 words.
+654,100,Why is a total solar eclipse such a rare event on Earth? Answer in one self-contained paragraph of roughly 80-120 words.
+655,100,Why does a satellite stay in orbit instead of falling back down? Answer in one self-contained paragraph of roughly 80-120 words.
+656,100,Why does a figure skater spin faster when she pulls her arms in? Answer in one self-contained paragraph of roughly 80-120 words.
+657,100,"Why do car tires need tread, and what makes a car hydroplane? Answer in one self-contained paragraph of roughly 80-120 words."
+658,100,Why does a basketball bounce? Answer in one self-contained paragraph of roughly 80-120 words.
+659,100,How does a hydrogen fuel cell generate electricity? Answer in one self-contained paragraph of roughly 80-120 words.
+660,100,How does a solar panel turn light into electricity? Answer in one self-contained paragraph of roughly 80-120 words.
+661,100,How does an electrical transformer step voltage up and down? Answer in one self-contained paragraph of roughly 80-120 words.
+662,100,Why does an LED give off light of a single color? Answer in one self-contained paragraph of roughly 80-120 words.
+663,100,Why does a magnet lose its strength when it is heated? Answer in one self-contained paragraph of roughly 80-120 words.
+664,100,Why do suspension bridges need expansion joints? Answer in one self-contained paragraph of roughly 80-120 words.
+665,100,Why is steel reinforcement set inside concrete? Answer in one self-contained paragraph of roughly 80-120 words.
+666,100,Why are wind turbine blades twisted and tapered? Answer in one self-contained paragraph of roughly 80-120 words.
+667,100,How does an aircraft wing generate lift? Answer in one self-contained paragraph of roughly 80-120 words.
+668,100,Why does your own voice sound different when you hear it recorded? Answer in one self-contained paragraph of roughly 80-120 words.
+669,100,Why does hair turn gray as people age? Answer in one self-contained paragraph of roughly 80-120 words.
+670,100,Why can a program compiled for one operating system fail to run on another? Answer in one self-contained paragraph of roughly 80-120 words.
+671,100,How does a spell checker decide that a word is misspelled? Answer in one self-contained paragraph of roughly 80-120 words.
+672,100,How does speech recognition turn a recording into text? Answer in one self-contained paragraph of roughly 80-120 words.
+673,100,How does a debugger pause a running program at a breakpoint? Answer in one self-contained paragraph of roughly 80-120 words.
+674,100,How does a processor guess which branch a program will take next? Answer in one self-contained paragraph of roughly 80-120 words.
+675,100,Why does a program often run slowly the first time and faster afterwards? Answer in one self-contained paragraph of roughly 80-120 words.
+676,100,How does a package manager resolve conflicting dependency requirements? Answer in one self-contained paragraph of roughly 80-120 words.
+677,100,"How does a SQL injection attack work, and what stops it? Answer in one self-contained paragraph of roughly 80-120 words."
+678,100,How does a firewall decide which network traffic to block? Answer in one self-contained paragraph of roughly 80-120 words.
+679,100,How does a computer keep its clock accurate across the internet? Answer in one self-contained paragraph of roughly 80-120 words.
+680,100,How does an operating system keep processes from reading each other's memory? Answer in one self-contained paragraph of roughly 80-120 words.
+681,100,How does virtual memory let a program use more memory than the machine has? Answer in one self-contained paragraph of roughly 80-120 words.
+682,100,How does lossless compression shrink a file without losing any information? Answer in one self-contained paragraph of roughly 80-120 words.
+683,100,How do log files help diagnose a crash after the fact? Answer in one self-contained paragraph of roughly 80-120 words.
+684,100,How does an email travel from one address to another? Answer in one self-contained paragraph of roughly 80-120 words.
+685,100,How does a browser cookie keep you signed in between visits? Answer in one self-contained paragraph of roughly 80-120 words.
+686,100,How does single sign-on let one login work across many sites? Answer in one self-contained paragraph of roughly 80-120 words.
+687,100,How does a phone's fingerprint sensor recognize a fingerprint? Answer in one self-contained paragraph of roughly 80-120 words.
+688,100,How does a barcode scanner read a barcode? Answer in one self-contained paragraph of roughly 80-120 words.
+689,100,How does a chip on a payment card make a transaction safer? Answer in one self-contained paragraph of roughly 80-120 words.
+690,100,How does a contactless payment work at close range? Answer in one self-contained paragraph of roughly 80-120 words.
+691,100,How does a file permission system decide who may read or change a file? Answer in one self-contained paragraph of roughly 80-120 words.
+692,100,How does a build system avoid rebuilding everything after a small change? Answer in one self-contained paragraph of roughly 80-120 words.
+693,100,"What does a continuous integration pipeline do, and why is it run so often? Answer in one self-contained paragraph of roughly 80-120 words."
+694,100,How does a VPN tunnel your traffic across a public network? Answer in one self-contained paragraph of roughly 80-120 words.
+695,100,How does an A/B test decide whether one version is better than another? Answer in one self-contained paragraph of roughly 80-120 words.
+696,100,How does a security key sign you in without a password? Answer in one self-contained paragraph of roughly 80-120 words.
+697,100,How does a monitoring system notice a problem before users report it? Answer in one self-contained paragraph of roughly 80-120 words.
+698,100,How does a search box suggest queries as you type? Answer in one self-contained paragraph of roughly 80-120 words.
+699,100,Why does a language model have a limit on how much text it can consider at once? Answer in one self-contained paragraph of roughly 80-120 words.
+700,100,How does retrieval-augmented generation let a model answer from documents it never trained on? Answer in one self-contained paragraph of roughly 80-120 words.
+701,100,How does a speech synthesizer produce a voice that sounds human? Answer in one self-contained paragraph of roughly 80-120 words.
+702,100,How does a diffusion model turn random noise into an image? Answer in one self-contained paragraph of roughly 80-120 words.
+703,100,How does a mapping app find the fastest route through a city? Answer in one self-contained paragraph of roughly 80-120 words.
+704,100,How does a ride-hailing app match drivers with riders? Answer in one self-contained paragraph of roughly 80-120 words.
+705,100,How do video games stop objects from passing through walls? Answer in one self-contained paragraph of roughly 80-120 words.
+706,100,How does a system spread data across many machines? Answer in one self-contained paragraph of roughly 80-120 words.
+707,100,How does a message queue keep work from being lost when a service is busy? Answer in one self-contained paragraph of roughly 80-120 words.
+708,100,How does a web server handle thousands of connections at once? Answer in one self-contained paragraph of roughly 80-120 words.
+709,100,How does HTTP/2 make pages load faster than HTTP/1? Answer in one self-contained paragraph of roughly 80-120 words.
+710,100,How does a computer represent negative numbers in binary? Answer in one self-contained paragraph of roughly 80-120 words.
+711,100,How does UTF-8 encode characters from every language in one byte stream? Answer in one self-contained paragraph of roughly 80-120 words.
+712,100,Why is quicksort usually faster than merge sort in practice? Answer in one self-contained paragraph of roughly 80-120 words.
+713,100,What does a boot loader do when a machine starts up? Answer in one self-contained paragraph of roughly 80-120 words.
+714,100,Why does a computer slow down when the disk is nearly full? Answer in one self-contained paragraph of roughly 80-120 words.
+715,100,How does a display's refresh rate change how motion looks? Answer in one self-contained paragraph of roughly 80-120 words.
+716,100,How does a phone know which way is up? Answer in one self-contained paragraph of roughly 80-120 words.
+717,100,How does a smartwatch measure heart rate from the wrist? Answer in one self-contained paragraph of roughly 80-120 words.
+718,100,How does a robot vacuum map a room? Answer in one self-contained paragraph of roughly 80-120 words.
+719,100,How does a CAPTCHA tell a human from a bot? Answer in one self-contained paragraph of roughly 80-120 words.
+720,100,Is it possible to be fully honest with yourself? Answer in one self-contained paragraph of roughly 80-120 words.
+721,100,Does the fact that something is natural make it good? Answer in one self-contained paragraph of roughly 80-120 words.
+722,100,What makes an apology meaningful rather than merely polite? Answer in one self-contained paragraph of roughly 80-120 words.
+723,100,Is there a moral difference between doing harm and allowing harm to happen? Answer in one self-contained paragraph of roughly 80-120 words.
+724,100,Does a person have a right to be wrong? Answer in one self-contained paragraph of roughly 80-120 words.
+725,100,Is it possible for a person to be fully impartial? Answer in one self-contained paragraph of roughly 80-120 words.
+726,100,What is the value of disagreement? Answer in one self-contained paragraph of roughly 80-120 words.
+727,100,What does it mean to respect someone? Answer in one self-contained paragraph of roughly 80-120 words.
+728,100,"Is a person's character fixed, or can anyone change? Answer in one self-contained paragraph of roughly 80-120 words."
+729,100,What separates a gift from a bribe? Answer in one self-contained paragraph of roughly 80-120 words.
+730,100,"Is gratitude something we owe, or just a feeling? Answer in one self-contained paragraph of roughly 80-120 words."
+731,100,Is envy ever a useful emotion? Answer in one self-contained paragraph of roughly 80-120 words.
+732,100,"Is courage a virtue, or just a temperament? Answer in one self-contained paragraph of roughly 80-120 words."
+733,100,What is the difference between tolerance and indifference? Answer in one self-contained paragraph of roughly 80-120 words.
+734,100,Should people be held responsible for beliefs they were raised with? Answer in one self-contained paragraph of roughly 80-120 words.
+735,100,Is destroying a work of art worse than destroying a useful object? Answer in one self-contained paragraph of roughly 80-120 words.
+736,100,Why should we care about people we will never meet? Answer in one self-contained paragraph of roughly 80-120 words.
+737,100,Is loyalty a virtue or a trap? Answer in one self-contained paragraph of roughly 80-120 words.
+738,100,Does a person have a duty to keep a memory alive? Answer in one self-contained paragraph of roughly 80-120 words.
+739,100,Should we value the process or only the result? Answer in one self-contained paragraph of roughly 80-120 words.
+740,100,Is moral language just a way of expressing feelings? Answer in one self-contained paragraph of roughly 80-120 words.
+741,100,What is the difference between a principle and a rule? Answer in one self-contained paragraph of roughly 80-120 words.
+742,100,Is a person's worth tied to how productive they are? Answer in one self-contained paragraph of roughly 80-120 words.
+743,100,Is it wrong to waste time? Answer in one self-contained paragraph of roughly 80-120 words.
+744,100,Does a society owe its members meaningful work? Answer in one self-contained paragraph of roughly 80-120 words.
+745,100,Is there a real difference between needs and wants? Answer in one self-contained paragraph of roughly 80-120 words.
+746,100,Should we care how we are remembered? Answer in one self-contained paragraph of roughly 80-120 words.
+747,100,Is conflict always bad? Answer in one self-contained paragraph of roughly 80-120 words.
+748,100,Is patience a virtue? Answer in one self-contained paragraph of roughly 80-120 words.
+749,100,Is it wrong to want recognition for doing good? Answer in one self-contained paragraph of roughly 80-120 words.
+750,100,Does having money change what a choice means? Answer in one self-contained paragraph of roughly 80-120 words.
+751,100,Are children and adults responsible in the same way? Answer in one self-contained paragraph of roughly 80-120 words.
+752,100,Should a person be judged by their worst act? Answer in one self-contained paragraph of roughly 80-120 words.
+753,100,Can a tax be just? Answer in one self-contained paragraph of roughly 80-120 words.
+754,100,Is it ethical to have children? Answer in one self-contained paragraph of roughly 80-120 words.
+755,100,Does a person's profession determine their moral worth? Answer in one self-contained paragraph of roughly 80-120 words.
+756,100,Does someone in authority have to model the behaviour they demand? Answer in one self-contained paragraph of roughly 80-120 words.
+757,100,Is curiosity a virtue? Answer in one self-contained paragraph of roughly 80-120 words.
+758,100,Should we care about the suffering of animals in the wild? Answer in one self-contained paragraph of roughly 80-120 words.
+759,100,Does one culture have the right to impose its values on another? Answer in one self-contained paragraph of roughly 80-120 words.
+760,100,Is there a right to privacy after death? Answer in one self-contained paragraph of roughly 80-120 words.
+761,100,Is there a moral difference between a mistake and a failure? Answer in one self-contained paragraph of roughly 80-120 words.
+762,100,Should we be held responsible for what our ancestors did? Answer in one self-contained paragraph of roughly 80-120 words.
+763,100,Is true altruism possible? Answer in one self-contained paragraph of roughly 80-120 words.
+764,100,Does knowing why someone acted change whether the act was wrong? Answer in one self-contained paragraph of roughly 80-120 words.
+765,100,Can a person be moral without being religious? Answer in one self-contained paragraph of roughly 80-120 words.
+766,100,Is it wrong to take pride in work that helps nobody? Answer in one self-contained paragraph of roughly 80-120 words.
+767,100,Do we have a responsibility to protect species we will never see? Answer in one self-contained paragraph of roughly 80-120 words.
+768,100,Is there a difference between being convinced and being certain? Answer in one self-contained paragraph of roughly 80-120 words.
+769,100,"When should a bystander speak up, and when is staying silent defensible? Answer in one self-contained paragraph of roughly 80-120 words."
+770,100,Write a short scene about a boy flying a kite in the hour before a storm. Answer in one self-contained paragraph of roughly 80-120 words.
+771,100,Write a short scene about a door-to-door encyclopedia salesman who keeps returning to the same house. Answer in one self-contained paragraph of roughly 80-120 words.
+772,100,Write a short scene set in a boarding house with one rule that nobody will explain. Answer in one self-contained paragraph of roughly 80-120 words.
+773,100,Write a short scene about a man who sells names for stars. Answer in one self-contained paragraph of roughly 80-120 words.
+774,100,Write a short scene about a woman who measures the sea with a ruler. Answer in one self-contained paragraph of roughly 80-120 words.
+775,100,Write a short scene about a bridge tender who has never once raised the bridge. Answer in one self-contained paragraph of roughly 80-120 words.
+776,100,Write a short scene from the point of view of a night watchman at a dam. Answer in one self-contained paragraph of roughly 80-120 words.
+777,100,Write a short scene about a hotel night porter and a guest who never checks out. Answer in one self-contained paragraph of roughly 80-120 words.
+778,100,Write a short scene about a girl who names the clouds over her town. Answer in one self-contained paragraph of roughly 80-120 words.
+779,100,Write a short scene about an old man who writes a letter to the editor every single day. Answer in one self-contained paragraph of roughly 80-120 words.
+780,100,Write a short scene set in a village where everyone dreams the same dream. Answer in one self-contained paragraph of roughly 80-120 words.
+781,100,Write a short scene about a boy who collects sounds in glass jars. Answer in one self-contained paragraph of roughly 80-120 words.
+782,100,Write a short scene about a doctor making a house call during a storm. Answer in one self-contained paragraph of roughly 80-120 words.
+783,100,Write a short scene about a farmer who plants a field that is not his. Answer in one self-contained paragraph of roughly 80-120 words.
+784,100,Write a short scene about a gravedigger who keeps a list of every name. Answer in one self-contained paragraph of roughly 80-120 words.
+785,100,Write a short scene about a woman who works as a living statue in a city square. Answer in one self-contained paragraph of roughly 80-120 words.
+786,100,Write a short scene about a street sweeper who finds a ring in the gutter. Answer in one self-contained paragraph of roughly 80-120 words.
+787,100,Write a short scene about a bell ringer whose bell rings without anyone touching it. Answer in one self-contained paragraph of roughly 80-120 words.
+788,100,Write a short scene about a night-shift astronomer who finds a star that moves. Answer in one self-contained paragraph of roughly 80-120 words.
+789,100,Write a short scene about a girl who trades her shadow for something she wants. Answer in one self-contained paragraph of roughly 80-120 words.
+790,100,Write a short scene about a boy who finds a door in the trunk of a tree. Answer in one self-contained paragraph of roughly 80-120 words.
+791,100,Write a short scene about a northern town during the week the sun does not set. Answer in one self-contained paragraph of roughly 80-120 words.
+792,100,Write a short scene about a woman who bakes bread every night for a stranger. Answer in one self-contained paragraph of roughly 80-120 words.
+793,100,Write a short scene about a repairman fixing a music box that plays a song nobody knows. Answer in one self-contained paragraph of roughly 80-120 words.
+794,100,Write a short scene about a hunter who refuses to fire. Answer in one self-contained paragraph of roughly 80-120 words.
+795,100,Write a short scene about a man who collects lost umbrellas. Answer in one self-contained paragraph of roughly 80-120 words.
+796,100,Write a short scene about a woman who always reads the last page of a book first. Answer in one self-contained paragraph of roughly 80-120 words.
+797,100,Write a short scene about a village that builds a boat in the middle of the desert. Answer in one self-contained paragraph of roughly 80-120 words.
+798,100,Write a short scene about a woman who keeps one light on in an empty house. Answer in one self-contained paragraph of roughly 80-120 words.
+799,100,Write a short scene about a man who photographs doors. Answer in one self-contained paragraph of roughly 80-120 words.
+800,100,Write a short scene from the point of view of a cat that takes a different route home each night. Answer in one self-contained paragraph of roughly 80-120 words.
+801,100,Write a short scene about a woman who opens a shop that sells nothing at all. Answer in one self-contained paragraph of roughly 80-120 words.
+802,100,Write a short scene about a boy counting the stars until he loses count. Answer in one self-contained paragraph of roughly 80-120 words.
+803,100,Write a short scene about a man mending the fence between two farms that have feuded for years. Answer in one self-contained paragraph of roughly 80-120 words.
+804,100,Write a short scene about a girl who finds a map drawn by her grandmother. Answer in one self-contained paragraph of roughly 80-120 words.
+805,100,Write a short scene about a man who hears a song coming from an empty house. Answer in one self-contained paragraph of roughly 80-120 words.
+806,100,Write a short scene about a woman who plants a tree for everyone she has lost. Answer in one self-contained paragraph of roughly 80-120 words.
+807,100,Write a short scene about a village that elects a child as its mayor. Answer in one self-contained paragraph of roughly 80-120 words.
+808,100,Write a short scene about a man returning a lost dog to the wrong owner. Answer in one self-contained paragraph of roughly 80-120 words.
+809,100,Write a short scene about a girl who builds a machine for sorting memories. Answer in one self-contained paragraph of roughly 80-120 words.
+810,100,Write a short scene about a woman who knows the name of every bird in the valley. Answer in one self-contained paragraph of roughly 80-120 words.
+811,100,Write a short scene about a boy who finds a coin that always lands on its edge. Answer in one self-contained paragraph of roughly 80-120 words.
+812,100,Write a short scene about a man who travels a long way to deliver a single apple. Answer in one self-contained paragraph of roughly 80-120 words.
+813,100,Write a short scene about a woman who keeps a list of things she has never done. Answer in one self-contained paragraph of roughly 80-120 words.
+814,100,Write a short scene about a man who draws the weather on the wall of a room with no windows. Answer in one self-contained paragraph of roughly 80-120 words.
+815,100,Write a short scene about a woman who is paid to be a witness. Answer in one self-contained paragraph of roughly 80-120 words.
+816,100,Write a short scene about a man selling umbrellas in the middle of a drought. Answer in one self-contained paragraph of roughly 80-120 words.
+817,100,Write a short scene about a girl who keeps a jar of fireflies for a friend. Answer in one self-contained paragraph of roughly 80-120 words.
+818,100,Write a short scene about a man who rides the same bus every day and never gets off. Answer in one self-contained paragraph of roughly 80-120 words.
+819,100,Write a short scene about a woman who waters a garden that belongs to nobody. Answer in one self-contained paragraph of roughly 80-120 words.
+820,100,"A battery-electric bus fleet loses range only on humid mornings, although battery health tests are normal. Diagnose the most plausible interacting causes and identify measurements that would distinguish them without assuming a single faulty component. Write in about 100 words, as a single paragraph, with no headings or lists."
+821,120,"A pedestrian footbridge begins vibrating noticeably after solar panels are installed along its railings. Evaluate how altered stiffness, mass, damping, and wind behavior could contribute, and propose observations that would narrow the cause before structural modifications are approved. Write in about 120 words, as a single paragraph, with no headings or lists."
+822,90,"A home heat pump starts short cycling after a smart thermostat is installed, even though outdoor temperatures are unchanged. Compare equipment, sensor, placement, and control-setting explanations, then describe which evidence should be checked first. Write in about 90 words, as a single paragraph, with no headings or lists."
+823,110,"A warehouse conveyor jams at one transfer point immediately after a replacement belt is installed. Develop a diagnostic reasoning process that separates alignment, tension, package flow, and control-timing problems rather than simply recommending another replacement. Write in about 110 words, as a single paragraph, with no headings or lists."
+824,80,"An irrigation pump loses prime overnight but operates normally once restarted. Compare several failure paths involving valves, suction lines, water level, and shutdown controls, and explain what pattern of evidence would support each one. Write in about 80 words, as a single paragraph, with no headings or lists."
+825,130,"A water tank's level readings drift after a routine cleaning, while a manual gauge remains stable. Compare sensor fouling, pressure effects, calibration, and software filtering as explanations, and propose a small set of discriminating tests. Write in about 130 words, as a single paragraph, with no headings or lists."
+826,70,"A bicycle's disc brakes howl only on wet descents after new pads are fitted. Explain the likely interaction among contamination, pad material, rotor condition, and rider technique, and suggest checks that do not compromise safety. Write in about 70 words, as a single paragraph, with no headings or lists."
+827,120,"Elevator doors reopen repeatedly even when the doorway appears clear. Draft a fault-isolation process for a qualified technician that distinguishes obstruction sensors, door mechanics, controller inputs, and environmental interference, with safety taking priority over quick resets. Write in about 120 words, as a single paragraph, with no headings or lists."
+828,100,"A three-dimensional printer begins shifting layers after a firmware update, but only during long prints. Assess whether firmware, acceleration settings, thermal behavior, or mechanical wear is most consistent with the evidence and describe useful controlled tests. Write in about 100 words, as a single paragraph, with no headings or lists."
+829,140,"A community solar installation shows inverter clipping near noon while local grid voltage also rises. Diagnose how panel sizing, inverter limits, cable losses, and grid interaction could produce this pattern, then compare mitigation options without treating maximum output as the only goal. Write in about 140 words, as a single paragraph, with no headings or lists."
+830,110,"A farmer must choose between terminating a cover crop early to preserve soil moisture and letting it grow longer to build biomass and fix nitrogen. Compare the tradeoffs and explain which local measurements should drive the decision. Write in about 110 words, as a single paragraph, with no headings or lists."
+831,90,"A greenhouse tomato grower is choosing between bumblebee colonies and mechanical vibration for pollination. Compare fruit set, labor, animal welfare, disease management, and operational reliability rather than reducing the choice to purchase cost. Write in about 90 words, as a single paragraph, with no headings or lists."
+832,120,"Bottled milk spoils at a farmers market despite being stored in a refrigerated display. Analyze how transport, loading, door openings, thermometer placement, and product rotation could create hidden temperature abuse, and propose a traceable investigation. Write in about 120 words, as a single paragraph, with no headings or lists."
+833,100,"A city wants to revise food date labels to reduce waste without weakening safety. Distinguish quality-based and safety-based dates, identify where consumer confusion arises, and propose a policy that does not rely on telling people to ignore risk. Write in about 100 words, as a single paragraph, with no headings or lists."
+834,150,"Evaluate the claim that regenerative grazing always makes beef production carbon negative. Discuss soil-carbon saturation, measurement baselines, methane, land use, and timescale, and explain what evidence would make the claim credible for a particular farm. Write in about 150 words, as a single paragraph, with no headings or lists."
+835,130,"An aquaculture producer is comparing fishmeal, soy, and insect-based feed. Assess nutritional performance, land and marine impacts, supply stability, cost, and possible unintended consequences, explaining why no single environmental metric is sufficient. Write in about 130 words, as a single paragraph, with no headings or lists."
+836,110,"Compare seed banks with farmer-managed seed networks as strategies for preserving crop diversity. Explain how their strengths differ during ordinary years, after disasters, and when local adaptation is changing faster than stored collections. Write in about 110 words, as a single paragraph, with no headings or lists."
+837,120,"A rooftop farm produces strong summer yields but consumes more water than expected. Design an evaluation that separates irrigation scheduling, container depth, crop choice, heat exposure, and leakage before recommending expansion. Write in about 120 words, as a single paragraph, with no headings or lists."
+838,80,"A public health agency must communicate about food irradiation to a skeptical audience. Explain the benefits and limitations while addressing concerns about nutrition, residues, and worker safety without dismissing unfamiliarity as irrational. Write in about 80 words, as a single paragraph, with no headings or lists."
+839,140,"Assess whether fair-trade certification is always the best way to support smallholder farmers. Consider certification costs, bargaining power, price premiums, auditing, and market access, and identify circumstances where a different trading arrangement might serve producers better. Write in about 140 words, as a single paragraph, with no headings or lists."
+840,140,"A landlord uses an algorithm that rejects applicants with any eviction record, including dismissed cases. Assess the policy's fairness, transparency, and due-process problems, then propose safeguards that preserve legitimate risk assessment without treating a database entry as guilt. Write in about 140 words, as a single paragraph, with no headings or lists."
+841,100,"A public park introduces permits for drone photography. Balance recreation, wildlife disturbance, safety, privacy, and commercial activity, and explain when a targeted restriction would be more defensible than a blanket ban. Write in about 100 words, as a single paragraph, with no headings or lists."
+842,130,"A digital newspaper archive receives requests to remove old but accurate reporting about private individuals. Develop criteria for balancing personal rehabilitation, continuing public interest, and the integrity of the documentary record. Write in about 130 words, as a single paragraph, with no headings or lists."
+843,110,"A city allows cafe seating on sidewalks but wheelchair users can no longer pass comfortably at several locations. Propose an enforceable design and permitting approach that supports street life while treating accessible passage as essential infrastructure. Write in about 110 words, as a single paragraph, with no headings or lists."
+844,150,"An employee reveals confidential internal documents to expose a serious safety violation. Analyze the ethical and institutional tension between whistleblower protection and confidentiality, including minimization, independent verification, retaliation risk, and accountable channels for disclosure. Write in about 150 words, as a single paragraph, with no headings or lists."
+845,120,"A library wants to digitize books whose copyright owners cannot be located. Compare preservation and public access benefits with legal uncertainty, and describe safeguards such as diligent searches, withdrawal procedures, and limits on commercial use. Write in about 120 words, as a single paragraph, with no headings or lists."
+846,130,"A school district uses stop-arm cameras to issue automatic citations to drivers who pass stopped buses. Evaluate effectiveness, evidence quality, notice, appeals, and error correction, explaining why road-safety goals do not eliminate due-process concerns. Write in about 130 words, as a single paragraph, with no headings or lists."
+847,110,"A museum plans to publish three-dimensional replicas of sacred objects acquired from another community. Assess why digital access does not settle questions of consent and control, and propose a governance process that gives source communities meaningful authority. Write in about 110 words, as a single paragraph, with no headings or lists."
+848,100,"A neighborhood seeks a strict nighttime noise ordinance against delivery vehicles while nearby residents depend on late-night services. Balance sleep, worker safety, business needs, and enforcement practicality with measures more specific than simply raising fines. Write in about 100 words, as a single paragraph, with no headings or lists."
+849,140,"A transit agency retains individual trip histories to improve service planning. Evaluate the planning value against reidentification risks, and recommend limits on retention, access, aggregation, and independent oversight without assuming that removing names makes data anonymous. Write in about 140 words, as a single paragraph, with no headings or lists."
+850,120,"A viral preprint claims that a supplement improves memory, but the study has no control group and participants knew what they were taking. Critique the inference and describe the minimum additional evidence needed before the claim deserves coverage. Write in about 120 words, as a single paragraph, with no headings or lists."
+851,70,"A chart shows a measure rising from 98 to 101 using a truncated vertical axis and no units. Explain why the visual may mislead, what context is missing, and what a responsible caption should say before the image is shared. Write in about 70 words, as a single paragraph, with no headings or lists."
+852,110,"Only two percent of a fitness app's users answer a satisfaction survey, and nearly all responses are positive. Explain how self-selection could distort the result and propose a better sampling and follow-up strategy that includes disengaged users. Write in about 110 words, as a single paragraph, with no headings or lists."
+853,130,"A researcher finds that neighborhoods with higher average incomes also have higher average school scores and concludes that raising any family's income will raise its child's scores. Identify the inferential leap and outline analyses that could test narrower claims. Write in about 130 words, as a single paragraph, with no headings or lists."
+854,120,"An A/B test shows a signup increase during its first week, but the effect fades over the next month. Evaluate novelty, seasonality, user composition, and repeated exposure as explanations, and explain how the experiment should influence a launch decision. Write in about 120 words, as a single paragraph, with no headings or lists."
+855,140,"Air-quality sensors are most likely to go offline during severe storms, and analysts simply discard the missing hours. Explain why this can bias estimates of typical pollution and storm impacts, then suggest reporting and modeling approaches that acknowledge the problem. Write in about 140 words, as a single paragraph, with no headings or lists."
+856,130,"After protected bike lanes are installed, reported crashes fall along one corridor. Offer several explanations besides a direct safety effect, including exposure and reporting changes, and identify evidence that would help distinguish them. Write in about 130 words, as a single paragraph, with no headings or lists."
+857,100,"A nutrition study tests forty foods and finds one statistically significant association with better concentration. Explain why multiple comparisons matter, what a cautious report should emphasize, and what kind of follow-up would make the finding more persuasive. Write in about 100 words, as a single paragraph, with no headings or lists."
+858,90,"A podcast invites two commentators who disagree and concludes that the underlying science must be unsettled. Explain why balanced airtime alone cannot establish the weight of evidence, and describe what a listener should examine instead. Write in about 90 words, as a single paragraph, with no headings or lists."
+859,150,"A headline says a common habit doubles the risk of a rare adverse outcome without giving the baseline rate or study design. Explain how absolute risk, relative risk, and observational evidence should shape a responsible rewrite of the headline. Write in about 150 words, as a single paragraph, with no headings or lists."
+860,100,"A website replaces visual CAPTCHAs with audio challenges, but users with hearing loss and auditory-processing difficulties still cannot pass reliably. Compare accessible security alternatives while recognizing that fraud prevention remains a real requirement. Write in about 100 words, as a single paragraph, with no headings or lists."
+861,120,"A station's tactile guidance strips intersect the smoothest wheelchair route at a crowded entrance. Redesign the layout so blind pedestrians and wheelchair users are both considered from the start rather than forcing one group to detour. Write in about 120 words, as a single paragraph, with no headings or lists."
+862,110,"An elevator offers only a voice-operated emergency interface. Identify who is excluded and propose a multimodal alternative that works for deaf users, people with speech disabilities, and anyone unable to speak during an emergency. Write in about 110 words, as a single paragraph, with no headings or lists."
+863,130,"A museum replaces labels with touchscreens to modernize its galleries. Evaluate the change for visitors with low vision, limited dexterity, cognitive disabilities, and no interest in using a device, then recommend a more inclusive interpretation system. Write in about 130 words, as a single paragraph, with no headings or lists."
+864,80,"A transit map relies almost entirely on red, green, and blue lines to distinguish routes. Redesign it to remain usable under color-vision differences, poor printing, and hurried viewing without making the map cluttered. Write in about 80 words, as a single paragraph, with no headings or lists."
+865,100,"A benefits enrollment form uses legal terminology and asks for information in an order that confuses applicants. Explain how plain language, sequencing, examples, and error recovery can reduce cognitive burden without removing legally necessary detail. Write in about 100 words, as a single paragraph, with no headings or lists."
+866,120,"Automatic captions struggle with names and equations in a technical lecture, yet the university treats them as a complete accessibility solution. Evaluate the remaining gaps and design a practical captioning and correction workflow. Write in about 120 words, as a single paragraph, with no headings or lists."
+867,110,"A medication package is difficult for people with low vision or limited hand dexterity to use. Recommend changes to labeling, opening mechanisms, and dose identification while preserving child resistance and avoiding reliance on color alone. Write in about 110 words, as a single paragraph, with no headings or lists."
+868,130,"A city replaces its public-service help desk with a text-only chatbot to cut waiting times. Assess who may be excluded and design a service model that keeps efficiency gains while providing accessible, accountable human assistance. Write in about 130 words, as a single paragraph, with no headings or lists."
+869,140,"An emergency warning system relies mainly on smartphone text alerts and outdoor sirens. Evaluate who might miss or misunderstand warnings and propose a multimodal communication strategy that addresses sensory, language, cognitive, and connectivity barriers. Write in about 140 words, as a single paragraph, with no headings or lists."
+870,130,"A port operator must reduce congestion while shippers demand both lower prices and more reliable departure times. Analyze why optimizing each berth locally may worsen the system, and compare coordination measures using reliability as well as cost. Write in about 130 words, as a single paragraph, with no headings or lists."
+871,120,"A rural grocery cooperative is choosing between direct delivery to scattered homes and neighborhood pickup hubs. Compare transport cost, freshness, access for people without cars, order density, and resilience when roads close. Write in about 120 words, as a single paragraph, with no headings or lists."
+872,150,"An emergency agency must preposition supplies before an unpredictable flood season. Develop a decision framework for balancing uncertain demand, storage cost, shelf life, transport access, and the consequences of shortages without assuming perfect forecasts. Write in about 150 words, as a single paragraph, with no headings or lists."
+873,110,"A ferry runs on time in isolation but passengers frequently miss the last connecting bus. Explain why published punctuality hides a service failure and recommend scheduling or coordination changes based on the whole journey. Write in about 110 words, as a single paragraph, with no headings or lists."
+874,130,"A bicycle-sharing system has empty docks near offices every morning and full docks near apartments, then reverses the pattern in the evening. Interpret the flow and compare rebalancing strategies that do not rely solely on moving bicycles by truck. Write in about 130 words, as a single paragraph, with no headings or lists."
+875,100,"During a snowstorm, an airport cannot clear every runway and taxiway at once. Propose a prioritization framework that considers runway condition, aircraft mix, emergency access, wind, and downstream delays rather than clearing areas by habit. Write in about 100 words, as a single paragraph, with no headings or lists."
+876,140,"Several countries introduce incompatible digital customs-document systems to speed freight clearance. Assess how interoperability, identity, auditability, and commercial confidentiality affect whether digitization actually reduces border delays. Write in about 140 words, as a single paragraph, with no headings or lists."
+877,120,"A food bank receives unpredictable donations with widely varying shelf lives. Design an inventory approach that reduces waste while preserving nutritional variety and fair distribution, explaining why first-in-first-out alone is inadequate. Write in about 120 words, as a single paragraph, with no headings or lists."
+878,110,"A retailer is comparing parcel lockers with doorstep delivery. Evaluate failed-delivery costs, customer travel, accessibility, security, and neighborhood density, and explain why the cheaper option for the company may not be cheaper for the community. Write in about 110 words, as a single paragraph, with no headings or lists."
+879,140,"A railway wants longer overnight maintenance windows to finish repairs faster. Compare fewer long closures with more frequent short ones, accounting for passenger alternatives, worker fatigue, setup time, and the risk of incomplete work. Write in about 140 words, as a single paragraph, with no headings or lists."
+880,150,"A supervisor asks an engineer to approve equipment before safety testing is complete because a contract deadline is near. Analyze the engineer's responsibilities, including documentation, escalation, refusal, and feasible interim limits, without treating silence as a neutral option. Write in about 150 words, as a single paragraph, with no headings or lists."
+881,120,"A manager discovers that a top salesperson has been manipulating activity metrics without breaking explicit rules. Decide how to respond while addressing incentives, customer impact, consistency, and the message sent to the rest of the team. Write in about 120 words, as a single paragraph, with no headings or lists."
+882,140,"A journalist verifies that hacked documents reveal a matter of substantial public interest but also contain private details. Analyze whether and how publication can be justified, focusing on authenticity, minimization, harm, and accountability rather than assuming leaked material must be published. Write in about 140 words, as a single paragraph, with no headings or lists."
+883,130,"A clinic uses an algorithm to allocate scarce appointments, but clinicians sometimes see urgent cases the system ranks low. Design an oversight approach that preserves timely human judgment while detecting both algorithmic and clinician bias. Write in about 130 words, as a single paragraph, with no headings or lists."
+884,100,"A social worker receives an expensive gift from a grateful client with limited income. Explain the boundary, dependency, and fairness concerns, and describe a response that respects the client's dignity without accepting inappropriate obligations. Write in about 100 words, as a single paragraph, with no headings or lists."
+885,120,"An industry sponsor asks a university researcher not to publish unfavorable results that were not anticipated in the contract. Assess academic independence, contractual obligations, participant interests, and appropriate disclosure or escalation. Write in about 120 words, as a single paragraph, with no headings or lists."
+886,110,"A product manager asks a developer to make subscription cancellation harder because growth targets are at risk. Evaluate the ethical problem with this design and propose an alternative way to improve retention without trapping users. Write in about 110 words, as a single paragraph, with no headings or lists."
+887,130,"A recruiter finds that an automated screening tool rejects many candidates with career gaps and nonlinear work histories. Explain how historical data can encode this pattern and design an audit that includes candidates who never reached human review. Write in about 130 words, as a single paragraph, with no headings or lists."
+888,120,"A researcher is pressured to remove an inconvenient outlier because a sponsor dislikes the resulting trend. Distinguish legitimate data-quality exclusion from motivated exclusion, and describe transparent analyses that preserve scientific integrity. Write in about 120 words, as a single paragraph, with no headings or lists."
+889,100,"A customer-support agent wants to issue a refund beyond policy for someone facing a sudden hardship. Balance compassion, consistency, authority, and precedent, and propose what the agent and manager should each do next. Write in about 100 words, as a single paragraph, with no headings or lists."
+890,90,"An article argues that waking at five in the morning causes entrepreneurial success because several famous founders do it. Identify survivorship, selection, and causal problems, then rewrite the claim so it matches the evidence. Write in about 90 words, as a single paragraph, with no headings or lists."
+891,140,"Class sizes fall and test scores rise in the same year that a new curriculum is introduced. Explain why the improvement cannot be assigned confidently to either change and propose a research design that separates their effects. Write in about 140 words, as a single paragraph, with no headings or lists."
+892,130,"In a randomized trial, some participants stop taking the assigned treatment. Compare intention-to-treat and per-protocol analyses, explaining what question each answers and why reporting only the more favorable result can mislead. Write in about 130 words, as a single paragraph, with no headings or lists."
+893,100,"A taste test displays brand labels before asking participants which drink tastes better. Explain how expectations can shape both experience and reporting, and design a blinding procedure that preserves the practical meaning of the result. Write in about 100 words, as a single paragraph, with no headings or lists."
+894,120,"A study finds that adults who exercise more perform better on cognitive tests. Analyze confounding, reverse causality, and measurement issues, then describe evidence that would strengthen a causal interpretation. Write in about 120 words, as a single paragraph, with no headings or lists."
+895,110,"A very large study detects a tiny performance difference with strong statistical significance. Explain why statistical and practical importance differ and describe how cost, baseline performance, and decision context should affect interpretation. Write in about 110 words, as a single paragraph, with no headings or lists."
+896,130,"A university treats student teaching evaluations as a direct measure of learning. Evaluate this proxy metric in light of grading leniency, student expectations, accessibility, and possible bias, then suggest complementary evidence. Write in about 130 words, as a single paragraph, with no headings or lists."
+897,140,"A careful replication finds an effect smaller than the original study but in the same direction. Explain why this is not simply a failure or a confirmation, considering precision, publication incentives, design differences, and cumulative evidence. Write in about 140 words, as a single paragraph, with no headings or lists."
+898,120,"Researchers want to release participant-level data from a small town where occupations and medical histories could identify people. Balance scientific reproducibility with privacy and propose forms of controlled openness beyond simple name removal. Write in about 120 words, as a single paragraph, with no headings or lists."
+899,150,"A screening model has high overall accuracy but produces poorly calibrated risk scores for several demographic groups. Explain why accuracy alone is insufficient and compare calibration, false-negative burdens, and decision thresholds when evaluating deployment. Write in about 150 words, as a single paragraph, with no headings or lists."
+900,110,"A sign-language interpreter at a diplomatic banquet realizes that two rival delegates are secretly exchanging affectionate jokes through her translations, although their public speeches remain hostile. Write the moment she decides what professional neutrality requires. Write in about 110 words, as a single paragraph, with no headings or lists."
+901,100,"A sound recordist collecting elevator noises hears the same unusual apology spoken in different voices inside buildings across the city. Narrate the discovery through the recordist's growing suspicion that the message is intended for one particular listener. Write in about 100 words, as a single paragraph, with no headings or lists."
+902,120,"An orchestra's page turner notices that the printed score changes whenever the conductor lies, turning rehearsals into an unsettling record of hidden motives. Write a scene in which the page turner tests the pattern during a crucial performance. Write in about 120 words, as a single paragraph, with no headings or lists."
+903,90,"Two rival food-cart owners accidentally accept the same wedding catering job and must share one tiny kitchen tent. Write the argument that gradually reveals why each secretly admires the other's cooking. Write in about 90 words, as a single paragraph, with no headings or lists."
+904,130,"A court stenographer realizes that a witness is quoting passages from her private journal, including an entry written only the night before. Write her immediate response while she tries to preserve an accurate official transcript. Write in about 130 words, as a single paragraph, with no headings or lists."
+905,110,"A hotel housekeeper begins finding belongings that guests have not lost yet: a repaired watch, a missing button, and a letter that has not been written. Narrate the discovery of the pattern without explaining it too neatly. Write in about 110 words, as a single paragraph, with no headings or lists."
+906,100,"A retired auctioneer hears their own unmistakable voice placing bids at an auction they never attended. Write the telephone call in which they try to buy the recording without revealing why it frightens them. Write in about 100 words, as a single paragraph, with no headings or lists."
+907,90,"The custodian of a newly acquired meteorite becomes convinced that the rock is politely refusing to be weighed, producing a different answer whenever someone uses forceful language. Write a whimsical laboratory scene grounded in believable procedure. Write in about 90 words, as a single paragraph, with no headings or lists."
+908,120,"A marathon runner and the driver of the course-sweeper vehicle begin exchanging brief messages through objects left along the route. Write the final kilometers of the race as their messages change from practical warnings to encouragement. Write in about 120 words, as a single paragraph, with no headings or lists."
+909,140,"An emergency dispatcher coaching a caller through a crisis realizes the caller is describing the dispatcher's own childhood home, down to a hidden detail no listing would mention. Write the conversation while keeping the dispatcher focused on saving the caller. Write in about 140 words, as a single paragraph, with no headings or lists."
+910,140,"A water utility can either replace its oldest pipes or repair a much larger network of moderately damaged ones with the same budget. Compare disruption, failure risk, uncertain condition data, and long-term maintenance before recommending a strategy. Write in about 140 words, as a single paragraph, with no headings or lists."
+911,130,"A city can open only three cooling centers before a heat wave. Compare possible locations using transit access, neighborhood age, housing quality, and heat exposure, and explain how to avoid choosing sites solely because they are cheap. Write in about 130 words, as a single paragraph, with no headings or lists."
+912,110,"A school library must serve both collaborative classes and students who need quiet to read. Compare an open-plan redesign with separate zones, accounting for supervision, acoustics, flexible scheduling, and students with sensory sensitivities. Write in about 110 words, as a single paragraph, with no headings or lists."
+913,120,"A town is choosing between mandatory curbside compost collection and a voluntary opt-in program. Compare participation, contamination, cost, renters' access, and equity, then recommend a policy that can adjust if early results disappoint. Write in about 120 words, as a single paragraph, with no headings or lists."
+914,140,"A downtown is considering a congestion charge or higher parking fees to reduce traffic. Compare who pays, travel alternatives, emissions, business effects, and revenue use, explaining why the policies are not interchangeable. Write in about 140 words, as a single paragraph, with no headings or lists."
+915,130,"A clinic considers overbooking appointments because many patients do not arrive. Compare reduced idle time with longer waits, rushed visits, and loss of trust, and suggest safeguards for days when nearly everyone shows up. Write in about 130 words, as a single paragraph, with no headings or lists."
+916,150,"A growing suburb must choose between electric buses and a tram line for its busiest corridor. Compare capital cost, operating flexibility, ridership uncertainty, construction disruption, accessibility, and future land-use changes without assuming the newest technology is automatically best. Write in about 150 words, as a single paragraph, with no headings or lists."
+917,120,"A local newsroom must choose between a metered paywall and a voluntary membership model. Compare predictable revenue, audience reach, civic information access, and editorial independence, and explain what evidence should guide the decision. Write in about 120 words, as a single paragraph, with no headings or lists."
+918,140,"A company must place a service in one cloud region or distribute it across several. Compare data residency, latency, cost, operational complexity, and failure recovery, and identify the business conditions that would justify each architecture. Write in about 140 words, as a single paragraph, with no headings or lists."
+919,130,"A school with a fixed completion grant must choose between expanding small scholarships and adding a structured mentoring program. Compare immediate financial barriers, belonging, advising capacity, and measurable outcomes, then recommend how to evaluate the choice fairly. Write in about 130 words, as a single paragraph, with no headings or lists."

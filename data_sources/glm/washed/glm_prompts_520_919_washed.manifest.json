@@ -1,0 +1,1614 @@
+{
+  "version": 1,
+  "prompts_file": "/Users/xingzhiyu/Documents/name-llm/data_sources/prompts/washed/ntl_prompts_520_919_washed.csv",
+  "prompt_count": 400,
+  "source_prompt_count": 400,
+  "models": [
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "created_at": "2026-12-09T13:28:09+00:00",
+  "updated_at": "2026-12-09T13:28:09+00:00",
+  "prompts": [
+    {
+      "prompt_id": "520",
+      "prompt": "Why does the ocean have tides, and why are there two high tides most days? — around 41 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "521",
+      "prompt": "Why does the Moon go through phases? Keep it to roughly 106 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "522",
+      "prompt": "Why do geysers erupt periodically instead of flowing steadily? Write about 154 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "523",
+      "prompt": "Why do shadows have soft edges, and why are they sharper near the object? Keep it to roughly 80 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "524",
+      "prompt": "Why do some substances glow under ultraviolet light? You have about 58 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "525",
+      "prompt": "How does a breathalyzer estimate blood alcohol from a breath sample? Write about 54 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "526",
+      "prompt": "Why are bird eggs different colors and patterns? (About 115 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "527",
+      "prompt": "Why does the human body need sunlight to make vitamin D? Length: roughly 76 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "528",
+      "prompt": "How do some frogs survive being frozen solid? Write about 69 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "529",
+      "prompt": "Why does helium make your voice sound higher? Length: roughly 242 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "530",
+      "prompt": "Why does falling water look white when the water itself is clear? Keep it to roughly 110 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "531",
+      "prompt": "Why does sweating cool the body, and why does it work poorly in humid air? Length: roughly 186 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "532",
+      "prompt": "How does a cat manage to land on its feet? Aim for about 80 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "533",
+      "prompt": "Why are some stars red and others blue? (About 41 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "534",
+      "prompt": "Why do some planets have rings? (About 175 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "535",
+      "prompt": "Why does a comet grow a tail, and why does the tail always point away from the Sun? Write about 146 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "536",
+      "prompt": "How does a mechanical thermostat switch a heater on and off? Write about 180 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "537",
+      "prompt": "Why does a laser beam stay so narrow compared with a flashlight's? You have about 115 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "538",
+      "prompt": "What causes hiccups, and why are they so hard to stop? Answer in about 99 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "539",
+      "prompt": "Why do whales breach out of the water? The reply should run to about 75 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "540",
+      "prompt": "Why is spider silk so much stronger than steel of the same weight? The reply should run to about 52 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "541",
+      "prompt": "Why do some seeds only germinate after a fire? Format: a single paragraph of about 106 words, no headings or lists."
+    },
+    {
+      "prompt_id": "542",
+      "prompt": "Why does one side of a mountain range get heavy rain while the other stays dry? Write about 49 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "543",
+      "prompt": "Why do deep lakes turn over in spring and autumn? Answer in about 178 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "544",
+      "prompt": "Why do paper cuts hurt so much more than a larger scrape? The reply should run to about 217 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "545",
+      "prompt": "Why does restarting a computer fix so many different problems? Length: roughly 65 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "546",
+      "prompt": "How does garbage collection free memory that a program no longer needs? Length: roughly 186 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "547",
+      "prompt": "What does a hypervisor do, and how is a virtual machine different from a container? Keep it to roughly 121 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "548",
+      "prompt": "How does a write-ahead log keep a database from losing data after a crash? Length: roughly 90 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "549",
+      "prompt": "Why is a GPU better than a CPU for some workloads and worse for others? Aim for about 110 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "550",
+      "prompt": "Why can a badly written regular expression take minutes to match a short string? — around 160 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "551",
+      "prompt": "How does an operating system run dozens of programs at once on a few cores? Answer in about 242 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "552",
+      "prompt": "What is a content delivery network, and why does it make websites faster? Aim for about 82 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "553",
+      "prompt": "Why do software updates so often break things that used to work? The reply should run to about 111 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "554",
+      "prompt": "What is a buffer overflow, and why is it a security problem? Aim for about 83 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "555",
+      "prompt": "Why should a password be salted before it is hashed? The reply should run to about 64 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "556",
+      "prompt": "What does the halting problem prove about what computers can and cannot do? — around 217 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "557",
+      "prompt": "How does network address translation let many devices on one home network share a single public IP address? — around 57 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "558",
+      "prompt": "Why do two Bluetooth devices need to pair before they can talk? Keep it to roughly 90 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "559",
+      "prompt": "How does a database let many readers and one writer work at the same time? Format: a single paragraph of about 244 words, no headings or lists."
+    },
+    {
+      "prompt_id": "560",
+      "prompt": "What are the trade-offs between one large codebase and many small services? Length: roughly 55 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "561",
+      "prompt": "How does a file system keep track of where a file's data actually sits on disk? Length: roughly 49 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "562",
+      "prompt": "How does a language model's tokenizer split text into pieces? — around 195 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "563",
+      "prompt": "How does a checksum detect that data was corrupted in transit? Format: a single paragraph of about 49 words, no headings or lists."
+    },
+    {
+      "prompt_id": "564",
+      "prompt": "Why does a laptop slow down when it gets hot? (About 55 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "565",
+      "prompt": "How does a touchscreen know where your finger is? Length: roughly 78 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "566",
+      "prompt": "Why does Wi-Fi get slow when many networks are nearby? (About 72 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "567",
+      "prompt": "How does a browser keep one malicious page from affecting the rest of your computer? Length: roughly 88 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "568",
+      "prompt": "How does an editor let you undo thousands of steps without copying the whole file? You have about 226 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "569",
+      "prompt": "Why is it hard for a computer to produce truly random numbers? Format: a single paragraph of about 244 words, no headings or lists."
+    },
+    {
+      "prompt_id": "570",
+      "prompt": "Does a person deserve credit for an outcome that depended on luck? Format: a single paragraph of about 85 words, no headings or lists."
+    },
+    {
+      "prompt_id": "571",
+      "prompt": "Does democracy depend on citizens being well informed? The reply should run to about 67 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "572",
+      "prompt": "Is moral progress a real thing, or just changing taste? (About 104 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "573",
+      "prompt": "What do we owe to people who will be born after we are gone? Aim for about 60 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "574",
+      "prompt": "Can suffering have meaning, or is that only a comforting story we tell? You have about 131 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "575",
+      "prompt": "How much can a person really know about themselves? The reply should run to about 64 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "576",
+      "prompt": "Is charity a duty, or is it always optional and merely praiseworthy? Length: roughly 103 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "577",
+      "prompt": "Is there ever a good reason to choose not to know something? (About 162 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "578",
+      "prompt": "Does the language you speak shape what you are able to think? — around 123 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "579",
+      "prompt": "Can a war ever be fought justly? Write about 40 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "580",
+      "prompt": "What is the difference between a reason and a cause? Length: roughly 80 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "581",
+      "prompt": "Do we have a duty to forgive someone who never apologizes? Answer in about 51 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "582",
+      "prompt": "Should a culture be preserved even if its own members want to abandon it? Format: a single paragraph of about 89 words, no headings or lists."
+    },
+    {
+      "prompt_id": "583",
+      "prompt": "Is it wrong to enjoy your own happiness while others are suffering? (About 64 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "584",
+      "prompt": "Do we have any obligations to people who are already dead? Length: roughly 217 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "585",
+      "prompt": "Is equality of opportunity enough, or does justice require more? — around 111 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "586",
+      "prompt": "When is it justified to make a decision for someone else's own good? Length: roughly 237 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "587",
+      "prompt": "What is the value of studying subjects that have no practical use? Format: a single paragraph of about 49 words, no headings or lists."
+    },
+    {
+      "prompt_id": "588",
+      "prompt": "Can a person have a duty to themselves? Aim for about 61 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "589",
+      "prompt": "Is anonymity a good thing for society, or does it mainly enable harm? Keep it to roughly 139 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "590",
+      "prompt": "What is the difference between shame and guilt? You have about 45 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "591",
+      "prompt": "Does the fact that a harm happens far away make it less wrong? Format: a single paragraph of about 225 words, no headings or lists."
+    },
+    {
+      "prompt_id": "592",
+      "prompt": "Should we always aim for the best outcome, or is good enough often right? Answer in about 40 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "593",
+      "prompt": "What is intellectual humility, and why is it so hard to practice? Keep it to roughly 67 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "594",
+      "prompt": "Is a tradition worth keeping simply because it has been followed for a long time? Answer in about 68 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "595",
+      "prompt": "Write a short scene in which a night-shift nurse keeps buying advice from a vending machine. Format: a single paragraph of about 62 words, no headings or lists."
+    },
+    {
+      "prompt_id": "596",
+      "prompt": "Write a short scene in which an auction house puts an unremarkable object on the block and a bidding war breaks out. Format: a single paragraph of about 155 words, no headings or lists."
+    },
+    {
+      "prompt_id": "597",
+      "prompt": "Write a short scene set in a town where the weather is delivered by truck each morning. Length: roughly 146 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "598",
+      "prompt": "Write a short scene about a locksmith who can open any door but refuses one particular request. Write about 181 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "599",
+      "prompt": "Write a short scene from the point of view of a guard alone in a seed vault during a long winter. You have about 79 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "600",
+      "prompt": "Write a short scene about someone who inherits a house with one room that is always warm. Format: a single paragraph of about 238 words, no headings or lists."
+    },
+    {
+      "prompt_id": "601",
+      "prompt": "Write a short scene about a street musician whose instrument plays a different tune every time it is picked up. (About 59 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "602",
+      "prompt": "Write a short scene about an elevator operator in a building where each floor belongs to a different year. Answer in about 82 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "603",
+      "prompt": "Write a short scene about a customs officer working at a border that appears on no map. You have about 74 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "604",
+      "prompt": "Write a short scene set on the night a theatre is demolished, seen through the eyes of a stagehand. (About 63 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "605",
+      "prompt": "Write a short scene about a deep-sea diver who finds a door on the seabed. The reply should run to about 52 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "606",
+      "prompt": "Write a short scene about a tollbooth that only appears on a bridge in fog. Keep it to roughly 134 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "607",
+      "prompt": "Write a short scene about a teacher on the final day of a school that is closing for good. Keep it to roughly 150 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "608",
+      "prompt": "Write a short scene about a postal worker carrying a letter addressed to a place that burned down years ago. Length: roughly 162 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "609",
+      "prompt": "Write a short scene about a painter who only paints places that no longer exist. Write about 73 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "610",
+      "prompt": "Write a short scene about a shepherd who counts sheep that keep arriving through the fog. (About 195 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "611",
+      "prompt": "Write a short scene about a snowplow driver alone on an empty highway at four in the morning. Write about 72 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "612",
+      "prompt": "Write a short scene about a woman who finds a train ticket in a secondhand coat. Aim for about 99 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "613",
+      "prompt": "Write a short scene about an archivist who uncovers a recording of a voice that should not exist. (About 128 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "614",
+      "prompt": "Write a short scene about a child building a raft to reach an island no map shows. You have about 45 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "615",
+      "prompt": "Write a short scene about someone returning a library book forty years late. Answer in about 230 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "616",
+      "prompt": "Write a short scene about a seamstress mending a stranger's wedding dress. Length: roughly 45 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "617",
+      "prompt": "Write a short scene about a photo developer who sees the same stranger in every roll of film. You have about 128 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "618",
+      "prompt": "Write a short scene about a village that agrees to stop speaking for one full day. The reply should run to about 63 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "619",
+      "prompt": "Write a short scene about a taxi driver who picks up the same passenger every night — around 61 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "620",
+      "prompt": "Why does a candle flame go out when you blow on it, yet flicker when you breathe gently? Length: roughly 56 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "621",
+      "prompt": "Why does the human body get goosebumps? Write about 86 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "622",
+      "prompt": "How does a jellyfish sting, and why does the sting keep hurting after the animal is gone? You have about 186 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "623",
+      "prompt": "Why does water boil at a lower temperature at high altitude? Format: a single paragraph of about 109 words, no headings or lists."
+    },
+    {
+      "prompt_id": "624",
+      "prompt": "How do tornadoes form, and why do they appear so rarely? Answer in about 211 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "625",
+      "prompt": "How does a chameleon change color? Length: roughly 195 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "626",
+      "prompt": "Why do rivers meander instead of flowing in a straight line? The reply should run to about 237 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "627",
+      "prompt": "How does a fossil form, and why are they so rare? You have about 58 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "628",
+      "prompt": "Why does a boy's voice crack during puberty? Aim for about 123 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "629",
+      "prompt": "Why do some birds fly in a V formation? You have about 239 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "630",
+      "prompt": "Why does the stomach not digest itself? Format: a single paragraph of about 61 words, no headings or lists."
+    },
+    {
+      "prompt_id": "631",
+      "prompt": "Why do clouds float when water is heavier than air? Aim for about 180 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "632",
+      "prompt": "Why does thunder rumble instead of making one sharp crack? Write about 123 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "633",
+      "prompt": "Why does a diamond sparkle more than glass? — around 111 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "634",
+      "prompt": "Why does a metal spoon feel colder than a wooden one at the same temperature? Format: a single paragraph of about 168 words, no headings or lists."
+    },
+    {
+      "prompt_id": "635",
+      "prompt": "Why do some plants trap and digest insects? (About 89 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "636",
+      "prompt": "How does the human eye distinguish so many colors from only three kinds of cone cells? (About 118 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "637",
+      "prompt": "How does a needle on a vinyl record produce sound? Write about 52 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "638",
+      "prompt": "Why do muscles cramp, and why do cramps often come at night? The reply should run to about 222 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "639",
+      "prompt": "Why do people get altitude sickness? Format: a single paragraph of about 83 words, no headings or lists."
+    },
+    {
+      "prompt_id": "640",
+      "prompt": "Why do the constellations visible at night change over the year? The reply should run to about 242 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "641",
+      "prompt": "Why do sunspots look dark when they are actually hotter than their surroundings? Format: a single paragraph of about 175 words, no headings or lists."
+    },
+    {
+      "prompt_id": "642",
+      "prompt": "Why do some lizards drop their tails? Aim for about 58 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "643",
+      "prompt": "Why does a woodpecker not injure its brain when it hammers on wood? Length: roughly 86 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "644",
+      "prompt": "Why do snakes shed their skin? — around 104 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "645",
+      "prompt": "Why do penguins huddle together? Answer in about 67 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "646",
+      "prompt": "Why is the upper atmosphere colder than the layer just above the ground? — around 175 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "647",
+      "prompt": "Why does the body shiver when it is cold? You have about 89 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "648",
+      "prompt": "What makes a person yawn, and why does seeing someone else yawn spread it? You have about 58 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "649",
+      "prompt": "Why does skin turn red and sore after too much sun? Write about 63 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "650",
+      "prompt": "How does a fish's swim bladder keep it from sinking? You have about 49 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "651",
+      "prompt": "Why do humans produce tears, and why are there different kinds? — around 185 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "652",
+      "prompt": "How does a submarine control its buoyancy? You have about 40 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "653",
+      "prompt": "Why do different planets have such different day lengths? — around 170 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "654",
+      "prompt": "Why is a total solar eclipse such a rare event on Earth? Length: roughly 134 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "655",
+      "prompt": "Why does a satellite stay in orbit instead of falling back down? Keep it to roughly 63 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "656",
+      "prompt": "Why does a figure skater spin faster when she pulls her arms in? Aim for about 42 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "657",
+      "prompt": "Why do car tires need tread, and what makes a car hydroplane? (About 181 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "658",
+      "prompt": "Why does a basketball bounce? Keep it to roughly 51 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "659",
+      "prompt": "How does a hydrogen fuel cell generate electricity? — around 104 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "660",
+      "prompt": "How does a solar panel turn light into electricity? Format: a single paragraph of about 61 words, no headings or lists."
+    },
+    {
+      "prompt_id": "661",
+      "prompt": "How does an electrical transformer step voltage up and down? The reply should run to about 135 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "662",
+      "prompt": "Why does an LED give off light of a single color? Answer in about 52 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "663",
+      "prompt": "Why does a magnet lose its strength when it is heated? (About 125 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "664",
+      "prompt": "Why do suspension bridges need expansion joints? — around 140 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "665",
+      "prompt": "Why is steel reinforcement set inside concrete? Write about 52 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "666",
+      "prompt": "Why are wind turbine blades twisted and tapered? You have about 146 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "667",
+      "prompt": "How does an aircraft wing generate lift? Format: a single paragraph of about 174 words, no headings or lists."
+    },
+    {
+      "prompt_id": "668",
+      "prompt": "Why does your own voice sound different when you hear it recorded? — around 135 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "669",
+      "prompt": "Why does hair turn gray as people age? Keep it to roughly 82 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "670",
+      "prompt": "Why can a program compiled for one operating system fail to run on another? The reply should run to about 256 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "671",
+      "prompt": "How does a spell checker decide that a word is misspelled? You have about 55 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "672",
+      "prompt": "How does speech recognition turn a recording into text? Write about 224 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "673",
+      "prompt": "How does a debugger pause a running program at a breakpoint? Write about 57 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "674",
+      "prompt": "How does a processor guess which branch a program will take next? You have about 135 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "675",
+      "prompt": "Why does a program often run slowly the first time and faster afterwards? — around 174 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "676",
+      "prompt": "How does a package manager resolve conflicting dependency requirements? Format: a single paragraph of about 134 words, no headings or lists."
+    },
+    {
+      "prompt_id": "677",
+      "prompt": "How does a SQL injection attack work, and what stops it? Aim for about 74 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "678",
+      "prompt": "How does a firewall decide which network traffic to block? Keep it to roughly 79 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "679",
+      "prompt": "How does a computer keep its clock accurate across the internet? You have about 58 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "680",
+      "prompt": "How does an operating system keep processes from reading each other's memory? Aim for about 40 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "681",
+      "prompt": "How does virtual memory let a program use more memory than the machine has? Write about 110 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "682",
+      "prompt": "How does lossless compression shrink a file without losing any information? Format: a single paragraph of about 127 words, no headings or lists."
+    },
+    {
+      "prompt_id": "683",
+      "prompt": "How do log files help diagnose a crash after the fact? Format: a single paragraph of about 64 words, no headings or lists."
+    },
+    {
+      "prompt_id": "684",
+      "prompt": "How does an email travel from one address to another? You have about 73 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "685",
+      "prompt": "How does a browser cookie keep you signed in between visits? Format: a single paragraph of about 164 words, no headings or lists."
+    },
+    {
+      "prompt_id": "686",
+      "prompt": "How does single sign-on let one login work across many sites? Write about 195 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "687",
+      "prompt": "How does a phone's fingerprint sensor recognize a fingerprint? Length: roughly 180 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "688",
+      "prompt": "How does a barcode scanner read a barcode? Answer in about 155 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "689",
+      "prompt": "How does a chip on a payment card make a transaction safer? Format: a single paragraph of about 179 words, no headings or lists."
+    },
+    {
+      "prompt_id": "690",
+      "prompt": "How does a contactless payment work at close range? (About 119 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "691",
+      "prompt": "How does a file permission system decide who may read or change a file? (About 72 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "692",
+      "prompt": "How does a build system avoid rebuilding everything after a small change? Aim for about 87 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "693",
+      "prompt": "What does a continuous integration pipeline do, and why is it run so often? The reply should run to about 154 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "694",
+      "prompt": "How does a VPN tunnel your traffic across a public network? Keep it to roughly 127 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "695",
+      "prompt": "How does an A/B test decide whether one version is better than another? Keep it to roughly 135 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "696",
+      "prompt": "How does a security key sign you in without a password? Keep it to roughly 128 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "697",
+      "prompt": "How does a monitoring system notice a problem before users report it? Write about 67 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "698",
+      "prompt": "How does a search box suggest queries as you type? (About 50 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "699",
+      "prompt": "Why does a language model have a limit on how much text it can consider at once? Keep it to roughly 160 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "700",
+      "prompt": "How does retrieval-augmented generation let a model answer from documents it never trained on? Format: a single paragraph of about 233 words, no headings or lists."
+    },
+    {
+      "prompt_id": "701",
+      "prompt": "How does a speech synthesizer produce a voice that sounds human? You have about 104 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "702",
+      "prompt": "How does a diffusion model turn random noise into an image? (About 164 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "703",
+      "prompt": "How does a mapping app find the fastest route through a city? Answer in about 80 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "704",
+      "prompt": "How does a ride-hailing app match drivers with riders? Aim for about 104 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "705",
+      "prompt": "How do video games stop objects from passing through walls? Length: roughly 63 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "706",
+      "prompt": "How does a system spread data across many machines? Write about 76 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "707",
+      "prompt": "How does a message queue keep work from being lost when a service is busy? Length: roughly 215 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "708",
+      "prompt": "How does a web server handle thousands of connections at once? Answer in about 52 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "709",
+      "prompt": "How does HTTP/2 make pages load faster than HTTP/1? Answer in about 244 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "710",
+      "prompt": "How does a computer represent negative numbers in binary? Answer in about 43 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "711",
+      "prompt": "How does UTF-8 encode characters from every language in one byte stream? You have about 239 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "712",
+      "prompt": "Why is quicksort usually faster than merge sort in practice? Keep it to roughly 63 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "713",
+      "prompt": "What does a boot loader do when a machine starts up? The reply should run to about 72 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "714",
+      "prompt": "Why does a computer slow down when the disk is nearly full? Aim for about 83 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "715",
+      "prompt": "How does a display's refresh rate change how motion looks? Aim for about 50 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "716",
+      "prompt": "How does a phone know which way is up? Aim for about 72 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "717",
+      "prompt": "How does a smartwatch measure heart rate from the wrist? — around 101 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "718",
+      "prompt": "How does a robot vacuum map a room? Write about 42 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "719",
+      "prompt": "How does a CAPTCHA tell a human from a bot? You have about 131 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "720",
+      "prompt": "Is it possible to be fully honest with yourself? Format: a single paragraph of about 82 words, no headings or lists."
+    },
+    {
+      "prompt_id": "721",
+      "prompt": "Does the fact that something is natural make it good? Answer in about 154 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "722",
+      "prompt": "What makes an apology meaningful rather than merely polite? You have about 140 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "723",
+      "prompt": "Is there a moral difference between doing harm and allowing harm to happen? Answer in about 127 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "724",
+      "prompt": "Does a person have a right to be wrong? Format: a single paragraph of about 128 words, no headings or lists."
+    },
+    {
+      "prompt_id": "725",
+      "prompt": "Is it possible for a person to be fully impartial? Format: a single paragraph of about 40 words, no headings or lists."
+    },
+    {
+      "prompt_id": "726",
+      "prompt": "What is the value of disagreement? Aim for about 186 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "727",
+      "prompt": "What does it mean to respect someone? (About 85 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "728",
+      "prompt": "Is a person's character fixed, or can anyone change? Keep it to roughly 239 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "729",
+      "prompt": "What separates a gift from a bribe? (About 50 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "730",
+      "prompt": "Is gratitude something we owe, or just a feeling? The reply should run to about 126 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "731",
+      "prompt": "Is envy ever a useful emotion? — around 175 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "732",
+      "prompt": "Is courage a virtue, or just a temperament? (About 187 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "733",
+      "prompt": "What is the difference between tolerance and indifference? You have about 78 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "734",
+      "prompt": "Should people be held responsible for beliefs they were raised with? Format: a single paragraph of about 75 words, no headings or lists."
+    },
+    {
+      "prompt_id": "735",
+      "prompt": "Is destroying a work of art worse than destroying a useful object? You have about 91 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "736",
+      "prompt": "Why should we care about people we will never meet? Length: roughly 113 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "737",
+      "prompt": "Is loyalty a virtue or a trap? Aim for about 90 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "738",
+      "prompt": "Does a person have a duty to keep a memory alive? Keep it to roughly 206 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "739",
+      "prompt": "Should we value the process or only the result? Format: a single paragraph of about 56 words, no headings or lists."
+    },
+    {
+      "prompt_id": "740",
+      "prompt": "Is moral language just a way of expressing feelings? Keep it to roughly 70 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "741",
+      "prompt": "What is the difference between a principle and a rule? (About 189 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "742",
+      "prompt": "Is a person's worth tied to how productive they are? — around 79 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "743",
+      "prompt": "Is it wrong to waste time? (About 135 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "744",
+      "prompt": "Does a society owe its members meaningful work? The reply should run to about 71 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "745",
+      "prompt": "Is there a real difference between needs and wants? The reply should run to about 99 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "746",
+      "prompt": "Should we care how we are remembered? Aim for about 238 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "747",
+      "prompt": "Is conflict always bad? Length: roughly 181 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "748",
+      "prompt": "Is patience a virtue? Write about 40 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "749",
+      "prompt": "Is it wrong to want recognition for doing good? You have about 75 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "750",
+      "prompt": "Does having money change what a choice means? The reply should run to about 242 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "751",
+      "prompt": "Are children and adults responsible in the same way? Keep it to roughly 83 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "752",
+      "prompt": "Should a person be judged by their worst act? You have about 115 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "753",
+      "prompt": "Can a tax be just? Length: roughly 124 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "754",
+      "prompt": "Is it ethical to have children? Answer in about 44 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "755",
+      "prompt": "Does a person's profession determine their moral worth? Keep it to roughly 52 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "756",
+      "prompt": "Does someone in authority have to model the behaviour they demand? Answer in about 195 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "757",
+      "prompt": "Is curiosity a virtue? (About 180 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "758",
+      "prompt": "Should we care about the suffering of animals in the wild? — around 203 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "759",
+      "prompt": "Does one culture have the right to impose its values on another? (About 135 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "760",
+      "prompt": "Is there a right to privacy after death? Write about 73 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "761",
+      "prompt": "Is there a moral difference between a mistake and a failure? The reply should run to about 103 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "762",
+      "prompt": "Should we be held responsible for what our ancestors did? Format: a single paragraph of about 178 words, no headings or lists."
+    },
+    {
+      "prompt_id": "763",
+      "prompt": "Is true altruism possible? Keep it to roughly 96 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "764",
+      "prompt": "Does knowing why someone acted change whether the act was wrong? Aim for about 140 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "765",
+      "prompt": "Can a person be moral without being religious? Aim for about 127 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "766",
+      "prompt": "Is it wrong to take pride in work that helps nobody? (About 180 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "767",
+      "prompt": "Do we have a responsibility to protect species we will never see? Length: roughly 40 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "768",
+      "prompt": "Is there a difference between being convinced and being certain? (About 42 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "769",
+      "prompt": "When should a bystander speak up, and when is staying silent defensible? Write about 123 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "770",
+      "prompt": "Write a short scene about a boy flying a kite in the hour before a storm. The reply should run to about 132 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "771",
+      "prompt": "Write a short scene about a door-to-door encyclopedia salesman who keeps returning to the same house. (About 41 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "772",
+      "prompt": "Write a short scene set in a boarding house with one rule that nobody will explain. (About 215 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "773",
+      "prompt": "Write a short scene about a man who sells names for stars — around 229 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "774",
+      "prompt": "Write a short scene about a woman who measures the sea with a ruler. Length: roughly 63 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "775",
+      "prompt": "Write a short scene about a bridge tender who has never once raised the bridge. Write about 47 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "776",
+      "prompt": "Write a short scene from the point of view of a night watchman at a dam. You have about 130 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "777",
+      "prompt": "Write a short scene about a hotel night porter and a guest who never checks out. The reply should run to about 217 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "778",
+      "prompt": "Write a short scene about a girl who names the clouds over her town. (About 79 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "779",
+      "prompt": "Write a short scene about an old man who writes a letter to the editor every single day. Write about 41 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "780",
+      "prompt": "Write a short scene set in a village where everyone dreams the same dream — around 58 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "781",
+      "prompt": "Write a short scene about a boy who collects sounds in glass jars. Aim for about 110 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "782",
+      "prompt": "Write a short scene about a doctor making a house call during a storm. Keep it to roughly 96 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "783",
+      "prompt": "Write a short scene about a farmer who plants a field that is not his. (About 56 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "784",
+      "prompt": "Write a short scene about a gravedigger who keeps a list of every name. Length: roughly 69 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "785",
+      "prompt": "Write a short scene about a woman who works as a living statue in a city square. You have about 77 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "786",
+      "prompt": "Write a short scene about a street sweeper who finds a ring in the gutter. You have about 153 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "787",
+      "prompt": "Write a short scene about a bell ringer whose bell rings without anyone touching it. Format: a single paragraph of about 40 words, no headings or lists."
+    },
+    {
+      "prompt_id": "788",
+      "prompt": "Write a short scene about a night-shift astronomer who finds a star that moves. Write about 171 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "789",
+      "prompt": "Write a short scene about a girl who trades her shadow for something she wants — around 60 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "790",
+      "prompt": "Write a short scene about a boy who finds a door in the trunk of a tree. Aim for about 50 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "791",
+      "prompt": "Write a short scene about a northern town during the week the sun does not set. You have about 119 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "792",
+      "prompt": "Write a short scene about a woman who bakes bread every night for a stranger. Length: roughly 42 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "793",
+      "prompt": "Write a short scene about a repairman fixing a music box that plays a song nobody knows. The reply should run to about 121 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "794",
+      "prompt": "Write a short scene about a hunter who refuses to fire. Answer in about 80 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "795",
+      "prompt": "Write a short scene about a man who collects lost umbrellas. The reply should run to about 51 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "796",
+      "prompt": "Write a short scene about a woman who always reads the last page of a book first. You have about 105 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "797",
+      "prompt": "Write a short scene about a village that builds a boat in the middle of the desert. Length: roughly 109 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "798",
+      "prompt": "Write a short scene about a woman who keeps one light on in an empty house. Length: roughly 75 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "799",
+      "prompt": "Write a short scene about a man who photographs doors — around 52 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "800",
+      "prompt": "Write a short scene from the point of view of a cat that takes a different route home each night. Write about 208 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "801",
+      "prompt": "Write a short scene about a woman who opens a shop that sells nothing at all. Answer in about 133 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "802",
+      "prompt": "Write a short scene about a boy counting the stars until he loses count. (About 42 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "803",
+      "prompt": "Write a short scene about a man mending the fence between two farms that have feuded for years — around 127 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "804",
+      "prompt": "Write a short scene about a girl who finds a map drawn by her grandmother. Format: a single paragraph of about 154 words, no headings or lists."
+    },
+    {
+      "prompt_id": "805",
+      "prompt": "Write a short scene about a man who hears a song coming from an empty house. You have about 175 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "806",
+      "prompt": "Write a short scene about a woman who plants a tree for everyone she has lost. Format: a single paragraph of about 40 words, no headings or lists."
+    },
+    {
+      "prompt_id": "807",
+      "prompt": "Write a short scene about a village that elects a child as its mayor. Answer in about 109 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "808",
+      "prompt": "Write a short scene about a man returning a lost dog to the wrong owner. Format: a single paragraph of about 49 words, no headings or lists."
+    },
+    {
+      "prompt_id": "809",
+      "prompt": "Write a short scene about a girl who builds a machine for sorting memories. Length: roughly 121 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "810",
+      "prompt": "Write a short scene about a woman who knows the name of every bird in the valley — around 108 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "811",
+      "prompt": "Write a short scene about a boy who finds a coin that always lands on its edge. Answer in about 86 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "812",
+      "prompt": "Write a short scene about a man who travels a long way to deliver a single apple — around 63 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "813",
+      "prompt": "Write a short scene about a woman who keeps a list of things she has never done. Format: a single paragraph of about 110 words, no headings or lists."
+    },
+    {
+      "prompt_id": "814",
+      "prompt": "Write a short scene about a man who draws the weather on the wall of a room with no windows. Aim for about 110 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "815",
+      "prompt": "Write a short scene about a woman who is paid to be a witness — around 63 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "816",
+      "prompt": "Write a short scene about a man selling umbrellas in the middle of a drought. You have about 105 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "817",
+      "prompt": "Write a short scene about a girl who keeps a jar of fireflies for a friend. Aim for about 162 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "818",
+      "prompt": "Write a short scene about a man who rides the same bus every day and never gets off. The reply should run to about 55 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "819",
+      "prompt": "Write a short scene about a woman who waters a garden that belongs to nobody. You have about 161 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "820",
+      "prompt": "A battery-electric bus fleet loses range only on humid mornings, although battery health tests are normal. Diagnose the most plausible interacting causes and identify measurements that would distinguish them without assuming a single faulty component. Length: roughly 195 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "821",
+      "prompt": "A pedestrian footbridge begins vibrating noticeably after solar panels are installed along its railings. Evaluate how altered stiffness, mass, damping, and wind behavior could contribute, and propose observations that would narrow the cause before structural modifications are approved. Keep it to roughly 124 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "822",
+      "prompt": "A home heat pump starts short cycling after a smart thermostat is installed, even though outdoor temperatures are unchanged. Compare equipment, sensor, placement, and control-setting explanations, then describe which evidence should be checked first. The reply should run to about 186 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "823",
+      "prompt": "A warehouse conveyor jams at one transfer point immediately after a replacement belt is installed. Develop a diagnostic reasoning process that separates alignment, tension, package flow, and control-timing problems rather than simply recommending another replacement. (About 145 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "824",
+      "prompt": "An irrigation pump loses prime overnight but operates normally once restarted. Compare several failure paths involving valves, suction lines, water level, and shutdown controls, and explain what pattern of evidence would support each one. Write about 203 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "825",
+      "prompt": "A water tank's level readings drift after a routine cleaning, while a manual gauge remains stable. Compare sensor fouling, pressure effects, calibration, and software filtering as explanations, and propose a small set of discriminating tests. Aim for about 180 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "826",
+      "prompt": "A bicycle's disc brakes howl only on wet descents after new pads are fitted. Explain the likely interaction among contamination, pad material, rotor condition, and rider technique, and suggest checks that do not compromise safety. Keep it to roughly 104 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "827",
+      "prompt": "Elevator doors reopen repeatedly even when the doorway appears clear. Draft a fault-isolation process for a qualified technician that distinguishes obstruction sensors, door mechanics, controller inputs, and environmental interference, with safety taking priority over quick resets. Format: a single paragraph of about 181 words, no headings or lists."
+    },
+    {
+      "prompt_id": "828",
+      "prompt": "A three-dimensional printer begins shifting layers after a firmware update, but only during long prints. Assess whether firmware, acceleration settings, thermal behavior, or mechanical wear is most consistent with the evidence and describe useful controlled tests. Write about 133 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "829",
+      "prompt": "A community solar installation shows inverter clipping near noon while local grid voltage also rises. Diagnose how panel sizing, inverter limits, cable losses, and grid interaction could produce this pattern, then compare mitigation options without treating maximum output as the only goal. Keep it to roughly 170 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "830",
+      "prompt": "A farmer must choose between terminating a cover crop early to preserve soil moisture and letting it grow longer to build biomass and fix nitrogen. Compare the tradeoffs and explain which local measurements should drive the decision. The reply should run to about 152 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "831",
+      "prompt": "A greenhouse tomato grower is choosing between bumblebee colonies and mechanical vibration for pollination. Compare fruit set, labor, animal welfare, disease management, and operational reliability rather than reducing the choice to purchase cost. Write about 133 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "832",
+      "prompt": "Bottled milk spoils at a farmers market despite being stored in a refrigerated display. Analyze how transport, loading, door openings, thermometer placement, and product rotation could create hidden temperature abuse, and propose a traceable investigation. Answer in about 82 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "833",
+      "prompt": "A city wants to revise food date labels to reduce waste without weakening safety. Distinguish quality-based and safety-based dates, identify where consumer confusion arises, and propose a policy that does not rely on telling people to ignore risk. Aim for about 78 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "834",
+      "prompt": "Evaluate the claim that regenerative grazing always makes beef production carbon negative. Discuss soil-carbon saturation, measurement baselines, methane, land use, and timescale, and explain what evidence would make the claim credible for a particular farm — around 189 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "835",
+      "prompt": "An aquaculture producer is comparing fishmeal, soy, and insect-based feed. Assess nutritional performance, land and marine impacts, supply stability, cost, and possible unintended consequences, explaining why no single environmental metric is sufficient — around 123 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "836",
+      "prompt": "Compare seed banks with farmer-managed seed networks as strategies for preserving crop diversity. Explain how their strengths differ during ordinary years, after disasters, and when local adaptation is changing faster than stored collections. You have about 152 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "837",
+      "prompt": "A rooftop farm produces strong summer yields but consumes more water than expected. Design an evaluation that separates irrigation scheduling, container depth, crop choice, heat exposure, and leakage before recommending expansion. Aim for about 75 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "838",
+      "prompt": "A public health agency must communicate about food irradiation to a skeptical audience. Explain the benefits and limitations while addressing concerns about nutrition, residues, and worker safety without dismissing unfamiliarity as irrational. Keep it to roughly 242 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "839",
+      "prompt": "Assess whether fair-trade certification is always the best way to support smallholder farmers. Consider certification costs, bargaining power, price premiums, auditing, and market access, and identify circumstances where a different trading arrangement might serve producers better. Aim for about 104 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "840",
+      "prompt": "A landlord uses an algorithm that rejects applicants with any eviction record, including dismissed cases. Assess the policy's fairness, transparency, and due-process problems, then propose safeguards that preserve legitimate risk assessment without treating a database entry as guilt. You have about 154 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "841",
+      "prompt": "A public park introduces permits for drone photography. Balance recreation, wildlife disturbance, safety, privacy, and commercial activity, and explain when a targeted restriction would be more defensible than a blanket ban. (About 40 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "842",
+      "prompt": "A digital newspaper archive receives requests to remove old but accurate reporting about private individuals. Develop criteria for balancing personal rehabilitation, continuing public interest, and the integrity of the documentary record. Aim for about 166 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "843",
+      "prompt": "A city allows cafe seating on sidewalks but wheelchair users can no longer pass comfortably at several locations. Propose an enforceable design and permitting approach that supports street life while treating accessible passage as essential infrastructure. Aim for about 70 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "844",
+      "prompt": "An employee reveals confidential internal documents to expose a serious safety violation. Analyze the ethical and institutional tension between whistleblower protection and confidentiality, including minimization, independent verification, retaliation risk, and accountable channels for disclosure. Aim for about 54 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "845",
+      "prompt": "A library wants to digitize books whose copyright owners cannot be located. Compare preservation and public access benefits with legal uncertainty, and describe safeguards such as diligent searches, withdrawal procedures, and limits on commercial use. Keep it to roughly 111 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "846",
+      "prompt": "A school district uses stop-arm cameras to issue automatic citations to drivers who pass stopped buses. Evaluate effectiveness, evidence quality, notice, appeals, and error correction, explaining why road-safety goals do not eliminate due-process concerns. Write about 134 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "847",
+      "prompt": "A museum plans to publish three-dimensional replicas of sacred objects acquired from another community. Assess why digital access does not settle questions of consent and control, and propose a governance process that gives source communities meaningful authority — around 244 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "848",
+      "prompt": "A neighborhood seeks a strict nighttime noise ordinance against delivery vehicles while nearby residents depend on late-night services. Balance sleep, worker safety, business needs, and enforcement practicality with measures more specific than simply raising fines. You have about 97 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "849",
+      "prompt": "A transit agency retains individual trip histories to improve service planning. Evaluate the planning value against reidentification risks, and recommend limits on retention, access, aggregation, and independent oversight without assuming that removing names makes data anonymous — around 155 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "850",
+      "prompt": "A viral preprint claims that a supplement improves memory, but the study has no control group and participants knew what they were taking. Critique the inference and describe the minimum additional evidence needed before the claim deserves coverage. Aim for about 113 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "851",
+      "prompt": "A chart shows a measure rising from 98 to 101 using a truncated vertical axis and no units. Explain why the visual may mislead, what context is missing, and what a responsible caption should say before the image is shared. The reply should run to about 96 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "852",
+      "prompt": "Only two percent of a fitness app's users answer a satisfaction survey, and nearly all responses are positive. Explain how self-selection could distort the result and propose a better sampling and follow-up strategy that includes disengaged users. You have about 85 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "853",
+      "prompt": "A researcher finds that neighborhoods with higher average incomes also have higher average school scores and concludes that raising any family's income will raise its child's scores. Identify the inferential leap and outline analyses that could test narrower claims. Aim for about 49 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "854",
+      "prompt": "An A/B test shows a signup increase during its first week, but the effect fades over the next month. Evaluate novelty, seasonality, user composition, and repeated exposure as explanations, and explain how the experiment should influence a launch decision. Format: a single paragraph of about 62 words, no headings or lists."
+    },
+    {
+      "prompt_id": "855",
+      "prompt": "Air-quality sensors are most likely to go offline during severe storms, and analysts simply discard the missing hours. Explain why this can bias estimates of typical pollution and storm impacts, then suggest reporting and modeling approaches that acknowledge the problem. You have about 87 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "856",
+      "prompt": "After protected bike lanes are installed, reported crashes fall along one corridor. Offer several explanations besides a direct safety effect, including exposure and reporting changes, and identify evidence that would help distinguish them. Aim for about 109 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "857",
+      "prompt": "A nutrition study tests forty foods and finds one statistically significant association with better concentration. Explain why multiple comparisons matter, what a cautious report should emphasize, and what kind of follow-up would make the finding more persuasive. The reply should run to about 140 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "858",
+      "prompt": "A podcast invites two commentators who disagree and concludes that the underlying science must be unsettled. Explain why balanced airtime alone cannot establish the weight of evidence, and describe what a listener should examine instead. Keep it to roughly 77 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "859",
+      "prompt": "A headline says a common habit doubles the risk of a rare adverse outcome without giving the baseline rate or study design. Explain how absolute risk, relative risk, and observational evidence should shape a responsible rewrite of the headline. The reply should run to about 82 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "860",
+      "prompt": "A website replaces visual CAPTCHAs with audio challenges, but users with hearing loss and auditory-processing difficulties still cannot pass reliably. Compare accessible security alternatives while recognizing that fraud prevention remains a real requirement. The reply should run to about 88 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "861",
+      "prompt": "A station's tactile guidance strips intersect the smoothest wheelchair route at a crowded entrance. Redesign the layout so blind pedestrians and wheelchair users are both considered from the start rather than forcing one group to detour. You have about 52 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "862",
+      "prompt": "An elevator offers only a voice-operated emergency interface. Identify who is excluded and propose a multimodal alternative that works for deaf users, people with speech disabilities, and anyone unable to speak during an emergency. Write about 237 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "863",
+      "prompt": "A museum replaces labels with touchscreens to modernize its galleries. Evaluate the change for visitors with low vision, limited dexterity, cognitive disabilities, and no interest in using a device, then recommend a more inclusive interpretation system. (About 104 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "864",
+      "prompt": "A transit map relies almost entirely on red, green, and blue lines to distinguish routes. Redesign it to remain usable under color-vision differences, poor printing, and hurried viewing without making the map cluttered. Format: a single paragraph of about 109 words, no headings or lists."
+    },
+    {
+      "prompt_id": "865",
+      "prompt": "A benefits enrollment form uses legal terminology and asks for information in an order that confuses applicants. Explain how plain language, sequencing, examples, and error recovery can reduce cognitive burden without removing legally necessary detail. Keep it to roughly 111 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "866",
+      "prompt": "Automatic captions struggle with names and equations in a technical lecture, yet the university treats them as a complete accessibility solution. Evaluate the remaining gaps and design a practical captioning and correction workflow. Length: roughly 50 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "867",
+      "prompt": "A medication package is difficult for people with low vision or limited hand dexterity to use. Recommend changes to labeling, opening mechanisms, and dose identification while preserving child resistance and avoiding reliance on color alone. Write about 214 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "868",
+      "prompt": "A city replaces its public-service help desk with a text-only chatbot to cut waiting times. Assess who may be excluded and design a service model that keeps efficiency gains while providing accessible, accountable human assistance. Answer in about 225 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "869",
+      "prompt": "An emergency warning system relies mainly on smartphone text alerts and outdoor sirens. Evaluate who might miss or misunderstand warnings and propose a multimodal communication strategy that addresses sensory, language, cognitive, and connectivity barriers. Answer in about 230 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "870",
+      "prompt": "A port operator must reduce congestion while shippers demand both lower prices and more reliable departure times. Analyze why optimizing each berth locally may worsen the system, and compare coordination measures using reliability as well as cost. Length: roughly 174 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "871",
+      "prompt": "A rural grocery cooperative is choosing between direct delivery to scattered homes and neighborhood pickup hubs. Compare transport cost, freshness, access for people without cars, order density, and resilience when roads close. (About 190 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "872",
+      "prompt": "An emergency agency must preposition supplies before an unpredictable flood season. Develop a decision framework for balancing uncertain demand, storage cost, shelf life, transport access, and the consequences of shortages without assuming perfect forecasts. Keep it to roughly 47 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "873",
+      "prompt": "A ferry runs on time in isolation but passengers frequently miss the last connecting bus. Explain why published punctuality hides a service failure and recommend scheduling or coordination changes based on the whole journey. Aim for about 55 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "874",
+      "prompt": "A bicycle-sharing system has empty docks near offices every morning and full docks near apartments, then reverses the pattern in the evening. Interpret the flow and compare rebalancing strategies that do not rely solely on moving bicycles by truck. Format: a single paragraph of about 41 words, no headings or lists."
+    },
+    {
+      "prompt_id": "875",
+      "prompt": "During a snowstorm, an airport cannot clear every runway and taxiway at once. Propose a prioritization framework that considers runway condition, aircraft mix, emergency access, wind, and downstream delays rather than clearing areas by habit. Length: roughly 64 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "876",
+      "prompt": "Several countries introduce incompatible digital customs-document systems to speed freight clearance. Assess how interoperability, identity, auditability, and commercial confidentiality affect whether digitization actually reduces border delays. Write about 41 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "877",
+      "prompt": "A food bank receives unpredictable donations with widely varying shelf lives. Design an inventory approach that reduces waste while preserving nutritional variety and fair distribution, explaining why first-in-first-out alone is inadequate — around 242 words, single paragraph, no headings or lists, please."
+    },
+    {
+      "prompt_id": "878",
+      "prompt": "A retailer is comparing parcel lockers with doorstep delivery. Evaluate failed-delivery costs, customer travel, accessibility, security, and neighborhood density, and explain why the cheaper option for the company may not be cheaper for the community. Aim for about 45 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "879",
+      "prompt": "A railway wants longer overnight maintenance windows to finish repairs faster. Compare fewer long closures with more frequent short ones, accounting for passenger alternatives, worker fatigue, setup time, and the risk of incomplete work. (About 63 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "880",
+      "prompt": "A supervisor asks an engineer to approve equipment before safety testing is complete because a contract deadline is near. Analyze the engineer's responsibilities, including documentation, escalation, refusal, and feasible interim limits, without treating silence as a neutral option. The reply should run to about 123 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "881",
+      "prompt": "A manager discovers that a top salesperson has been manipulating activity metrics without breaking explicit rules. Decide how to respond while addressing incentives, customer impact, consistency, and the message sent to the rest of the team. Aim for about 88 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "882",
+      "prompt": "A journalist verifies that hacked documents reveal a matter of substantial public interest but also contain private details. Analyze whether and how publication can be justified, focusing on authenticity, minimization, harm, and accountability rather than assuming leaked material must be published. You have about 196 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "883",
+      "prompt": "A clinic uses an algorithm to allocate scarce appointments, but clinicians sometimes see urgent cases the system ranks low. Design an oversight approach that preserves timely human judgment while detecting both algorithmic and clinician bias. Answer in about 77 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "884",
+      "prompt": "A social worker receives an expensive gift from a grateful client with limited income. Explain the boundary, dependency, and fairness concerns, and describe a response that respects the client's dignity without accepting inappropriate obligations. Aim for about 52 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "885",
+      "prompt": "An industry sponsor asks a university researcher not to publish unfavorable results that were not anticipated in the contract. Assess academic independence, contractual obligations, participant interests, and appropriate disclosure or escalation. The reply should run to about 109 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "886",
+      "prompt": "A product manager asks a developer to make subscription cancellation harder because growth targets are at risk. Evaluate the ethical problem with this design and propose an alternative way to improve retention without trapping users. Write about 82 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "887",
+      "prompt": "A recruiter finds that an automated screening tool rejects many candidates with career gaps and nonlinear work histories. Explain how historical data can encode this pattern and design an audit that includes candidates who never reached human review. Aim for about 109 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "888",
+      "prompt": "A researcher is pressured to remove an inconvenient outlier because a sponsor dislikes the resulting trend. Distinguish legitimate data-quality exclusion from motivated exclusion, and describe transparent analyses that preserve scientific integrity. You have about 180 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "889",
+      "prompt": "A customer-support agent wants to issue a refund beyond policy for someone facing a sudden hardship. Balance compassion, consistency, authority, and precedent, and propose what the agent and manager should each do next. The reply should run to about 76 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "890",
+      "prompt": "An article argues that waking at five in the morning causes entrepreneurial success because several famous founders do it. Identify survivorship, selection, and causal problems, then rewrite the claim so it matches the evidence. Answer in about 127 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "891",
+      "prompt": "Class sizes fall and test scores rise in the same year that a new curriculum is introduced. Explain why the improvement cannot be assigned confidently to either change and propose a research design that separates their effects. Format: a single paragraph of about 171 words, no headings or lists."
+    },
+    {
+      "prompt_id": "892",
+      "prompt": "In a randomized trial, some participants stop taking the assigned treatment. Compare intention-to-treat and per-protocol analyses, explaining what question each answers and why reporting only the more favorable result can mislead. (About 115 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "893",
+      "prompt": "A taste test displays brand labels before asking participants which drink tastes better. Explain how expectations can shape both experience and reporting, and design a blinding procedure that preserves the practical meaning of the result. Keep it to roughly 72 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "894",
+      "prompt": "A study finds that adults who exercise more perform better on cognitive tests. Analyze confounding, reverse causality, and measurement issues, then describe evidence that would strengthen a causal interpretation. Length: roughly 203 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "895",
+      "prompt": "A very large study detects a tiny performance difference with strong statistical significance. Explain why statistical and practical importance differ and describe how cost, baseline performance, and decision context should affect interpretation. (About 94 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "896",
+      "prompt": "A university treats student teaching evaluations as a direct measure of learning. Evaluate this proxy metric in light of grading leniency, student expectations, accessibility, and possible bias, then suggest complementary evidence. (About 153 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "897",
+      "prompt": "A careful replication finds an effect smaller than the original study but in the same direction. Explain why this is not simply a failure or a confirmation, considering precision, publication incentives, design differences, and cumulative evidence. Answer in about 61 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "898",
+      "prompt": "Researchers want to release participant-level data from a small town where occupations and medical histories could identify people. Balance scientific reproducibility with privacy and propose forms of controlled openness beyond simple name removal. Aim for about 61 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "899",
+      "prompt": "A screening model has high overall accuracy but produces poorly calibrated risk scores for several demographic groups. Explain why accuracy alone is insufficient and compare calibration, false-negative burdens, and decision thresholds when evaluating deployment. You have about 45 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "900",
+      "prompt": "A sign-language interpreter at a diplomatic banquet realizes that two rival delegates are secretly exchanging affectionate jokes through her translations, although their public speeches remain hostile. Write the moment she decides what professional neutrality requires. Length: roughly 73 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "901",
+      "prompt": "A sound recordist collecting elevator noises hears the same unusual apology spoken in different voices inside buildings across the city. Narrate the discovery through the recordist's growing suspicion that the message is intended for one particular listener. Length: roughly 76 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "902",
+      "prompt": "An orchestra's page turner notices that the printed score changes whenever the conductor lies, turning rehearsals into an unsettling record of hidden motives. Write a scene in which the page turner tests the pattern during a crucial performance. Keep it to roughly 86 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "903",
+      "prompt": "Two rival food-cart owners accidentally accept the same wedding catering job and must share one tiny kitchen tent. Write the argument that gradually reveals why each secretly admires the other's cooking. Answer in about 237 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "904",
+      "prompt": "A court stenographer realizes that a witness is quoting passages from her private journal, including an entry written only the night before. Write her immediate response while she tries to preserve an accurate official transcript. Keep it to roughly 128 words in one paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "905",
+      "prompt": "A hotel housekeeper begins finding belongings that guests have not lost yet: a repaired watch, a missing button, and a letter that has not been written. Narrate the discovery of the pattern without explaining it too neatly. You have about 178 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "906",
+      "prompt": "A retired auctioneer hears their own unmistakable voice placing bids at an auction they never attended. Write the telephone call in which they try to buy the recording without revealing why it frightens them. You have about 40 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "907",
+      "prompt": "The custodian of a newly acquired meteorite becomes convinced that the rock is politely refusing to be weighed, producing a different answer whenever someone uses forceful language. Write a whimsical laboratory scene grounded in believable procedure. (About 81 words, one paragraph, no headings or lists.)"
+    },
+    {
+      "prompt_id": "908",
+      "prompt": "A marathon runner and the driver of the course-sweeper vehicle begin exchanging brief messages through objects left along the route. Write the final kilometers of the race as their messages change from practical warnings to encouragement. You have about 70 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "909",
+      "prompt": "An emergency dispatcher coaching a caller through a crisis realizes the caller is describing the dispatcher's own childhood home, down to a hidden detail no listing would mention. Write the conversation while keeping the dispatcher focused on saving the caller. The reply should run to about 239 words as a single paragraph; no headings or lists, please."
+    },
+    {
+      "prompt_id": "910",
+      "prompt": "A water utility can either replace its oldest pipes or repair a much larger network of moderately damaged ones with the same budget. Compare disruption, failure risk, uncertain condition data, and long-term maintenance before recommending a strategy. Write about 174 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "911",
+      "prompt": "A city can open only three cooling centers before a heat wave. Compare possible locations using transit access, neighborhood age, housing quality, and heat exposure, and explain how to avoid choosing sites solely because they are cheap. Length: roughly 152 words; one paragraph; no headings or lists."
+    },
+    {
+      "prompt_id": "912",
+      "prompt": "A school library must serve both collaborative classes and students who need quiet to read. Compare an open-plan redesign with separate zones, accounting for supervision, acoustics, flexible scheduling, and students with sensory sensitivities. Answer in about 103 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "913",
+      "prompt": "A town is choosing between mandatory curbside compost collection and a voluntary opt-in program. Compare participation, contamination, cost, renters' access, and equity, then recommend a policy that can adjust if early results disappoint. Answer in about 129 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "914",
+      "prompt": "A downtown is considering a congestion charge or higher parking fees to reduce traffic. Compare who pays, travel alternatives, emissions, business effects, and revenue use, explaining why the policies are not interchangeable. Aim for about 80 words, one paragraph, no headings or lists."
+    },
+    {
+      "prompt_id": "915",
+      "prompt": "A clinic considers overbooking appointments because many patients do not arrive. Compare reduced idle time with longer waits, rushed visits, and loss of trust, and suggest safeguards for days when nearly everyone shows up. Answer in about 52 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "916",
+      "prompt": "A growing suburb must choose between electric buses and a tram line for its busiest corridor. Compare capital cost, operating flexibility, ridership uncertainty, construction disruption, accessibility, and future land-use changes without assuming the newest technology is automatically best. You have about 201 words: one paragraph only, no headings or lists."
+    },
+    {
+      "prompt_id": "917",
+      "prompt": "A local newsroom must choose between a metered paywall and a voluntary membership model. Compare predictable revenue, audience reach, civic information access, and editorial independence, and explain what evidence should guide the decision. Answer in about 50 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "918",
+      "prompt": "A company must place a service in one cloud region or distribute it across several. Compare data residency, latency, cost, operational complexity, and failure recovery, and identify the business conditions that would justify each architecture. Write about 135 words in a single paragraph, without headings or lists."
+    },
+    {
+      "prompt_id": "919",
+      "prompt": "A school with a fixed completion grant must choose between expanding small scholarships and adding a structured mentoring program. Compare immediate financial barriers, belonging, advising capacity, and measurable outcomes, then recommend how to evaluate the choice fairly. Write about 41 words in a single paragraph, without headings or lists."
+    }
+  ]
+}

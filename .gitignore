@@ -1,0 +1,26 @@
+# Local development
+.DS_Store
+/.workbuddy/
+/.venv/
+/.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/.model_cache/
+
+# Large public download; provenance manifests remain tracked.
+/data_sources/**/*.zip
+/data_sources/open_pool_v18/*.parquet
+/data_sources/open_pool/**/*.parquet
+
+# Generated training outputs and Kaggle previews
+/artifacts/
+/kaggle_submission/**/*.npz
+/kaggle_submission/**/*.safetensors
+/kaggle_submission/**/preview/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+kaggle.json

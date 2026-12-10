@@ -1,0 +1,614 @@
+{
+  "version": 1,
+  "prompts_file": "/Users/xingzhiyu/Documents/name-llm/data_sources/prompts/train_recon/ntl_train_prompts_150.csv",
+  "prompt_count": 150,
+  "source_prompt_count": 150,
+  "models": [
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "created_at": "2026-12-09T01:41:34+00:00",
+  "updated_at": "2026-12-09T01:41:34+00:00",
+  "prompts": [
+    {
+      "prompt_id": "p081",
+      "prompt": "Write a short reflective passage beginning with 'When a language dies,' exploring how the loss of a language erases unique ways of perceiving the cosmos, stars, and nature."
+    },
+    {
+      "prompt_id": "p073",
+      "prompt": "Explain why data science communities matter, in an essay-style response. Vary the length (some short, some long) but keep it as a single cohesive passage without headings."
+    },
+    {
+      "prompt_id": "p120",
+      "prompt": "Write a lyrical, poetic description of the heat death of the universe (the far-future cosmic 'ending' via entropy, star death, black hole evaporation, and maximal entropy equilibrium), using vivid literary imagery."
+    },
+    {
+      "prompt_id": "p097",
+      "prompt": "Write a short, poetic/lyrical passage celebrating the semicircular canals (inner ear vestibular system) and how they silently maintain balance and keep the world feeling upright—no headings, evocative imagery encouraged."
+    },
+    {
+      "prompt_id": "p065",
+      "prompt": "Write a short reflective passage about the 'illusion of explanatory depth'—how we mistake familiarity with everyday objects like zippers, toilets, and bicycles for genuine understanding, and how this is humbling when we try to explain them."
+    },
+    {
+      "prompt_id": "p090",
+      "prompt": "Describe what it would be like to stand on the surface of a neutron star, conveying the extreme gravity, density, bent spacetime, and other physics-defying conditions in vivid, evocative prose."
+    },
+    {
+      "prompt_id": "p036",
+      "prompt": "Explain the Banach-Tarski paradox in an engaging way, describing how a solid sphere can be split into finitely many pieces and reassembled via rotations and translations into two spheres identical to the original, and clarify the role of the Axiom of Choice and non-measurable sets."
+    },
+    {
+      "prompt_id": "p011",
+      "prompt": "Write an evocative, metaphor-rich description of the 'curse of dimensionality' in high-dimensional space (e.g., volume concentrating at the edges/corners, distances becoming meaningless, data points becoming isolated), using vivid imagery and figurative language rather than technical/mathematical explanation."
+    },
+    {
+      "prompt_id": "p139",
+      "prompt": "Explain, in a short piece of prose, how the human brain rationalizes holding contradictory beliefs under stress, describing the neurological and psychological mechanisms (e.g., cortisol, prefrontal cortex, cognitive dissonance, compartmentalization) that make this self-deception feel like coherent reasoning."
+    },
+    {
+      "prompt_id": "p106",
+      "prompt": "Write a short passage explaining how learning physically reshapes the adult brain through neuroplasticity (e.g., synapse strengthening, dendritic spine growth, myelin changes), emphasizing that the brain remains adaptable throughout life."
+    },
+    {
+      "prompt_id": "p003",
+      "prompt": "Explain the concept of Nash equilibrium using the metaphor of a standoff between rivals (e.g., competing firms or gunslingers), illustrating how neither side can improve its position by unilaterally changing strategy."
+    },
+    {
+      "prompt_id": "p019",
+      "prompt": "Explain, in a short passage, the neuroscientific explanation for why déjà vu happens."
+    },
+    {
+      "prompt_id": "p062",
+      "prompt": "Write a vivid, sensory descriptive passage set at dusk in a Silk Road caravanserai, depicting merchants, monks, and travelers from different cultures mingling, trading goods, and debating philosophy around a fire, rich with imagery of spices, scents, and sounds."
+    },
+    {
+      "prompt_id": "p142",
+      "prompt": "Explain how campfire storytelling served as an evolutionary survival mechanism for early Homo sapiens, in a concise response of a few sentences to a short paragraph."
+    },
+    {
+      "prompt_id": "p108",
+      "prompt": "Write a vivid, sensory description (of varying length) explaining how plants release volatile chemical signals when damaged by caterpillars, warning and priming neighboring plants to activate their defenses before being attacked."
+    },
+    {
+      "prompt_id": "p047",
+      "prompt": "Write a short piece comparing an infant learning to walk to a reinforcement learning agent exploring an environment, drawing an analogy between falls/rewards and trial-and-error learning in both."
+    },
+    {
+      "prompt_id": "p022",
+      "prompt": "Explain, in vivid literary prose, how famine and trauma experienced by ancestors can leave epigenetic marks (DNA methylation, histone modification) that are inherited by descendants without changing the DNA sequence itself, referencing examples like the Dutch Hunger Winter."
+    },
+    {
+      "prompt_id": "p101",
+      "prompt": "Write a vivid, sensory, second-person descriptive passage about entering the Lascaux cave by torchlight and encountering the ancient painted aurochs, evoking the Ice Age hunters who created them and the collapse of time between past and present."
+    },
+    {
+      "prompt_id": "p046",
+      "prompt": "Write a short passage (varying length) describing how Jean-François Champollion's 1822 decipherment of the Rosetta Stone broke centuries of silence and let ancient Egypt's voices—pharaohs, priests, scribes—speak again, using vivid, dramatic prose."
+    },
+    {
+      "prompt_id": "p018",
+      "prompt": "Explain how grid cells in the entorhinal cortex create a hexagonal coordinate system for spatial navigation, describing their discovery and function in a vivid, engaging way."
+    },
+    {
+      "prompt_id": "p099",
+      "prompt": "Explain Hume's problem of induction using the example of observing a thousand white swans, showing why no amount of empirical observation can mathematically/logically prove that the next swan will not be black."
+    },
+    {
+      "prompt_id": "p134",
+      "prompt": "Write a vivid, descriptive passage explaining what quasars are and how supermassive black holes power them, using evocative, poetic language about accretion disks, jets, and their immense brightness compared to galaxies."
+    },
+    {
+      "prompt_id": "p051",
+      "prompt": "Write a short piece (one paragraph) explaining John Rawls' 'veil of ignorance' thought experiment and its implications for justice and fairness in society."
+    },
+    {
+      "prompt_id": "p082",
+      "prompt": "Write a short reflective passage inspired by Carl Sagan's 'Pale Blue Dot,' describing Earth as a tiny mote of dust suspended in a sunbeam when viewed from deep space, contrasting human wars, pride, and cruelty with the hope that this cosmic smallness can inspire humility, compassion, and kindness toward one another."
+    },
+    {
+      "prompt_id": "p013",
+      "prompt": "Explain, in a short passage, why vertebrates and octopuses independently evolved the camera eye as an example of convergent evolution, discussing the role of physics/optics and noting the key structural differences (such as the vertebrate blind spot) that reveal their separate evolutionary origins."
+    },
+    {
+      "prompt_id": "p014",
+      "prompt": "In one vivid, poetic paragraph, describe the Planck scale (10^-35 meters) where smooth spacetime dissolves into quantum foam, conveying how distance, time, and causality lose meaning amid boiling geometry, wormholes, and virtual black holes."
+    },
+    {
+      "prompt_id": "p023",
+      "prompt": "Write a vivid, dramatic description of the Grand Tack hypothesis—Jupiter's inward migration through the early solar system (compared to a cosmic bowling ball scattering planetesimals like pins) and its subsequent reversal due to Saturn's gravity—using evocative, metaphor-rich prose."
+    },
+    {
+      "prompt_id": "p068",
+      "prompt": "Write a short, sensory, first-person (or second-person) descriptive passage capturing the experience of hearing the first note of a cello for the very first time, emphasizing physical sensation and emotion over technical description."
+    },
+    {
+      "prompt_id": "p043",
+      "prompt": "Explain the engineering and scientific challenges of terraforming Mars (atmosphere, magnetic field, temperature, soil, water, energy requirements) in a concise explanatory passage."
+    },
+    {
+      "prompt_id": "p141",
+      "prompt": "Write a short, creative piece explaining Hilbert's (Grand) Hotel paradox—a fully occupied infinite hotel that can still accommodate new guests by shifting room assignments—using vivid, whimsical imagery."
+    },
+    {
+      "prompt_id": "p131",
+      "prompt": "In a short piece of evocative prose, describe what it would mean for a civilization to build and live around a stellar Dyson sphere."
+    },
+    {
+      "prompt_id": "p049",
+      "prompt": "Write a short, vivid description of cryovolcanoes on icy outer-solar-system moons, explaining how they erupt slushes of liquid water and ammonia into freezing methane atmospheres instead of molten rock."
+    },
+    {
+      "prompt_id": "p143",
+      "prompt": "Explain how Reed-Solomon error-correcting codes work, describing how they represent data as polynomials over finite fields and use redundancy to correct errors, with examples such as spacecraft telemetry (e.g., Voyager) and scratched optical discs/CDs."
+    },
+    {
+      "prompt_id": "p001",
+      "prompt": "Write a short descriptive passage about the golden ratio (phi, 1.618), explaining how it appears in nature (such as sunflower seed spirals) and in human art/architecture (such as Renaissance buildings), evoking a sense of beauty and universal harmony."
+    },
+    {
+      "prompt_id": "p008",
+      "prompt": "Write a vivid, poetic description of the Kardashev scale, explaining Type I (planetary), Type II (stellar), and Type III (galactic) civilizations and their mastery of energy, optionally touching on hypothetical higher types."
+    },
+    {
+      "prompt_id": "p089",
+      "prompt": "Write a short reflective piece (one or more paragraphs) exploring the moral difference between the switch and footbridge versions of the trolley problem, contrasting the 'clean arithmetic' of pulling a lever with the visceral horror of physically pushing a person to their death."
+    },
+    {
+      "prompt_id": "p015",
+      "prompt": "Write a short, vivid piece of descriptive prose depicting the exact sensory moment a dreamer achieves lucidity—realizing they are dreaming—using surreal imagery (impossible physics, strange sounds, altered senses) that builds to the moment of recognition."
+    },
+    {
+      "prompt_id": "p024",
+      "prompt": "Explain how Gutenberg's invention of the printing press/movable type broke the monopoly on knowledge held by monasteries, universities, and elites, and transformed intellectual life in Renaissance Europe."
+    },
+    {
+      "prompt_id": "p083",
+      "prompt": "Write a short, vivid piece of prose describing how humanity used the Event Horizon Telescope—synchronizing radio observatories worldwide into one Earth-sized instrument via atomic clocks and interferometry—to capture the first image of a black hole's shadow."
+    },
+    {
+      "prompt_id": "p148",
+      "prompt": "Explain how Conway's Game of Life illustrates the concept of emergence, describing its four simple rules and how complex, lifelike patterns arise from them."
+    },
+    {
+      "prompt_id": "p118",
+      "prompt": "Explain Searle's Chinese Room argument and how it distinguishes syntax from semantics to challenge the claim that computation can produce genuine understanding (strong AI)."
+    },
+    {
+      "prompt_id": "p095",
+      "prompt": "Write a short piece explaining the evolution of money from tangible goods like weighed cattle and minted silver to modern digital currency (numbers flickering on LED screens), emphasizing that money's value ultimately rests on mutual/collective belief and trust."
+    },
+    {
+      "prompt_id": "p102",
+      "prompt": "Explain the 'tragedy of the commons' concept, using the example of herders sharing a common pasture, describing how individually rational decisions to add grazing animals lead to collective ecological and economic ruin."
+    },
+    {
+      "prompt_id": "p146",
+      "prompt": "Write a vivid, metaphor-rich descriptive passage about the underground mycorrhizal fungal network in a forest, describing how ancient 'mother trees' send sugars, water, and nutrients through fungal threads to help struggling or shaded saplings survive, framing it as a hidden economy or commerce."
+    },
+    {
+      "prompt_id": "p130",
+      "prompt": "Write a short, poetic/lyrical passage describing the journey of a gravitational wave from the collision of two black holes billions of years ago to its detection by LIGO on Earth."
+    },
+    {
+      "prompt_id": "p009",
+      "prompt": "Write a short piece explaining the Arctic permafrost 'sleeping giant' phenomenon—how thawing permafrost releases ancient carbon as CO2 and methane, creating a self-reinforcing climate feedback loop that could become irreversible."
+    },
+    {
+      "prompt_id": "p091",
+      "prompt": "Write a vivid, scientifically-informed descriptive passage explaining what atmospheric rivers are and how they form, travel, and cause rain/snow/flooding when they hit coastal mountains."
+    },
+    {
+      "prompt_id": "p128",
+      "prompt": "Explain why Mandelbrot-like fractals appear everywhere in nature, using examples such as coastlines and Romanesco broccoli to illustrate self-similarity and recursive growth."
+    },
+    {
+      "prompt_id": "p012",
+      "prompt": "Describe what it would feel like to fall into a black hole, including sensations like weightlessness, crossing the event horizon, tidal forces, spaghettification, and the approach to the singularity."
+    },
+    {
+      "prompt_id": "p053",
+      "prompt": "Write a short passage describing the deep subsurface biosphere—chemolithotrophic microbes living miles underground in solid rock—explaining how they derive energy from hydrogen, minerals, and radiolysis instead of sunlight, and how their metabolism operates on extremely slow, geologic timescales."
+    },
+    {
+      "prompt_id": "p137",
+      "prompt": "Explain, in vivid and poetic prose, how the aurora borealis forms—from the solar wind leaving the sun to its interaction with Earth's magnetosphere and the resulting light emissions from oxygen and nitrogen—as a single flowing descriptive passage."
+    },
+    {
+      "prompt_id": "p144",
+      "prompt": "Explain quantum entanglement to a general audience using an accessible analogy (such as magic coins or dice), making it clear and intuitive."
+    },
+    {
+      "prompt_id": "p040",
+      "prompt": "Write a short reflective piece exploring the Japanese aesthetic concept of 'Ma' (negative space/the pregnant pause), describing it through examples from art, music, and nature, and explaining how emptiness is not absence but a fertile, meaningful presence."
+    },
+    {
+      "prompt_id": "p039",
+      "prompt": "Explain why the P versus NP problem matters for everyday people, specifically connecting it to modern digital security and encryption, in a short piece."
+    },
+    {
+      "prompt_id": "p140",
+      "prompt": "Explain the Collatz conjecture (the 3n+1 problem) in an engaging way, describing its simple rules, the 'hailstone' behavior of sequences, and why it remains unproven despite its apparent simplicity."
+    },
+    {
+      "prompt_id": "p028",
+      "prompt": "Write an evocative passage about the discovery and significance of the Antikythera mechanism, describing its recovery from the sea and the ancient astronomical computer hidden within its corroded bronze."
+    },
+    {
+      "prompt_id": "p132",
+      "prompt": "Explain Joseph Schumpeter's concept of 'creative destruction' and how it drives capitalism's economic progress."
+    },
+    {
+      "prompt_id": "p145",
+      "prompt": "Explain the bystander effect, highlighting the paradox of diffusion of responsibility and pluralistic ignorance in emergencies."
+    },
+    {
+      "prompt_id": "p086",
+      "prompt": "Write a short piece explaining how the reintroduction of wolves to Yellowstone triggered a trophic cascade that reshaped the park's rivers, starting with the phrase 'When wolves returned to Yellowstone.'"
+    },
+    {
+      "prompt_id": "p116",
+      "prompt": "Discuss Nozick's experience machine thought experiment and explain whether you would choose to plug in, arguing what this reveals about the limits of hedonism and the value of reality, agency, and authenticity."
+    },
+    {
+      "prompt_id": "p056",
+      "prompt": "Write a short, evocative piece of creative fiction from the first-person (or close third-person) perspective of a human consciousness that has been uploaded into a server/computer, exploring the loss of body, time, and sensation."
+    },
+    {
+      "prompt_id": "p070",
+      "prompt": "Write a short piece (a few sentences to a paragraph) on how human intuition and machine intelligence are forming a partnership that is expanding the frontiers of scientific discovery."
+    },
+    {
+      "prompt_id": "p006",
+      "prompt": "Write a short piece (of varying length) on the epistemology of testimony, explaining how most human knowledge depends on trusting the reports of strangers we cannot personally verify, and discuss the implications of this for reason and intellectual autonomy."
+    },
+    {
+      "prompt_id": "p093",
+      "prompt": "Write a short passage about Göbekli Tepe, describing its stone pillars, carvings, and hunter-gatherer builders, and explain how it challenges the traditional narrative that farming preceded religion/civilization."
+    },
+    {
+      "prompt_id": "p117",
+      "prompt": "Write a short, vivid piece of flash fiction/prose describing the Kessler syndrome—a cascading chain reaction of satellite collisions that fills low Earth orbit with debris, sealing humanity off from space—using evocative, apocalyptic imagery."
+    },
+    {
+      "prompt_id": "p071",
+      "prompt": "Write an evocative, unsettling short reflection on David Chalmers' philosophical zombie thought experiment, exploring how a creature behaviorally identical to a human but lacking inner conscious experience raises doubts about whether consciousness can ever be proven to exist in others or oneself."
+    },
+    {
+      "prompt_id": "p126",
+      "prompt": "Write a short, playful/eerie explanation of semantic satiation (the phenomenon where repeating a word, e.g. 'spoon,' fifty times causes it to lose its meaning), using vivid, whimsical metaphors."
+    },
+    {
+      "prompt_id": "p025",
+      "prompt": "Explain Ramsey theory and its central insight that complete disorder is mathematically impossible—that any sufficiently large structure must contain unavoidable order—using examples like the party/acquaintance problem and monochromatic cliques in colored graphs."
+    },
+    {
+      "prompt_id": "p035",
+      "prompt": "Write a short piece of creative prose illustrating dramatic irony in a theater setting, where the audience watches helplessly as a character on stage (unknowingly facing poison, assassination, or betrayal) remains oblivious to the danger they can see coming."
+    },
+    {
+      "prompt_id": "p136",
+      "prompt": "Write a vivid, poetic passage describing the infinite complexity and self-similar beauty of the Mandelbrot set's boundary, referencing the zooming experience, seahorse valleys, spiral galaxies, and the simple equation z = z^2 + c."
+    },
+    {
+      "prompt_id": "p030",
+      "prompt": "Write a short, lyrical piece exploring the distributed, decentralized consciousness of an octopus—how its mind is spread through its eight arms rather than centralized in a single brain—using evocative, poetic imagery."
+    },
+    {
+      "prompt_id": "p109",
+      "prompt": "Write a short, evocative piece of descriptive prose (vary length) about life aboard a generation ship traveling between stars, where generations are born, live, and die without ever seeing Earth or reaching their destination."
+    },
+    {
+      "prompt_id": "p124",
+      "prompt": "Write a short, evocative passage about the mystery of the Voynich manuscript, describing its undeciphered script and its strange, impossible botanical illustrations, and raising theories about its possible origin and meaning."
+    },
+    {
+      "prompt_id": "p059",
+      "prompt": "Write a vivid, dramatic passage describing the Cambrian explosion—the sudden burst of animal diversity and body plans in ancient oceans—using evocative, literary language."
+    },
+    {
+      "prompt_id": "p077",
+      "prompt": "Write a short piece of reflective prose exploring Descartes' evil demon thought experiment and the vertigo of radical skepticism, evoking the dizzying doubt of whether reality is an illusion while arriving at the certainty of the thinking self (cogito)."
+    },
+    {
+      "prompt_id": "p100",
+      "prompt": "Write a short descriptive passage explaining how fungal mycelium networks beneath forests act like a 'planetary internet,' connecting trees to share nutrients, water, and chemical warning signals."
+    },
+    {
+      "prompt_id": "p138",
+      "prompt": "Explain, in prose, how Cooper pairing and macroscopic quantum coherence in superconductors produces zero electrical resistance (the quantum mechanism behind superconductivity)."
+    },
+    {
+      "prompt_id": "p063",
+      "prompt": "In a single paragraph, explain how algorithmic echo chambers subtly distort social reality and shared truth from a sociological perspective, without using any headings or lists."
+    },
+    {
+      "prompt_id": "p114",
+      "prompt": "Write a vivid descriptive passage about the ecosystem surrounding deep-sea hydrothermal vents, emphasizing chemosynthesis, the darkness and pressure of the abyss, and the creatures (tube worms, crabs, shrimp, mussels) that thrive there without sunlight."
+    },
+    {
+      "prompt_id": "p113",
+      "prompt": "Write a short, poetic/literary passage describing a single photon's journey through wave-particle duality (traveling as a wave, passing through two slits, interfering with itself, then collapsing into a particle upon detection), using vivid metaphor and imagery."
+    },
+    {
+      "prompt_id": "p007",
+      "prompt": "Write a short piece referencing the 1859 Carrington Event and warning that a similar solar superflare today would devastate modern electrified civilization (power grids, satellites, communications)."
+    },
+    {
+      "prompt_id": "p107",
+      "prompt": "Write a vivid, poetic description of the cosmic microwave background as the 'baby picture' of the universe, explaining its origin and significance in evocative, literary language."
+    },
+    {
+      "prompt_id": "p052",
+      "prompt": "Write a short piece of evocative prose explaining how songbirds develop regional dialects through cultural transmission (learned, not genetic) across generations, using poetic/literary language."
+    },
+    {
+      "prompt_id": "p087",
+      "prompt": "Write a short passage arguing that collaborative open-source software is one of humanity's greatest collective achievements, illustrating how strangers across the world cooperate freely to build shared digital infrastructure for the common good."
+    },
+    {
+      "prompt_id": "p042",
+      "prompt": "Explain how network effects cause a technology platform's value to increase (often exponentially) as more users join, describing the mechanism in a short piece of writing."
+    },
+    {
+      "prompt_id": "p060",
+      "prompt": "In one short paragraph, explain the paradox of literary translation—that preserving a poem's soul (its music, rhythm, and cultural resonance) requires betraying its literal words."
+    },
+    {
+      "prompt_id": "p002",
+      "prompt": "Write a short piece speculating on the future of synthetic biology, describing how artificial genomes could be compiled and programmed like software to turn living cells into programmable systems capable of manufacturing medicines, materials, and solving global challenges."
+    },
+    {
+      "prompt_id": "p103",
+      "prompt": "Write a vivid, descriptive passage about the global ocean thermohaline circulation, portraying it as an immense, silent, planetary-scale force that regulates Earth's climate."
+    },
+    {
+      "prompt_id": "p045",
+      "prompt": "Write a short passage explaining how ancient China guarded the secret of silk production (sericulture) with lethal severity, and how the secret eventually escaped the empire (e.g., via a princess or Byzantine monks)."
+    },
+    {
+      "prompt_id": "p104",
+      "prompt": "Explain the inverted spectrum thought experiment and what it reveals about the privacy of subjective color experience (qualia), discussing whether such differences could ever be detected or verified."
+    },
+    {
+      "prompt_id": "p038",
+      "prompt": "Write a short passage describing the experience of standing before a roaring alpine storm as an illustration of the philosophical concept of the sublime, where terror and awe intertwine."
+    },
+    {
+      "prompt_id": "p123",
+      "prompt": "Explain the Fourier transform using a sound/music metaphor (e.g., a complex waveform or chord being decomposed into pure sine wave tones), as if revealing hidden order within chaos, in a short piece of a given length."
+    },
+    {
+      "prompt_id": "p069",
+      "prompt": "Write a short reflective passage on the burning of the Library of Alexandria, exploring it as a symbol of humanity's irrecoverable loss of knowledge and the fragility of civilization's memory."
+    },
+    {
+      "prompt_id": "p004",
+      "prompt": "Explain Gödel's Incompleteness Theorems in simple, accessible terms, describing how a formal system rich enough for arithmetic cannot be both complete and able to prove its own consistency."
+    },
+    {
+      "prompt_id": "p074",
+      "prompt": "Explain how imaginary numbers make the physical world intelligible, addressing why they are not mere fictions but essential for describing rotation, oscillation, phase, and quantum phenomena."
+    },
+    {
+      "prompt_id": "p017",
+      "prompt": "Explain the concept of Rule 110 (the elementary cellular automaton) and how it was proven Turing-complete, emphasizing how computational universality emerges from its simple local rules."
+    },
+    {
+      "prompt_id": "p110",
+      "prompt": "Write an evocative, descriptive passage about how traditional Polynesian navigators (wayfinders) crossed the vast Pacific Ocean without instruments, using stars, ocean swells, and seabirds to guide their canoes."
+    },
+    {
+      "prompt_id": "p133",
+      "prompt": "Write a short descriptive piece (fiction/creative prose) depicting a person with synesthesia who sees colors, textures, and tastes when hearing orchestral music, describing specific instruments and their corresponding sensory impressions."
+    },
+    {
+      "prompt_id": "p033",
+      "prompt": "Explain the concept of entropy in physics in simple, everyday terms using a relatable analogy (such as a messy bedroom), suitable for a general audience."
+    },
+    {
+      "prompt_id": "p037",
+      "prompt": "Explain why switching doors in the Monty Hall problem doubles your chances of winning, in a way that makes the intuition clear."
+    },
+    {
+      "prompt_id": "p129",
+      "prompt": "Write a short, vivid narrative passage explaining the endosymbiotic theory (how a cell engulfed a bacterium that became the mitochondrion, and later chloroplasts), crediting Lynn Margulis, framing evolution as cooperation as well as competition."
+    },
+    {
+      "prompt_id": "p067",
+      "prompt": "Write a vivid, descriptive passage explaining how the ribosome translates mRNA into protein (translation), using dynamic, metaphor-rich language to depict the molecular process."
+    },
+    {
+      "prompt_id": "p054",
+      "prompt": "Write a vivid, evocative passage describing the Late Bronze Age Collapse (c. 1200 BCE) around the eastern Mediterranean, emphasizing how the interconnected system of palaces, trade, and diplomacy unraveled from multiple compounding causes (drought, earthquakes, Sea Peoples, famine, revolt) rather than one single cause."
+    },
+    {
+      "prompt_id": "p079",
+      "prompt": "Write a short passage imagining a future where molecular nanobots travel through the bloodstream to repair damage at the atomic/cellular level, curing disease and reversing aging."
+    },
+    {
+      "prompt_id": "p076",
+      "prompt": "Write a stream-of-consciousness passage depicting the fragmented, associative thoughts of someone waking up in the morning, blending sensory details (light, kettle, radiator, coffee), half-memories, and mundane obligations, using run-on syntax and minimal punctuation."
+    },
+    {
+      "prompt_id": "p135",
+      "prompt": "Write a descriptive passage explaining how a Gothic cathedral embodies Goethe's famous idea that 'architecture is frozen music,' using musical terms (rhythm, harmony, counterpoint, chords) to describe its columns, arches, vaults, buttresses, and stained glass."
+    },
+    {
+      "prompt_id": "p021",
+      "prompt": "Explain the concept of a zero-knowledge proof using a simple, intuitive analogy (such as the colorblind friend/colored balls, the cave with two entrances, or finding Waldo), in a short, accessible explanation."
+    },
+    {
+      "prompt_id": "p115",
+      "prompt": "Explain how a conscious entity might deduce or come to suspect that it is living in a simulated universe, based on clues like physical constants, quantum observation effects, and computational limits—in a short, single-paragraph response."
+    },
+    {
+      "prompt_id": "p147",
+      "prompt": "Describe, in vivid poetic/metaphorical prose, what it feels like to navigate the high-dimensional latent space of a large language model."
+    },
+    {
+      "prompt_id": "p119",
+      "prompt": "Write an evocative, poetic passage describing how tiny air bubbles trapped in Antarctic ice cores preserve ancient atmospheres, including traces of prehistoric volcanic eruptions, and how scientists release and study this 'vanished sky' when the ice is cracked open."
+    },
+    {
+      "prompt_id": "p061",
+      "prompt": "Write a vivid, metaphor-rich description of coral bleaching caused by warming oceans, conveying it as a tragic transformation of vibrant reefs into bone-white graveyards."
+    },
+    {
+      "prompt_id": "p094",
+      "prompt": "In a few sentences (or short paragraph), give the most haunting explanation for the Fermi Paradox, exploring an idea like the Great Filter or the Dark Forest hypothesis."
+    },
+    {
+      "prompt_id": "p127",
+      "prompt": "Explain Alan Turing's halting problem, including why no universal algorithm can determine whether an arbitrary program will halt or run forever, using the self-referential/contradiction proof."
+    },
+    {
+      "prompt_id": "p088",
+      "prompt": "Write a short reflective passage applying the Ship of Theseus paradox to human memory and personal identity, exploring whether the self persists despite memories being constantly reconstructed and altered."
+    },
+    {
+      "prompt_id": "p044",
+      "prompt": "Write a short passage about ringwoodite, the mantle mineral that stores water within its crystal structure, explaining how it may hold as much water as Earth's surface oceans combined; vary the length to the specified word count."
+    },
+    {
+      "prompt_id": "p072",
+      "prompt": "In a short passage, explore whether free will can be reconciled with physical determinism, starting from the premise that every event (including neural activity) follows inevitably from prior physical causes, and consider compatibilist perspectives on choice and responsibility."
+    },
+    {
+      "prompt_id": "p005",
+      "prompt": "Write a short reflective passage on how the haiku form, through its seventeen syllables, embodies a Zen aesthetic that reveals the infinite or eternal within a fleeting, ordinary moment."
+    },
+    {
+      "prompt_id": "p016",
+      "prompt": "Write a short passage explaining dark matter as the invisible 'cosmic scaffolding' or hidden framework that shapes the universe's structure through gravity."
+    },
+    {
+      "prompt_id": "p000",
+      "prompt": "Write a short, lyrical, poetic passage about the Voyager Golden Record drifting through interstellar space, evoking the sounds, music, and human heartbeat it carries as a message to the void."
+    },
+    {
+      "prompt_id": "p057",
+      "prompt": "In a short piece of prose, argue that metaphor is not mere ornament but the fundamental engine/architecture of human thought, explaining how it maps abstract concepts onto familiar bodily or physical experience."
+    },
+    {
+      "prompt_id": "p096",
+      "prompt": "Write a short, haunting/unsettling piece about split-brain experiments (corpus callosum severing) that explores how they challenge the idea of a unified self, using examples like the buttoning hand and confabulation by the speaking hemisphere."
+    },
+    {
+      "prompt_id": "p080",
+      "prompt": "Write a poetic, evocative passage explaining dark energy and its role in accelerating cosmic expansion, emphasizing the eventual isolation and 'heat death'-like cold loneliness of the universe as galaxies drift beyond each other's reach."
+    },
+    {
+      "prompt_id": "p125",
+      "prompt": "Write a short reflective passage on 'deep time'—contrasting the vast, billions-of-years-long geological history of Earth with the brief, insignificant span of human civilization and history."
+    },
+    {
+      "prompt_id": "p048",
+      "prompt": "Write a reflective passage exploring the bittersweet nature of nostalgia, describing how memory softens and idealizes painful past experiences, creating a tender but false longing for a past that never truly existed."
+    },
+    {
+      "prompt_id": "p032",
+      "prompt": "Write a short passage explaining the Incan khipu—knotted cord devices used for record-keeping and possibly narrative/history—as a non-written form of information encoding."
+    },
+    {
+      "prompt_id": "p026",
+      "prompt": "What impact might editing the human genome with CRISPR have on our evolutionary future? Discuss the implications in a short written response."
+    },
+    {
+      "prompt_id": "p075",
+      "prompt": "Write a dramatic, vivid passage describing the eternal struggle between code-makers (cryptographers) and code-breakers throughout history, from ancient ciphers to Enigma to quantum computing, in a given word count."
+    },
+    {
+      "prompt_id": "p105",
+      "prompt": "Write a short, vivid piece (of varying length) about deep-sea bioluminescence, capturing it as both an evolutionary mystery and a source of poetic beauty."
+    },
+    {
+      "prompt_id": "p020",
+      "prompt": "Write a vivid, poetic description of cosmic inflation—the violent, faster-than-light expansion of the early universe—explaining how it smoothed curvature, stretched quantum fluctuations into the seeds of galaxies, and ended by releasing energy into the hot Big Bang."
+    },
+    {
+      "prompt_id": "p055",
+      "prompt": "Write a vivid, poetic explanation of Hawking radiation and black hole evaporation, describing how quantum vacuum fluctuations at the event horizon lead to particle pair separation, mass loss, and eventual evaporation of the black hole."
+    },
+    {
+      "prompt_id": "p027",
+      "prompt": "Write a vivid, metaphor-rich passage describing continental drift and plate tectonics over geological deep time, portraying the continents as jigsaw puzzle rafts drifting on the mantle, using imagery like Pangaea splitting, India colliding with Asia, and mountains/oceans forming."
+    },
+    {
+      "prompt_id": "p111",
+      "prompt": "Explain Gödel's speedup theorem, illustrating how a theorem requiring a million steps to prove in a weaker formal system can collapse into a one-line proof in a stronger system (e.g., one with a consistency axiom or reflection principle)."
+    },
+    {
+      "prompt_id": "p041",
+      "prompt": "Write a vivid, scientifically-grounded description of a tardigrade (water bear) surviving the vacuum of space by entering its desiccated 'tun' state, explaining the biological process poetically."
+    },
+    {
+      "prompt_id": "p092",
+      "prompt": "Explain, in vivid literary prose, why a violin (specifically a Stradivarius) and a brass horn sound different even when playing the same pitch/fundamental frequency, focusing on resonance, overtones/harmonics, and timbre."
+    },
+    {
+      "prompt_id": "p010",
+      "prompt": "Write a reflective passage inspired by Carl Sagan's 'Pale Blue Dot,' describing Earth as a tiny speck seen from space and drawing a lesson of humility, unity, and compassion for humanity."
+    },
+    {
+      "prompt_id": "p084",
+      "prompt": "Explain Claude Shannon's concept of information entropy, focusing on how information is tied to surprise or uncertainty rather than meaning, using examples like a fair coin versus a biased coin."
+    },
+    {
+      "prompt_id": "p064",
+      "prompt": "Write a short, vivid piece of creative prose describing what time dilation feels like from the perspective of a traveler on a near-light-speed spaceship, emphasizing the contrast between the ordinary, unchanged sensation of time inside the ship and the drastic aging/passage of time for loved ones and the universe outside."
+    },
+    {
+      "prompt_id": "p034",
+      "prompt": "Write a short, lyrical piece exploring how the unreliable narrator seduces readers into complicity through intimacy, flattery, and selective omission, framing the audience as co-conspirators in the deception."
+    },
+    {
+      "prompt_id": "p085",
+      "prompt": "Explain Google's PageRank algorithm using the 'random surfer' analogy, describing how a wanderer clicking links and occasionally teleporting across the web models page importance, in a single paragraph."
+    },
+    {
+      "prompt_id": "p098",
+      "prompt": "Explain why humans adapt so quickly to happiness (the hedonic treadmill), drawing on evolutionary psychology, in a single short passage without headings."
+    },
+    {
+      "prompt_id": "p066",
+      "prompt": "Explain how the suprachiasmatic nucleus functions as the brain's master circadian clock, including its anatomical location, molecular clock-gene feedback loops, light entrainment via the retina, and how it synchronizes peripheral cellular clocks throughout the body."
+    },
+    {
+      "prompt_id": "p112",
+      "prompt": "Write a passage explaining how the brainless slime mold Physarum polycephalum solves mazes and recreates efficient transportation networks like Tokyo's railway system through decentralized biological computation."
+    },
+    {
+      "prompt_id": "p121",
+      "prompt": "Write a short creative passage depicting Mary's Room thought experiment: the moment the color scientist Mary, who has only ever known the world in black and white, steps outside and sees red for the first time."
+    },
+    {
+      "prompt_id": "p050",
+      "prompt": "Write a passage explaining phantom limb syndrome and how the somatosensory cortex continues to represent an amputated limb, using evocative/literary language (e.g., describing it as 'cortical mourning' or the brain grieving its lost map)."
+    },
+    {
+      "prompt_id": "p078",
+      "prompt": "Write a short passage exploring Derek Parfit's teletransporter thought experiment, describing the scanning/destruction on Earth and reconstruction on Mars, and raise the philosophical question of whether personal identity or psychological continuity is what truly matters for survival."
+    },
+    {
+      "prompt_id": "p031",
+      "prompt": "Was the Neolithic transition to agriculture humanity's greatest triumph or a Faustian bargain? Discuss/argue your position."
+    },
+    {
+      "prompt_id": "p029",
+      "prompt": "Write an evocative, poetic description of rogue planets (interstellar planets not bound to any star), emphasizing their eternal darkness, isolation, and possible hidden oceans or life."
+    },
+    {
+      "prompt_id": "p149",
+      "prompt": "Write an evocative, literary passage explaining or exploring the psychological phenomenon of the 'uncanny valley'—why near-human faces or replicas provoke revulsion rather than empathy."
+    },
+    {
+      "prompt_id": "p058",
+      "prompt": "Write a short, vivid passage (poetic/literary in style) explaining the concept of quantum vacuum fluctuations and virtual particles, describing how empty space is not truly empty but seethes with transient particle-antiparticle pairs borrowing energy from uncertainty before annihilating."
+    },
+    {
+      "prompt_id": "p122",
+      "prompt": "Write a vivid metaphorical/literary passage explaining cellular senescence (cells that stop dividing but refuse to die, becoming 'zombie' cells that secrete inflammatory signals - SASP) using extended metaphor (e.g., a city, zombies, whispering), without technical jargon-only writing."
+    }
+  ]
+}

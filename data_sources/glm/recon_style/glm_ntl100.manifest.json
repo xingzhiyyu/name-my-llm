@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "prompts_file": "/Users/xingzhiyu/Documents/MiniMax/name-that-llm/ntl_prompts_100_glm.csv",
+  "prompt_count": 100,
+  "source_prompt_count": 100,
+  "models": [
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "created_at": "2026-12-09T16:04:40+00:00",
+  "updated_at": "2026-12-09T16:04:59+00:00",
+  "prompts": [
+    {
+      "prompt_id": "p150",
+      "prompt": "Write a short passage explaining the Lagrange points (the five positions where the gravity of two bodies and the centrifugal effect of orbiting cancel out), through the image of a spacecraft parked at the second one and the quiet it enjoys there. Write a single paragraph of about 214 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p151",
+      "prompt": "Write a lyrical, poetic description of the Roche limit (the distance inside which a planet's tidal forces tear a moon apart), using vivid literary imagery to portray Saturn's rings as the remains of a world that strayed too close to its planet. Write a single paragraph of about 146 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p152",
+      "prompt": "Explain the concept of the triple-alpha process in a vivid, engaging way, describing how stars forge carbon from three helium nuclei (helium-4, beryllium-8, carbon-12) and why the process depends on a freakish resonance in beryllium-8. Write a single paragraph of about 152 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p153",
+      "prompt": "Write a short, evocative passage about the cosmic web (galaxies strung along filaments of dark matter around vast empty voids), using the image of a foam of light spanning hundreds of millions of light-years. Write a single paragraph of about 172 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p154",
+      "prompt": "Write a short, vivid passage about the Uluburun shipwreck (a Bronze Age vessel that sank off the Turkish coast), emphasizing the cargo as evidence of how far ancient trade networks reached. Write a single paragraph of about 63 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p155",
+      "prompt": "Write a vivid, sensory description of Cherenkov radiation (the blue glow in the water around a nuclear reactor), using the image of charged particles outrunning light in water, like a sonic boom. Write a single paragraph of about 87 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p156",
+      "prompt": "Write a short, vivid passage describing Titan's methane cycle (clouds, rain, rivers, and seas of liquid hydrocarbons), and show how a moon with a thick orange atmosphere keeps such a cycle running. Write a single paragraph of about 141 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p157",
+      "prompt": "Write a short passage explaining tidal heating on Europa (a subsurface ocean kept liquid by the flexing of its ice shell), through the gravitational tug-of-war between Jupiter and its neighboring moons, such as Io and Ganymede. Write a single paragraph of about 235 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p158",
+      "prompt": "Write a short piece of evocative, literary prose about the coronal heating problem (the Sun's outer atmosphere far hotter than the surface beneath it), and what the competing ideas, from magnetic waves to nanoflares, offer as an explanation. Write a single paragraph of about 187 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p159",
+      "prompt": "Explain, in vivid literary prose, how neutrinos change from one flavor to another as they travel (neutrino oscillation), emphasizing how little mass that oscillation implies. Write a single paragraph of about 48 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p160",
+      "prompt": "Write a short, vivid passage explaining how Earth's magnetic field flips polarity (the geodynamo in the liquid outer core), using the stripes of magnetized lava on the ocean floor as a record, like a tape recording of its history. Write a single paragraph of about 224 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p161",
+      "prompt": "Explain how the Coriolis effect shapes weather, describing why storms spin one way in the northern hemisphere and the other way in the south, and why the effect is strongest near the poles. Write a single paragraph of about 92 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p162",
+      "prompt": "Write a short, whimsical passage about Saturn's north polar hexagon, and the kind of jet stream that could hold a six-sided storm in place. Write a single paragraph of about 43 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p163",
+      "prompt": "Write an evocative, metaphor-rich passage on the cosmic horizon (the boundary beyond which light has not had time to reach us), exploring the regions of space that will never be seen, whether the universe is finite or infinite. Write a single paragraph of about 228 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p164",
+      "prompt": "Describe, in vivid literary prose, the extreme nature of a magnetar (a neutron star whose magnetic field can crack its own crust), like a dynamo wound far past anything on Earth. Write a single paragraph of about 98 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p165",
+      "prompt": "Write a short, curious piece about the Mpemba effect (hot water sometimes freezing faster than cold water), exploring whether evaporation, convection, or supercooling explains it. Write a single paragraph of about 52 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p166",
+      "prompt": "Write a vivid, poetic, metaphor-rich passage following a photon born in the Sun's core, using the contrast between tens of thousands of years of scattering and the eight minutes it takes to cross space to Earth. Write a single paragraph of about 168 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p167",
+      "prompt": "Explain how the Moon is slowly drifting away from Earth, describing how tidal bulges and the Earth's rotation transfer angular momentum, and what that does to the length of the day over geological time. Write a single paragraph of about 84 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p168",
+      "prompt": "Explain why the birthday paradox feels wrong, using a room of 23 people as the example: two of them are more likely than not to share a birthday. Write a single paragraph of about 76 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p169",
+      "prompt": "Write a short, vivid piece explaining Benford's law (the leading digit 1 appearing far more often than 9 in real-world datasets such as tax returns and river lengths), and how auditors use it to detect fabricated numbers. Write a single paragraph of about 112 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p170",
+      "prompt": "Explain the concept of the central limit theorem using an everyday analogy, describing how the averages of random samples bunch into a bell curve, but only when the samples are large enough. Write a single paragraph of about 208 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p171",
+      "prompt": "Write a short, playful piece about non-transitive dice, and the strange arrangement in which A beats B, B beats C, and C beats A. Write a single paragraph of about 58 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p172",
+      "prompt": "Write a whimsical, evocative passage about the infinite monkey theorem (a random typist eventually producing Hamlet), exploring the absurd length of time hidden inside the word 'eventually'. Write a single paragraph of about 95 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p173",
+      "prompt": "Describe Buffon's needle problem in a short and engaging piece, using the image of needles dropped on a floor of parallel lines to estimate pi. Write a single paragraph of about 44 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p174",
+      "prompt": "Explain the four color theorem and its history, describing how any map can be colored with four colors so that no two neighbors match, but shocked mathematicians by relying on a computer. Write a single paragraph of about 143 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p175",
+      "prompt": "Write a short piece explaining the secretary problem (the optimal strategy of rejecting the first 37 percent of candidates and then taking the next candidate who beats them all). Write a single paragraph of about 69 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p176",
+      "prompt": "Explain the Königsberg bridge problem through the story of Euler's refusal to walk the city, like a puzzle that turned into a new branch of mathematics. Write a single paragraph of about 67 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p177",
+      "prompt": "Write a short, vivid piece about the St. Petersburg paradox (a game with an infinite expected payout that almost nobody would pay much to play), and what it reveals about the way people value money. Write a single paragraph of about 133 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p178",
+      "prompt": "Explain the concept of floating-point representation, using the surprising result that 0.1 + 0.2 does not equal 0.3 and the rounding that hides behind it. Write a single paragraph of about 57 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p179",
+      "prompt": "Explain the concept of Kolmogorov complexity (the length of the shortest program that produces a given string), using the contrast between patterned and random strings to show how randomness resists compression. Write a single paragraph of about 104 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p180",
+      "prompt": "Write a short, vivid passage explaining how memoization tames naive recursion, using the Fibonacci sequence as the example of an exponential cost collapsing into a linear one. Write a single paragraph of about 72 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p181",
+      "prompt": "Write a short piece about race conditions, and the way a bug can pass every test on a machine, but vanish the moment a print statement is added. Write a single paragraph of about 46 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p182",
+      "prompt": "Explain the concept of Diffie-Hellman key exchange using the metaphor of mixing paint (two colors combined in public, a shared secret in private), like two strangers agreeing on a key over a channel that anyone can watch or tamper with. Write a single paragraph of about 117 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p183",
+      "prompt": "Explain the Byzantine generals problem, describing how traitors among a group of generals can make honest ones disagree, and how the problem shaped the design of fault-tolerant systems. Write a single paragraph of about 89 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p184",
+      "prompt": "Write a short, vivid piece about the origin of the term 'computer bug' (Grace Hopper's moth taped into a logbook), and how a word for a defect entered the language. Write a single paragraph of about 64 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p185",
+      "prompt": "Write a vivid, metaphor-rich passage describing how gradient descent trains a neural network, like a blindfolded walker feeling her way down a foggy mountain toward the lowest valley. Write a single paragraph of about 191 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p186",
+      "prompt": "Explain Amdahl's law through the image of a road with one narrow bridge, and how a serial fraction limits the speedup of parallel work. Write a single paragraph of about 54 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p187",
+      "prompt": "Write a short passage explaining the traveling salesman problem (finding the shortest route through many cities), like a puzzle whose answers multiply faster than the cities do. Write a single paragraph of about 97 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p188",
+      "prompt": "Explain the concept of Shannon's noisy-channel coding theorem, describing how redundancy lets a message survive a noisy line, but only up to the capacity of the channel, like a conversation across a crackling radio. Write a single paragraph of about 124 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p189",
+      "prompt": "Write a short piece about the Church-Turing thesis, and the idea that every effective computation can be carried out by a Turing machine. Write a single paragraph of about 51 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p190",
+      "prompt": "Explain how a Bloom filter answers 'have I seen this before?' using a small bit array and several hash functions, and why it can be wrong in a single direction but not the other. Write a single paragraph of about 108 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p191",
+      "prompt": "In a concise response of a few sentences to a short paragraph, explain how distributed consensus is hard, describing how a network partition can leave two halves of a cluster each believing it is in charge, and how Raft handles the split. Write a single paragraph of about 178 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p192",
+      "prompt": "Write a short passage explaining how the liver regrows most of its own mass (mature liver cells re-entering the cell cycle), and what limits that regrowth. Write a single paragraph of about 94 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p193",
+      "prompt": "Write a vivid, evocative descriptive passage about the blood-brain barrier (the tight junctions that decide which molecules from the blood may enter the brain), like a meticulous border control. Write a single paragraph of about 148 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p194",
+      "prompt": "Explain why motion sickness arises from the sensory conflict between the inner ear and the eyes, as in a moving car or a rocking boat. Write a single paragraph of about 73 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p195",
+      "prompt": "Write a short, vivid piece on the mantis shrimp's eyes (sixteen kinds of photoreceptors, sensitivity to polarized light), exploring why more receptors need not mean more colors. Write a single paragraph of about 85 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p196",
+      "prompt": "Write a short, vivid, poetic passage explaining how migratory birds might sense Earth's magnetic field, describing the leading hypothesis through light-sensitive cryptochrome proteins in the eye, or quantum spin effects in the bird's cells. Write a single paragraph of about 181 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p197",
+      "prompt": "Describe how the heart's pacemaker cells generate their own rhythm, through the trickle of ions that sets off each beat, like a metronome that needs no signal from the brain. Write a single paragraph of about 42 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p198",
+      "prompt": "Write a short, evocative passage describing how the brain paralyzes the body during REM sleep (REM atonia), and what happens when that switch fails. Write a single paragraph of about 205 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p199",
+      "prompt": "Explain how the kidneys filter roughly 180 liters of fluid a day and reabsorb almost all of it, using the nephron's loop and collecting ducts to show how urine is concentrated. Write a single paragraph of about 77 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p200",
+      "prompt": "Write a short piece explaining lactose intolerance (the lactase gene switching off after weaning), exploring how it stayed switched on, as it did in populations where dairy farming spread. Write a single paragraph of about 59 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p201",
+      "prompt": "Write a short, haunting, lyrical passage on Turritopsis dohrnii, the so-called immortal jellyfish (an adult reverting to a polyp), describing how it reverses its own life cycle and emphasizing the limits of that trick in the wild. Write a single paragraph of about 131 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p202",
+      "prompt": "Explain, in vivid prose, how the human immune system tells self from non-self, describing how MHC molecules display fragments of its proteins and how T cells that react to them are deleted or silenced. Write a single paragraph of about 167 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p203",
+      "prompt": "Write a short piece about the itch of a healing wound, and the histamine and nerve endings active in the final stages of repair. Write a single paragraph of about 45 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p204",
+      "prompt": "Write a vivid, sensory descriptive passage describing the human gut microbiome training the immune system, using the short-chain fatty acids that colon bacteria make from fiber. Write a single paragraph of about 105 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p205",
+      "prompt": "Explain how the human brain consumes a fifth of the body's energy despite being two percent of its mass, like an engine idling at full power for its size. Write a single paragraph of about 65 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p206",
+      "prompt": "In one short paragraph, explain how the retina pre-processes what we see, describing how photoreceptors, bipolar cells, and ganglion cells already detect edges and motion before the signal reaches the brain, without using any headings or lists. Write a single paragraph of about 91 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p207",
+      "prompt": "Write a short piece about fever, exploring the way the hypothalamus shifts its set point upward so that heat slows a pathogen down. Write a single paragraph of about 55 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p208",
+      "prompt": "Write a vivid, poetic passage about the axolotl (the salamander that regrows limbs, spine, and parts of its heart without scarring), using literary imagery to explain the biology and the size of its genome. Write a single paragraph of about 222 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p209",
+      "prompt": "Explain how hair cells in the cochlea turn sound into nerve signals, like a piano keyboard laid out along the basilar membrane. Write a single paragraph of about 71 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p210",
+      "prompt": "Write a short passage explaining Gettier problems, describing how a belief can be justified and true yet still fail to count as knowledge (the stopped clock, the sheep in the field), and emphasizing the damage to the classical analysis. Write a single paragraph of about 139 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p211",
+      "prompt": "Write a short reflective passage exploring Hume's is-ought gap, and the way no amount of description of the world yields a statement of obligation. Write a single paragraph of about 68 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p212",
+      "prompt": "Write a short, evocative, literary passage exploring the problem of universals (whether 'redness' or 'triangularity' exists beyond the particular things we see), and the debate between realists and nominalists. Write a single paragraph of about 175 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p213",
+      "prompt": "Discuss the moral status of animals, arguing from the fact that many species feel pain, plan for the future, and recognize themselves in mirrors, with emphasis on how human judgment has drawn its line. Write a single paragraph of about 210 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p214",
+      "prompt": "Explain Parfit's repugnant conclusion in vivid prose, describing how a world of countless people living barely-worth-living lives can outrank a small world of flourishing lives, and emphasizing the trouble it causes for utilitarian reasoning. Write a single paragraph of about 147 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p215",
+      "prompt": "Write a short reflective passage on the problem of evil, presenting the classic trilemma as a thought experiment (an omnipotent, omnibenevolent, omniscient God alongside the existence of suffering) and exploring the theodicies, from free will to soul-making, that try to answer it. Write a single paragraph of about 231 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p216",
+      "prompt": "Write a short piece on epistemic injustice (being wronged in one's capacity as a knower), using cases such as dismissed testimony and experiences a dominant vocabulary cannot name. Write a single paragraph of about 74 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p217",
+      "prompt": "Write a short piece on the paradox of tolerance as a thought experiment, and the dilemma of a society deciding whether to tolerate those who would destroy tolerance. Write a single paragraph of about 47 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p218",
+      "prompt": "Discuss whether beauty is objective, considering Kant's idea that aesthetic judgments ask for universal agreement without proof, and arguing from a sunset and a sonnet. Write a single paragraph of about 106 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p219",
+      "prompt": "Write a short reflective, evocative passage on the moral status of artificial minds, exploring the thought experiment of a system whose treatment would matter morally, and the difficulty of telling. Write a single paragraph of about 183 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p220",
+      "prompt": "Explain the moral distinction between killing and letting die (the doctrine of doing versus allowing), using the thought experiments that make the distinction hard to defend. Write a single paragraph of about 79 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p221",
+      "prompt": "Write a short, playful, vivid passage on the sorites paradox, using the heap that stops being a heap and no single grain to blame. Write a single paragraph of about 53 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p222",
+      "prompt": "Write a short reflective passage on moral luck, describing how factors no one chose (birthplace, foresight, or coercion) shape the judgment of a person's acts, and whether that is fair. Write a single paragraph of about 127 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p223",
+      "prompt": "Write an evocative, poetic passage on Camus's absurd (the human hunger for meaning set against a silent universe), using the image of Sisyphus pushing his boulder with open eyes. Write a single paragraph of about 197 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p224",
+      "prompt": "Write a vivid, sensory descriptive passage capturing the first rain after a long drought, with the smell of petrichor, the sound on dry soil, and the way dust lifts before the drops settle. Write a single paragraph of about 136 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p225",
+      "prompt": "Write a short piece of magical-realist prose set in a city where shadows are bought and sold at market, and a woman selling hers for bread. Write a single paragraph of about 66 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p226",
+      "prompt": "Write a short, evocative, literary piece of creative prose following an archivist cataloguing sounds rather than objects (door slams, a grandmother's laugh, rain on a tin roof), and the day she finds a sound no one in the city remembers. Write a single paragraph of about 171 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p227",
+      "prompt": "Write a short piece of flash fiction about a translator who finds a word in a dying language that changes its meaning each time it is spoken, and must decide whether to use it. Write a single paragraph of about 88 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p228",
+      "prompt": "Write a vivid, sensory descriptive passage capturing a tide pool at low tide, rich with imagery of anemones, crabs, or small fish waiting for the sea to return. Write a single paragraph of about 202 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p229",
+      "prompt": "Write a short, evocative, lyrical piece of prose following a cartographer mapping a town that rearranges its streets each night (and a map that seems to move them), exploring the suspicion that the map is the cause. Write a single paragraph of about 151 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p230",
+      "prompt": "Write a short lyrical passage capturing the hatching of sea turtles on a night beach, using the image of tiny flippers crossing the sand toward the surf. Write a single paragraph of about 56 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p231",
+      "prompt": "Write a vivid, sensory descriptive passage capturing a glacier calving into the sea, with the crack, the spray, and the silence that follows. Write a single paragraph of about 70 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p232",
+      "prompt": "Write a vivid, sensory descriptive passage following a deep-sea diver finding a lit window in a wreck at the bottom of the ocean, as if the wreck were still inhabited. Write a single paragraph of about 61 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p233",
+      "prompt": "Write a short, whimsical passage following the migration of monarch butterflies across a continent, as a river of orange wings. Write a single paragraph of about 49 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p234",
+      "prompt": "Write a short piece of uncanny prose following an elderly elevator operator in a building with a floor the directory never mentions (a floor no panel lists), and the night a passenger asks to be taken there. Write a single paragraph of about 118 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p235",
+      "prompt": "Write a short, haunting, evocative passage capturing the first week after a wildfire, using the image of green shoots pushing through ash and the smell of wet char. Write a single paragraph of about 75 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p236",
+      "prompt": "Write a short passage explaining how Renaissance Venice financed itself (state bonds, state galleys, double-entry bookkeeping), like a merchant republic that ran on trust and bookkeeping rather than on its own central bank. Write a single paragraph of about 144 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p237",
+      "prompt": "Explain how Roman engineers kept water flowing through ancient aqueducts over tens of kilometers, using only a slight, continuous gradient and the instruments that surveyed it. Write a single paragraph of about 62 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p238",
+      "prompt": "Write a short, vivid passage on the Dutch tulip mania of the 1630s (bulbs trading for the price of houses), using the crash to show the mechanics of speculation. Write a single paragraph of about 101 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p239",
+      "prompt": "Write a short, vivid passage on the oracle bones of Shang China (inscriptions on turtle shells and ox scapulae), exploring how they reveal the questions an ancient court put to its ancestors. Write a single paragraph of about 219 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p240",
+      "prompt": "Explain how the Black Death changed European labor markets, describing the rise in wages, the weakening of serfdom, and the way the effects lasted for generations. Write a single paragraph of about 155 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p241",
+      "prompt": "Write a short, vivid, evocative passage on Baghdad's House of Wisdom (translators, physicians, and astronomers gathering Greek, Persian, and Indian texts), exploring how they built a shared body of knowledge. Write a single paragraph of about 212 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p242",
+      "prompt": "Write a short, vivid passage on the Columbian Exchange, describing how crops, animals, and diseases crossed the Atlantic in both directions, emphasizing the reshaping of diets and populations. Write a single paragraph of about 111 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p243",
+      "prompt": "Explain how the Bretton Woods system tied currencies to gold and the dollar after the Second World War (fixed rates, the IMF, the dollar standard), and the pressures, such as inflation and the Vietnam War, that ended it in the early 1970s. Write a single paragraph of about 216 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p244",
+      "prompt": "Write a short piece on the sunk cost fallacy, like a project that keeps going because of what has already been spent. Write a single paragraph of about 50 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p245",
+      "prompt": "Describe the fundamental attribution error in a short, vivid passage, using the asymmetry between explaining our own mistakes by the situation and other people's by their character. Write a single paragraph of about 78 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p246",
+      "prompt": "Write a short passage on the marshmallow test (self-control in children predicting later outcomes), using the later replications to complicate that story. Write a single paragraph of about 137 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p247",
+      "prompt": "Describe the availability heuristic, using the way vivid, memorable dangers are overestimated and quiet, common ones underestimated. Write a single paragraph of about 60 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p248",
+      "prompt": "Explain the paradox of thrift, using the image of a simultaneous rise in saving that shrinks an economy and leaves savers with less. Write a single paragraph of about 41 words, with no title or headings."
+    },
+    {
+      "prompt_id": "p249",
+      "prompt": "Explain the concept of comparative advantage using Ricardo's example of cloth and wine (England and Portugal), illustrating how both countries gain from trade even when one produces everything more efficiently. Write a single paragraph of about 102 words, with no title or headings."
+    }
+  ]
+}

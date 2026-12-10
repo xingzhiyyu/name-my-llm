@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "prompts_file": "/Users/xingzhiyu/Documents/name-llm/data_sources/prompts/batches/ntl_prompt_bank_100.csv",
+  "prompt_count": 120,
+  "source_prompt_count": 120,
+  "models": [
+    "glm-5.3",
+    "glm-5.3-flash"
+  ],
+  "created_at": "2026-12-08T15:35:51+00:00",
+  "updated_at": "2026-12-08T15:40:30+00:00",
+  "prompts": [
+    {
+      "prompt_id": "p001",
+      "prompt": "Explain why the sky is blue at midday and red at sunset, using an everyday analogy. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p002",
+      "prompt": "Describe what happens inside a star in the last million years of its life, in vivid terms. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p003",
+      "prompt": "Explain how a pendulum keeps time, for a general audience. Write in about 90 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p004",
+      "prompt": "Explain why a spinning bicycle wheel resists tipping over, in plain language. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p005",
+      "prompt": "Explain how gravitational lensing lets astronomers weigh dark matter. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p006",
+      "prompt": "Explain what entropy has to do with the arrow of time, using an everyday analogy. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p007",
+      "prompt": "Explain why nothing can travel faster than light, in plain language. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p008",
+      "prompt": "Explain how noise-cancelling headphones produce silence by adding sound. Write in about 100 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p009",
+      "prompt": "Narrate a descent through the cloud layers of a gas giant, as if you were the probe sending the report. Write in about 220 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p010",
+      "prompt": "Explain why ice floats on water and what that quirk does for life on Earth. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p011",
+      "prompt": "Explain how the regular timing of pulsar signals is used as a clock for the galaxy. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p012",
+      "prompt": "Describe the sound of a rocket launch as heard from a mile away. Write in about 90 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p013",
+      "prompt": "Explain the difference between weight and mass to a curious ten-year-old. Write in about 60 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p014",
+      "prompt": "Argue that the second law of thermodynamics is the most underrated idea in physics. Write in about 170 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p015",
+      "prompt": "Explain how a migratory bird finds its way across an ocean. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p016",
+      "prompt": "Describe the slow work of a fungus digesting a fallen log. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p017",
+      "prompt": "Explain how a vaccine teaches the immune system to recognize a virus. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p018",
+      "prompt": "Describe a coral reef at dawn. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p019",
+      "prompt": "Explain why leaves change color in autumn. Write in about 70 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p020",
+      "prompt": "Explain how a honeybee colony decides where to build a new hive. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p021",
+      "prompt": "Explain how an octopus changes its skin so quickly. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p022",
+      "prompt": "Narrate the life of a single snowflake from cloud to river. Write in about 170 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p023",
+      "prompt": "Explain what happens inside a cell when it decides to divide. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p024",
+      "prompt": "Describe the experience of a seed waiting underground for years. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p025",
+      "prompt": "Explain how a bat's echolocation builds a picture of the night. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p026",
+      "prompt": "Argue that parasites are unfairly maligned in popular science. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p027",
+      "prompt": "Describe the relationship between a fig tree and the wasp that pollinates it. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p028",
+      "prompt": "Explain why humans need sleep, and be honest about what is still unknown. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p029",
+      "prompt": "Explain why rust is a kind of slow fire. Write in about 100 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p030",
+      "prompt": "Explain how glass is made from sand, in plain language. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p031",
+      "prompt": "Explain what makes a soap molecule good at lifting grease. Write in about 100 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p032",
+      "prompt": "Describe what happens to a sugar cube in a hot pan. Write in about 60 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p033",
+      "prompt": "Explain why some metal alloys remember their original shape. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p034",
+      "prompt": "Explain how a thunderstorm builds its own wind. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p035",
+      "prompt": "Describe how the Grand Canyon was carved, in vivid terms. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p036",
+      "prompt": "Explain the difference between weather and climate, using an everyday analogy. Write in about 100 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p037",
+      "prompt": "Describe what the ocean looks like from a depth of one thousand meters. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p038",
+      "prompt": "Explain how tree rings record wet and dry years. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p039",
+      "prompt": "Argue that cities should be designed around water rather than against it. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p040",
+      "prompt": "Explain why there are infinitely many prime numbers, for a general audience. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p041",
+      "prompt": "Describe what a coastline looks like at every scale you zoom in on. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p042",
+      "prompt": "Explain what a probability really means when the event has not happened yet. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p043",
+      "prompt": "Explain in words, without symbols, why adding up the first few odd numbers always gives a perfect square. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p044",
+      "prompt": "Describe what a mathematician actually does all day, honestly. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p045",
+      "prompt": "Explain the idea of a proof by contradiction, using an everyday analogy. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p046",
+      "prompt": "Argue that statistics is the most useful branch of mathematics for ordinary life. Write in about 170 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p047",
+      "prompt": "Explain why some infinities are bigger than others, in plain language. Write in about 190 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p048",
+      "prompt": "Explain how a hash table stores and finds data, using an everyday analogy. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p049",
+      "prompt": "Describe what happens between typing a web address and seeing the page appear. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p050",
+      "prompt": "Explain why a database needs transactions, for a general audience. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p051",
+      "prompt": "Explain how a compiler turns human-readable code into machine instructions. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p052",
+      "prompt": "Explain how a search engine decides which page is most relevant. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p053",
+      "prompt": "Explain what a neural network actually does when it learns from examples. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p054",
+      "prompt": "Explain why two computers can disagree about the order of events. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p055",
+      "prompt": "Describe the feeling of debugging a problem for hours. Write in about 70 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p056",
+      "prompt": "Argue that software that cannot fail gracefully should not be shipped. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p057",
+      "prompt": "Explain how public-key cryptography lets strangers share a secret in public. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p058",
+      "prompt": "Explain the difference between knowing something and believing it for good reason. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p059",
+      "prompt": "Argue that a promise matters even when breaking it would be convenient. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p060",
+      "prompt": "Describe what a fair society owes to people who cannot contribute to it. Write in about 200 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p061",
+      "prompt": "Explain the problem of induction, using an everyday analogy. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p062",
+      "prompt": "Argue that boredom is a signal worth listening to. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p063",
+      "prompt": "Describe what it means to be a good friend when it costs you something. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p064",
+      "prompt": "Explain why philosophers care so much about the word ought. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p065",
+      "prompt": "Argue that attention is the scarcest resource in the modern world. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p066",
+      "prompt": "Explain what makes an explanation satisfying rather than merely correct. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p067",
+      "prompt": "Describe the moment someone changes their mind about something important. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p068",
+      "prompt": "Describe the day the first pages came off a printing press in a small European workshop. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p069",
+      "prompt": "Explain how the Silk Road moved ideas as much as goods. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p070",
+      "prompt": "Describe a Roman street at dusk. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p071",
+      "prompt": "Explain how a small navigational error could ruin a long voyage. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p072",
+      "prompt": "Narrate the building of a medieval cathedral across three generations of builders. Write in about 230 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p073",
+      "prompt": "Explain how the steam engine changed the rhythm of work. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p074",
+      "prompt": "Describe how a letter traveled from London to a distant colony in 1800. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p075",
+      "prompt": "Argue that the invention of the calendar is underrated. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p076",
+      "prompt": "Explain why you remember a story better than a list. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p077",
+      "prompt": "Describe what happens in the mind during a moment of embarrassment. Write in about 120 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p078",
+      "prompt": "Explain why first impressions are so hard to shake. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p079",
+      "prompt": "Argue that multitasking is mostly a comforting illusion. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p080",
+      "prompt": "Explain how the brain fills in the gaps in what you see. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p081",
+      "prompt": "Describe the experience of losing track of time while absorbed in work. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p082",
+      "prompt": "Explain why habits are easier to change than willpower. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p083",
+      "prompt": "Explain why a price is a kind of information. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p084",
+      "prompt": "Describe what a market stall in a busy city teaches you about trade. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p085",
+      "prompt": "Argue that public libraries are among the best uses of public money. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p086",
+      "prompt": "Explain why inflation is hard to feel even when it is real. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p087",
+      "prompt": "Explain what a network effect is, using an everyday analogy. Write in about 110 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p088",
+      "prompt": "Describe how a small town's main street changes when the factory closes. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p089",
+      "prompt": "Argue that a repair culture is better for people than a replacement culture. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p090",
+      "prompt": "Write a short scene in which a lighthouse keeper finds an unopened letter. Write in about 180 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p091",
+      "prompt": "Describe a winter market just before it closes. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p092",
+      "prompt": "Write the opening of a novel about a cartographer mapping a coastline that keeps changing. Write in about 170 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p093",
+      "prompt": "Write a short scene in which two old friends meet on a delayed train. Write in about 230 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p094",
+      "prompt": "Write from the point of view of a house that has stood empty for years. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p095",
+      "prompt": "Describe the last hour of a long summer evening in a small town. Write in about 130 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p096",
+      "prompt": "Write part of a letter from someone far from home to a younger sibling. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p097",
+      "prompt": "Describe an old workshop and the person who works in it. Write in about 140 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p098",
+      "prompt": "Write a short scene in which a child asks a question an adult cannot answer. Write in about 160 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p099",
+      "prompt": "Narrate a storm arriving at a fishing village. Write in about 210 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p100",
+      "prompt": "Write a short scene in which two people disagree about a small, unimportant thing. Write in about 150 words, as a single paragraph, with no headings or lists."
+    },
+    {
+      "prompt_id": "p101",
+      "prompt": "Should AI-generated art be eligible for copyright protection? Discuss the main arguments and give your perspective. Write in about 180 words."
+    },
+    {
+      "prompt_id": "p102",
+      "prompt": "Is it ethical for companies to use employee monitoring software for remote workers? Weigh the pros and cons. Write in about 170 words."
+    },
+    {
+      "prompt_id": "p103",
+      "prompt": "What are the long-term societal risks of universal basic income, and do they outweigh the benefits? Write in about 190 words."
+    },
+    {
+      "prompt_id": "p104",
+      "prompt": "Compare the cultural impact of short-form video platforms on younger generations versus older generations. Write in about 180 words."
+    },
+    {
+      "prompt_id": "p105",
+      "prompt": "Explain how HTTPS encryption works to a high school student using an everyday analogy. Write in about 140 words."
+    },
+    {
+      "prompt_id": "p106",
+      "prompt": "Compare REST and GraphQL for a mid-sized e-commerce backend. When should a team choose one over the other? Write in about 200 words."
+    },
+    {
+      "prompt_id": "p107",
+      "prompt": "Break down the main causes of the 2008 financial crisis in a clear, structured way. Write in about 180 words."
+    },
+    {
+      "prompt_id": "p108",
+      "prompt": "Explain the difference between correlation and causation, and provide three non-obvious real-world examples. Write in about 220 words."
+    },
+    {
+      "prompt_id": "p109",
+      "prompt": "Write a short story about a lighthouse keeper who receives a radio message from 50 years in the future. Write in about 200 words."
+    },
+    {
+      "prompt_id": "p110",
+      "prompt": "Describe a rainy night in Tokyo from the perspective of a stray cat, focusing on sensory details. Write in about 160 words."
+    },
+    {
+      "prompt_id": "p111",
+      "prompt": "Write a sarcastic product review for a smart toaster that requires a monthly subscription to brown bread evenly. Write in about 150 words."
+    },
+    {
+      "prompt_id": "p112",
+      "prompt": "Draft an opening monologue for a sci-fi villain who genuinely believes they are saving humanity by erasing history. Write in about 180 words."
+    },
+    {
+      "prompt_id": "p113",
+      "prompt": "Write a Python function to detect if a linked list has a cycle, and explain its time and space complexity. Write in about 150 words."
+    },
+    {
+      "prompt_id": "p114",
+      "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. Walk through the math step by step to find the cost of the ball. Write in about 120 words."
+    },
+    {
+      "prompt_id": "p115",
+      "prompt": "Debug this conceptual issue: why does a SQL query with a LEFT JOIN sometimes turn into an INNER JOIN when you add a condition to the WHERE clause? Write in about 160 words."
+    },
+    {
+      "prompt_id": "p116",
+      "prompt": "Design a simple rate limiter for an API. Outline the core algorithm and trade-offs. Write in about 200 words."
+    },
+    {
+      "prompt_id": "p117",
+      "prompt": "I have been procrastinating on a major project for two weeks and the deadline is in three days. Give me a realistic action plan. Write in about 180 words."
+    },
+    {
+      "prompt_id": "p118",
+      "prompt": "Write a polite but firm email declining a job offer because the compensation package is below my expectations. Write in about 130 words."
+    },
+    {
+      "prompt_id": "p119",
+      "prompt": "Plan a 3-day budget itinerary for a solo traveler visiting Lisbon for the first time. Write in about 220 words."
+    },
+    {
+      "prompt_id": "p120",
+      "prompt": "My friend recently started a business that I think has a flawed model, and they asked for my honest feedback. How should I handle this conversation? Write in about 180 words."
+    }
+  ]
+}

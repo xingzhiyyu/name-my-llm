@@ -1,0 +1,101 @@
+prompt_id,target_length,prompt
+120,80,Is free will compatible with a deterministic universe? Defend one position.
+121,120,Explain the difference between epistemic and moral relativism.
+122,160,Can a perfectly honest person ever lie for a good reason?
+123,200,What makes a life meaningful if the universe has no ultimate purpose?
+124,100,Compare rationalism and empiricism using an everyday example.
+125,60,"Is personal identity primarily bodily, psychological, or narrative?"
+126,140,Can machines have consciousness? Present the strongest argument against your own view.
+127,180,Explain the trolley problem and one important objection to it.
+128,220,Are numbers discovered or invented? Give a careful argument.
+129,250,What is the difference between justice and mercy?
+130,80,"Is happiness a feeling, a judgment, or a way of living?"
+131,120,Can virtue be taught? Use Socrates as your starting point.
+132,160,Does death harm the person who dies? Explain both sides.
+133,200,Is it rational to believe something without sufficient evidence?
+134,100,Discuss whether privacy matters when a person has nothing to hide.
+135,60,Can an artificial system deserve moral consideration? Defend a position.
+136,140,Explain why time can pass at different rates for different observers.
+137,180,What would happen if you dropped a feather and a hammer on the Moon?
+138,220,"Distinguish mass, weight, and inertia with concrete examples."
+139,250,Why does a spinning bicycle remain stable?
+140,80,Explain entropy without using the phrase 'disorder.'
+141,120,Is absolute zero reachable? Why or why not?
+142,160,How does a microwave oven heat food?
+143,200,Why do stars twinkle but planets usually twinkle less?
+144,100,Explain the double-slit experiment and why it is philosophically puzzling.
+145,60,Can information be destroyed by a black hole? Summarize the paradox.
+146,140,Why is the sky blue during the day but red near sunset?
+147,180,What is the difference between heat and temperature?
+148,220,Explain why moving clocks run slow using a simple thought experiment.
+149,250,Is empty space truly empty? Discuss quantum vacuum fluctuations.
+150,80,Why can't a spaceship simply accelerate forever to reach light speed?
+151,120,Explain how a refrigerator moves heat from a cold place to a hot place.
+152,160,"Explain why division by zero is undefined, not merely difficult."
+153,200,What is the difference between a proof and a numerical experiment?
+154,100,Explain the pigeonhole principle with a surprising application.
+155,60,Why is the square root of two irrational?
+156,140,"Compare finite, countable, and uncountable infinities."
+157,180,Explain conditional probability using a medical testing example.
+158,220,What does it mean for two events to be independent?
+159,250,Why does the central limit theorem matter in practice?
+160,80,Explain Bayes' theorem without formulas.
+161,120,Is zero an even number? Give a precise mathematical justification.
+162,160,What is the difference between correlation and causation? Use a numerical example.
+163,200,Explain the Monty Hall problem and why switching is advantageous.
+164,100,Why does long division always terminate or eventually repeat for rational numbers?
+165,60,Discuss whether mathematics is created or discovered.
+166,140,Explain the traveling salesman problem and why it becomes difficult at scale.
+167,180,"What is the difference between an axiom, a theorem, and a conjecture?"
+168,220,"Why do viruses evolve, and why does this complicate vaccine design?"
+169,250,Explain the difference between genotype and phenotype.
+170,80,How does natural selection act without foresight or intention?
+171,120,Why do some traits persist even if they reduce survival?
+172,160,Explain how mRNA vaccines work without oversimplifying the immunology.
+173,200,What is the difference between a bacterial cell and a human cell?
+174,100,Why is antibiotic resistance an evolutionary process?
+175,60,Explain how DNA replication avoids becoming progressively shorter.
+176,140,What role does noncoding DNA play in gene regulation?
+177,180,Why do closely related species sometimes look very different?
+178,220,Explain the difference between correlation and mechanism in genetic studies.
+179,250,How do cells decide when to divide?
+180,80,Why is biological sex more complex than a simple binary in every species?
+181,120,Explain how CRISPR can edit DNA and why off-target effects matter.
+182,160,What is the difference between an epidemic and a pandemic?
+183,200,Why do ecosystems often become less diverse after invasive species arrive?
+184,100,Explain the difference between a process and a thread.
+185,60,Why can a hash table have worst-case linear lookup time?
+186,140,What is the difference between latency and throughput?
+187,180,Explain how public-key cryptography works without assuming prior knowledge.
+188,220,"Why is caching effective, and when can it make a system slower?"
+189,250,"Compare supervised, unsupervised, and reinforcement learning."
+190,80,"What causes a deadlock, and how can it be prevented?"
+191,120,Explain why floating-point arithmetic can produce unexpected results.
+192,160,What is the difference between a compiler and an interpreter?
+193,200,Why are databases usually indexed?
+194,100,Explain eventual consistency with a concrete distributed-systems example.
+195,60,How does a transformer model use attention?
+196,140,What is the difference between overfitting and underfitting?
+197,180,Why is randomization useful in algorithms?
+198,220,Explain how git branching differs from copying a directory of files.
+199,250,What makes a good unit test beyond checking that code runs?
+200,80,Write a short story about a lighthouse keeper who receives a letter from the sea.
+201,120,Describe a quiet cafe from the perspective of someone avoiding a difficult conversation.
+202,160,Write a fable in which a clever machine learns the cost of being useful.
+203,200,Tell a story in which a character discovers their childhood home has changed overnight.
+204,100,Write a dialogue-heavy scene between two old friends who disagree about nostalgia.
+205,60,Describe a futuristic city through the senses of a traveler who has never seen rain.
+206,140,Write a compact mystery in which the missing object is an ordinary key.
+207,180,Tell a story about an astronaut who misses the sound of rain.
+208,220,Write a scene in which a character must apologize without using the word 'sorry.'
+209,250,"Describe a forest as if it were a vast, slow-moving library."
+210,80,Write a story with an unreliable narrator who believes they are being helpful.
+211,120,Compose a letter from a mountain to a climber.
+212,160,Write a scene in which silence is the most important form of communication.
+213,200,Describe a meal so vividly that it reveals a character's homesickness.
+214,100,Tell a story about a robot who becomes interested in human superstitions.
+215,60,Write a bittersweet ending to a story about two rival inventors.
+216,140,Describe the last bookshop on Earth without making it seem abandoned.
+217,180,Write a story in which a minor character understands the central conflict before the hero does.
+218,220,Compose a toast at a wedding between two people who once were enemies.
+219,250,Describe a familiar street after a mysterious event that everyone politely ignores.
