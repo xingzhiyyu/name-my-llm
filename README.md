@@ -1,3 +1,5 @@
+## Current Score:0.584
+
 # Text model attribution baseline
 
 ## Current approach: TF-IDF + linear classifier
