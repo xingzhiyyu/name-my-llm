@@ -1,0 +1,10 @@
+{
+  "step": 6500,
+  "eval_accuracy": 0.5648148148148148,
+  "eval_loss": 1.1983665227890015,
+  "model": "unsloth/Meta-Llama-3.1-8B-bnb-4bit",
+  "model_family": "llama",
+  "pooling": "mean",
+  "dataset": "Carrot Open Pool v20 (322,773 rows)",
+  "synced_at_utc": "2026-12-11T01:25:57Z"
+}

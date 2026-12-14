@@ -1,0 +1,237 @@
+{
+  "raw_rows": 348023,
+  "steps": [
+    {
+      "name": "hard_compliance_and_leakage_filter",
+      "kept": 321421
+    },
+    {
+      "name": "exact_dedup_and_official_exclusion",
+      "kept": 321421
+    },
+    {
+      "name": "drop_poisoned_sources(rel_fid<0.5_or_eff_fid<0.25)",
+      "kept": 314439,
+      "dropped": 6982,
+      "top_dropped_slices": [
+        {
+          "source_dataset": "kilupy/ntl-claude-family-passages",
+          "model": "claude-opus-4-8",
+          "rows": 3176,
+          "eff_fid": 0.242,
+          "rel_fid": 0.3474016652311226
+        },
+        {
+          "source_dataset": "elliotthankinson/ntl-tells-v4",
+          "model": "kimi-k3",
+          "rows": 780,
+          "eff_fid": 0.2317,
+          "rel_fid": 0.4230418112105167
+        },
+        {
+          "source_dataset": "kilupy/ntl-18-model-corpus",
+          "model": "gpt-5.5",
+          "rows": 298,
+          "eff_fid": 0.3671,
+          "rel_fid": 0.3628187388812018
+        },
+        {
+          "source_dataset": "kilupy/ntl-18-model-corpus",
+          "model": "gpt-6-astra",
+          "rows": 298,
+          "eff_fid": 0.3272,
+          "rel_fid": 0.45099931082012407
+        },
+        {
+          "source_dataset": "kilupy/ntl-18-model-corpus",
+          "model": "glm-5.3-flash",
+          "rows": 293,
+          "eff_fid": 0.3199,
+          "rel_fid": 0.4357123399618633
+        },
+        {
+          "source_dataset": "kilupy/ntl-18-model-corpus",
+          "model": "kimi-k3",
+          "rows": 291,
+          "eff_fid": 0.0433,
+          "rel_fid": 0.07905787840058426
+        },
+        {
+          "source_dataset": "kilupy/ntl-18-model-corpus",
+          "model": "glm-5.3",
+          "rows": 280,
+          "eff_fid": 0.1097,
+          "rel_fid": 0.14549071618037135
+        },
+        {
+          "source_dataset": "prvsiyan/prvsiyans-extended-name-that-llm-dataset",
+          "model": "kimi-k3",
+          "rows": 251,
+          "eff_fid": 0.2162,
+          "rel_fid": 0.39474164688698193
+        },
+        {
+          "source_dataset": "michaelsemenoff/ntl-pool-v3",
+          "model": "kimi-k3",
+          "rows": 250,
+          "eff_fid": 0.1787,
+          "rel_fid": 0.32627350739455907
+        },
+        {
+          "source_dataset": "kilupy/ntl-18-model-corpus",
+          "model": "gemini-3.8-flash",
+          "rows": 228,
+          "eff_fid": 0.4613,
+          "rel_fid": 0.4936329588014981
+        },
+        {
+          "source_dataset": "vidhikishorwaghela/ntl-own-proxy-generations",
+          "model": "claude-opus-4-8",
+          "rows": 188,
+          "eff_fid": 0.3035,
+          "rel_fid": 0.4356876256101062
+        },
+        {
+          "source_dataset": "bingli283/ntl-gen-pilot-v1",
+          "model": "gemini-3.8-flash",
+          "rows": 148,
+          "eff_fid": 0.4361,
+          "rel_fid": 0.4666666666666666
+        },
+        {
+          "source_dataset": "haileycheng/name-that-llm-same-prompt-passages",
+          "model": "gemini-3.8-flash",
+          "rows": 80,
+          "eff_fid": 0.4065,
+          "rel_fid": 0.43499197431781694
+        },
+        {
+          "source_dataset": "haileycheng/name-that-llm-same-prompt-passages",
+          "model": "gpt-5.6-terra",
+          "rows": 79,
+          "eff_fid": 0.4153,
+          "rel_fid": 0.39402277039848194
+        },
+        {
+          "source_dataset": "simonrba/ntl-pool-extra",
+          "model": "gpt-5.6-terra",
+          "rows": 67,
+          "eff_fid": 0.48969999999999997,
+          "rel_fid": 0.4646110056925996
+        },
+        {
+          "source_dataset": "earthmaker/ntl-own-prompt-generations",
+          "model": "claude-opus-4-8",
+          "rows": 53,
+          "eff_fid": 0.333,
+          "rel_fid": 0.47803617571059437
+        },
+        {
+          "source_dataset": "illiadolenko/ntl-generated-corpus-v1",
+          "model": "claude-opus-4-6",
+          "rows": 50,
+          "eff_fid": 0.3231,
+          "rel_fid": 0.44899944413563087
+        },
+        {
+          "source_dataset": "earthmaker/ntl-own-prompt-generations",
+          "model": "gemini-3.8-flash",
+          "rows": 50,
+          "eff_fid": 0.439,
+          "rel_fid": 0.46976993044408777
+        },
+        {
+          "source_dataset": "rainycloudss/ntl-free-proxy-fresh-prompts",
+          "model": "claude-opus-4-8",
+          "rows": 44,
+          "eff_fid": 0.3008,
+          "rel_fid": 0.43181165661785825
+        },
+        {
+          "source_dataset": "asiralabi/ntl-src",
+          "model": "claude-opus-4-8",
+          "rows": 43,
+          "eff_fid": 0.3078,
+          "rel_fid": 0.4418604651162791
+        }
+      ]
+    },
+    {
+      "name": "prompt_canon_deinflation(max_3_per_prompt_model)",
+      "kept": 300795
+    },
+    {
+      "name": "class_balanced_quality_selection(cap=11994)",
+      "kept": 200000,
+      "per_class_cap": 11994
+    }
+  ],
+  "final_rows": 200000,
+  "per_class_before_cap": {
+    "claude-fable-5": 22819,
+    "claude-opus-4-6": 21305,
+    "claude-opus-4-8": 18954,
+    "claude-opus-5": 17415,
+    "claude-sonnet-5": 23485,
+    "gemini-3.1-pro-preview": 10947,
+    "gemini-3.6-flash": 16297,
+    "gemini-3.7-flash": 7032,
+    "gemini-3.8-flash": 24804,
+    "glm-5.3": 13442,
+    "glm-5.3-flash": 16409,
+    "gpt-5.5": 11090,
+    "gpt-5.6-luna": 22574,
+    "gpt-5.6-sol": 19935,
+    "gpt-5.6-terra": 20303,
+    "gpt-6-astra": 18975,
+    "kimi-k3": 10470,
+    "qwen3.8-max": 4539
+  },
+  "per_class_final": {
+    "claude-fable-5": 11994,
+    "claude-opus-4-6": 11994,
+    "claude-opus-4-8": 11994,
+    "claude-opus-5": 11994,
+    "claude-sonnet-5": 11994,
+    "gemini-3.1-pro-preview": 10947,
+    "gemini-3.6-flash": 11994,
+    "gemini-3.7-flash": 7032,
+    "gemini-3.8-flash": 11994,
+    "glm-5.3": 11994,
+    "glm-5.3-flash": 11994,
+    "gpt-5.5": 11090,
+    "gpt-5.6-luna": 11994,
+    "gpt-5.6-sol": 11994,
+    "gpt-5.6-terra": 11994,
+    "gpt-6-astra": 11994,
+    "kimi-k3": 10470,
+    "qwen3.8-max": 4539
+  },
+  "quality_comparison": {
+    "before_cap_mean_style": 0.2555,
+    "final_mean_style": 0.3314,
+    "before_cap_mean_rel_fid": 1.0226,
+    "final_mean_rel_fid": 1.0576,
+    "before_cap_mean_panel": 9.18,
+    "final_mean_panel": 10.42,
+    "before_cap_kb_rate": 0.1894,
+    "final_kb_rate": 0.1758
+  },
+  "files": {
+    "pool_200k": {
+      "path": "open_pool_clean_200k.parquet",
+      "bytes": 103305461,
+      "sha256": "b81f2b76a5399d1885fb1e762241111b59fb8115a8f0b2fe41151e862c8dfd43"
+    },
+    "official_train_2159": {
+      "path": "official_train_2159.parquet",
+      "bytes": 1119638,
+      "sha256": "f5e5760738c4c58ebc0cc78d8c4a86feae860898fbea2391cfb77402e508aa4d"
+    },
+    "official_val_540": {
+      "path": "official_val_540.parquet",
+      "bytes": 281792,
+      "sha256": "621a416ddc06c68e05b8e27a3c1d354244e8757a92998c9acdf2f100a776b182"
+    }
+  }
+}

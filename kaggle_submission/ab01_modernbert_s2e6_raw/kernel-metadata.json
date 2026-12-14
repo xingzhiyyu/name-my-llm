@@ -1,0 +1,20 @@
+{
+  "id": "xingzhiyu111/name-that-llm-ab01-modernbert-s2e6-raw",
+  "title": "Name That LLM AB01 ModernBERT S2E6 RAW",
+  "code_file": "infer.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "xingzhiyu111/name-that-llm-modernbert-large-s2e6"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

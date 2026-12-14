@@ -1,4 +1,4 @@
-"""Train a shared Qwen3 adapter on an external 18-class corpus."""
+"""Train a shared classifier adapter on an external 18-class corpus."""
 import argparse
 from pathlib import Path
 
@@ -49,6 +49,7 @@ class ResumeLearningRate(TrainerCallback):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", required=True)
+    parser.add_argument("--model-family", choices=["qwen3", "gemma3"], default="qwen3")
     for name in ("pool", "train", "folds", "out"):
         parser.add_argument(f"--{name}", required=True, type=Path)
     parser.add_argument("--batch", type=int, choices=[1, 2, 4, 8, 16], default=8)
@@ -77,7 +78,8 @@ def main():
                                 pd.Categorical(pool.model, categories=classes).codes)
     val_dataset = TextDataset(encode(val.text.tolist(), tokenizer),
                               pd.Categorical(val.model, categories=classes).codes)
-    model = base_model(args.model, tokenizer, classes, dtype, training=True, pooling=args.pooling)
+    model = base_model(args.model, tokenizer, classes, dtype, training=True, pooling=args.pooling,
+                       model_family=args.model_family)
     model = get_peft_model(model, LoraConfig(
         task_type=TaskType.SEQ_CLS, r=16, lora_alpha=32, lora_dropout=0.05,
         target_modules=TARGET_MODULES, modules_to_save=["score"], bias="none",
@@ -93,7 +95,7 @@ def main():
         per_device_eval_batch_size=8, bf16=dtype == torch.bfloat16, fp16=dtype == torch.float16,
         gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
         eval_strategy="steps", eval_steps=250, save_strategy="steps", save_steps=250,
-        save_total_limit=1, logging_steps=25, disable_tqdm=True, report_to=[],
+        save_total_limit=1, logging_steps=25, logging_first_step=True, disable_tqdm=True, report_to=[],
         group_by_length=True, seed=SEED, data_seed=SEED, label_names=["labels"],
     )
     trainer = Trainer(
@@ -106,7 +108,8 @@ def main():
     trainer.train(resume_from_checkpoint=checkpoint)
     trainer.save_model(str(args.out / "adapter"))
     write_json(args.out / "adapter/pooling.json", {"pooling": args.pooling})
-    result = {"pooling": args.pooling, "rows": len(pool), "optimizer_steps": trainer.state.global_step,
+    result = {"pooling": args.pooling, "model_family": args.model_family,
+              "rows": len(pool), "optimizer_steps": trainer.state.global_step,
               "history": trainer.state.log_history, "official_fold0": trainer.evaluate()}
     write_json(args.out / "metrics.json", result)
 

@@ -1,0 +1,37 @@
+{
+  "id": "xingzhiyu111/name-that-llm-6mod-pb115-promptdp-ab",
+  "title": "Name That LLM 6Mod PB115 PromptDP AB",
+  "code_file": "six_model_pb115_prompt_dp_ab.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "xingzhiyu111/name-that-llm-open-pool-120k-weights",
+    "xingzhiyu111/name-that-llm-deberta-pool120k-weights",
+    "xingzhiyu111/name-that-llm-modernbert-large-s2e6",
+    "xingzhiyu111/name-that-llm-qwen3-s9250-rocm-e3",
+    "xingzhiyu111/name-that-llm-llama31-mean-s6750",
+    "xingzhiyu111/name-that-llm-gemma4-12b-finale2",
+    "xingzhiyu111/name-that-llm-gemma4-offline-wheels",
+    "xingzhiyu111/name-that-llm-offline-bitsandbytes",
+    "lumibee/ntl-prefixb-full-115",
+    "tbn12321/glm53-flash-iq3xxs-segs-mirror2",
+    "tbn12321/glm53-iq3xxs-segs-a-mirror2",
+    "tbn12321/glm53-iq3xxs-segs-b-mirror2"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": [
+    "estopadilla/ntl-glm-prefix-ab"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen-3/transformers/8b/1",
+    "alexchilton/llama-3-1-8b-base/transformers/default/1",
+    "google/gemma-4/transformers/gemma-4-12b/2"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

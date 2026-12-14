@@ -1,0 +1,10 @@
+{
+  "title": "Name That LLM Gemma4 Offline Wheels",
+  "id": "xingzhiyu111/name-that-llm-gemma4-offline-wheels",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "description": "Offline Python wheels (transformers==5.24.1, peft==0.22.0, bitsandbytes==0.50.2) for Gemma 4 12B inference on Kaggle."
+}

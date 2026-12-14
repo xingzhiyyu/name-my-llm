@@ -62,7 +62,7 @@ def encode(texts, tokenizer):
     return features
 
 
-class Qwen3ForMeanSequenceClassification(Qwen3ForSequenceClassification):
+class MeanSequenceClassification:
     def forward(
         self, input_ids=None, attention_mask=None, position_ids=None,
         past_key_values=None, inputs_embeds=None, labels=None, use_cache=None, **kwargs,
@@ -86,9 +86,25 @@ class Qwen3ForMeanSequenceClassification(Qwen3ForSequenceClassification):
         )
 
 
-def base_model(model_path, tokenizer, classes, dtype, training=False, pooling="last"):
-    model_class = (Qwen3ForMeanSequenceClassification if pooling == "mean"
-                   else AutoModelForSequenceClassification)
+class Qwen3ForMeanSequenceClassification(MeanSequenceClassification, Qwen3ForSequenceClassification):
+    pass
+
+
+def base_model(model_path, tokenizer, classes, dtype, training=False, pooling="last",
+               model_family="qwen3"):
+    model_class = AutoModelForSequenceClassification
+    if pooling == "mean":
+        if model_family == "gemma3":
+            from transformers.models.gemma3.modeling_gemma3 import Gemma3TextForSequenceClassification
+
+            class Gemma3ForMeanSequenceClassification(
+                MeanSequenceClassification, Gemma3TextForSequenceClassification,
+            ):
+                pass
+
+            model_class = Gemma3ForMeanSequenceClassification
+        else:
+            model_class = Qwen3ForMeanSequenceClassification
     model = model_class.from_pretrained(
         model_path,
         num_labels=len(classes),

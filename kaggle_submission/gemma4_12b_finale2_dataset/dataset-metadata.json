@@ -1,0 +1,10 @@
+{
+  "title": "Name That LLM Gemma4 12B FinalE2",
+  "id": "xingzhiyu111/name-that-llm-gemma4-12b-finale2",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "description": "BF16 Gemma 4 12B LoRA masked-mean-pooling 18-class classifier adapter (Stage-1 8000 steps on Carrot Open Pool v20 + Stage-2 2-epoch low-LR official train.csv fine-tune)."
+}
