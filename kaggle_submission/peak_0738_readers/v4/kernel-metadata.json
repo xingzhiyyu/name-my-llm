@@ -1,0 +1,58 @@
+{
+  "id": "banany338/name-that-llm-0-738-explained-readers-glm-kimi",
+  "id_no": 151628811,
+  "title": "Name That LLM 0.738 explained: readers, GLM, Kimi",
+  "code_file": "name-that-llm-0-738-explained-readers-glm-kimi.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "teddybrown414/glm53-user-prefix-likelihood-ntl-train",
+    "lightningv08/ntl-olmo2-native24-final-inference-assets",
+    "siddhantrajhans/name-that-llm-pipeline-code",
+    "siddhantrajhans/name-that-llm-pipeline-weights",
+    "sanpier/ntl-classlm-gpt4",
+    "nuridudak/ntl-q14-lora-v4",
+    "lumibee/ntl-prefixb-full-115",
+    "nishantdahal/ntl-handwriting-blend",
+    "dhruvtibarewal/nlm-l24-adapters-v5",
+    "harshitakumari256/ntl-atlas-bundle",
+    "jinghengwu/ntl-flash-iq3xxs-segs",
+    "jinghengwu/ntl-glm53-iq3xxs-segs-a",
+    "jinghengwu/ntl-glm53-iq3xxs-segs-b"
+  ],
+  "kernel_sources": [
+    "estopadilla/ntl-glm-prefix-ab"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p7/2",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p4/1",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p1/1",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p0/1",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p2/1",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p5/1",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p3/1",
+    "andy2709/kimi-k3-int3-t4/PyTorch/int3-t4-p6/1",
+    "alexchilton/llama-3-1-8b-base/Transformers/default/1",
+    "rameshln/ntl-glm53-int4-store/PyTorch/int4-g64-p6/1",
+    "rameshln/ntl-glm53-int4-store/PyTorch/int4-g64-p4/1",
+    "rameshln/ntl-glm53-int4-store/PyTorch/int4-g64-p3/1",
+    "rameshln/ntl-glm53-int4-store/PyTorch/int4-g64-p1/1",
+    "rameshln/ntl-glm53-int4-store/PyTorch/int4-g64-p5/1",
+    "rameshln/ntl-glm53-int4-store/PyTorch/int4-g64-p2/1",
+    "qwen-lm/qwen-3/Transformers/4b-base/1",
+    "qwen-lm/qwen-3/Transformers/8b-base/1",
+    "qwen-lm/qwen-3/Transformers/14b-base/1",
+    "qwen-lm/qwen-3-embedding/Transformers/8b/1",
+    "qwen-lm/qwen2.5/Transformers/14b/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

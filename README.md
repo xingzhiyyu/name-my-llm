@@ -1,5 +1,7 @@
 # Name That LLM
 
+[自制模型名录](models/README.md) · [新旧名称和权重路径](models/catalog.json)
+
 **Current Score: 0.584**
 
 Kaggle Name That LLM 竞赛项目。任务是根据回答文本预测生成它的模型，共 18 个类别。仓库包含 CPU 基线、批量推断、外部数据迁移实验，以及 DeBERTa、TF-IDF 和 Qwen3 QLoRA 的融合方案。

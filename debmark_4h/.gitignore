@@ -1,0 +1,7 @@
+base/*.bin
+data/*.parquet
+cache/
+run*/
+.deps/
+*.part
+*.lock

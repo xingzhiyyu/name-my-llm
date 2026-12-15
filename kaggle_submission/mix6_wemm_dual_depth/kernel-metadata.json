@@ -1,0 +1,60 @@
+{
+  "id": "xingzhiyu111/name-that-llm-mix6-wemm-dual-depth",
+  "title": "Name That LLM Mix6 WeMM Dual Depth",
+  "code_file": "mix6.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "teddybrown414/glm53-user-prefix-likelihood-ntl-train",
+    "lightningv08/ntl-olmo2-native24-final-inference-assets",
+    "siddhantrajhans/name-that-llm-pipeline-code",
+    "siddhantrajhans/name-that-llm-pipeline-weights",
+    "sanpier/ntl-classlm-gpt4",
+    "nuridudak/ntl-q14-lora-v4",
+    "lumibee/ntl-prefixb-full-115",
+    "nishantdahal/ntl-handwriting-blend",
+    "dhruvtibarewal/nlm-l24-adapters-v5",
+    "harshitakumari256/ntl-atlas-bundle",
+    "jinghengwu/ntl-flash-iq3xxs-segs",
+    "jinghengwu/ntl-glm53-iq3xxs-segs-a",
+    "jinghengwu/ntl-glm53-iq3xxs-segs-b",
+    "xingzhiyu111/name-that-llm-llama8b-depth-s2",
+    "xingzhiyu111/name-that-llm-debmark-200k-plus2",
+    "xingzhiyu111/name-that-llm-wemm9-int8-s2",
+    "xingzhiyu111/name-that-llm-qwen8b-depth-s2"
+  ],
+  "kernel_sources": [
+    "estopadilla/ntl-glm-prefix-ab"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p7/2",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p4/1",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p1/1",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p0/1",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p2/1",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p5/1",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p3/1",
+    "andy2709/kimi-k3-int3-t4/pytorch/int3-t4-p6/1",
+    "alexchilton/llama-3-1-8b-base/transformers/default/1",
+    "rameshln/ntl-glm53-int4-store/pytorch/int4-g64-p6/1",
+    "rameshln/ntl-glm53-int4-store/pytorch/int4-g64-p4/1",
+    "rameshln/ntl-glm53-int4-store/pytorch/int4-g64-p3/1",
+    "rameshln/ntl-glm53-int4-store/pytorch/int4-g64-p1/1",
+    "rameshln/ntl-glm53-int4-store/pytorch/int4-g64-p5/1",
+    "rameshln/ntl-glm53-int4-store/pytorch/int4-g64-p2/1",
+    "qwen-lm/qwen-3/transformers/4b-base/1",
+    "qwen-lm/qwen-3/transformers/8b/1",
+    "qwen-lm/qwen-3/transformers/14b-base/1",
+    "qwen-lm/qwen-3-embedding/transformers/8b/1",
+    "qwen-lm/qwen2.5/transformers/14b/1",
+    "dangkhoa2016/tencent-wemm-embedding-9b/transformers/default/1"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}
